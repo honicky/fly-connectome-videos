@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T15:20:24+00:00",
+  "updated": "2026-11-28T15:19:49+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -3302,6 +3302,14 @@
           "published": "2026-10-11",
           "views": "42,032 views",
           "likes": "2,088 likes"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/archa1ngel/status/2107903650844590447",
+          "author": "@archa1ngel",
+          "text": "please nobody give this crab the fly brain",
+          "published": "7 Oct 2026",
+          "views": "80,000 views"
         }
       ]
     },
@@ -3629,6 +3637,16 @@
           "published": "2026-11-23",
           "views": "live stream",
           "duration": "LIVE"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=mgqwxSr4Vs8",
+          "video_id": "mgqwxSr4Vs8",
+          "title": "24/7 Simulated Fruit Fly Brain ASRM (165k Neurons) in Painted 3D World",
+          "author": "Lord of the Flies",
+          "published": "live",
+          "views": "",
+          "duration": ""
         }
       ]
     },
@@ -4072,6 +4090,327 @@
           "published": "8mo ago",
           "views": "1,665 views",
           "duration": "7:10"
+        }
+      ]
+    },
+    {
+      "id": "flywire-codex-demo-2023",
+      "track": "science",
+      "title": "A FlyWire and Codex demo session, July 2023",
+      "commentary": "A 2023 working session from the FlyWire group walking through Codex, the connectome data explorer, alongside the R, Python and CATMAID analysis apps. It is a tools demo for people querying the data, not a result or a simulation.",
+      "first_seen": "2026-11-28",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=RvEu-q4xprM",
+          "video_id": "RvEu-q4xprM",
+          "title": "FlyWire + Codex Demo 3 July 2023",
+          "author": "FlyWire Princeton",
+          "published": "3y ago",
+          "views": "1,350 views",
+          "duration": "38:42"
+        }
+      ]
+    },
+    {
+      "id": "schlegel-comparative-connectomics-ipam",
+      "track": "science",
+      "title": "Comparative connectomics in Drosophila (Schlegel, IPAM)",
+      "commentary": "Philipp Schlegel of Cambridge presenting comparative connectomics in Drosophila at IPAM, recorded February 2024. The subject is how neurons are matched across separately reconstructed brains and what that comparison does and does not support.",
+      "first_seen": "2026-11-28",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=S9qq9gFiRAE",
+          "video_id": "S9qq9gFiRAE",
+          "title": "Philipp Schlegel - Insights from Comparative Connectomics in Drosophila - IPAM at UCLA",
+          "author": "Institute for Pure & Applied Mathematics (IPAM)",
+          "published": "2y ago",
+          "views": "498 views",
+          "duration": "43:30"
+        }
+      ]
+    },
+    {
+      "id": "flywire-town-hall-2022",
+      "track": "science",
+      "title": "FlyWire town hall, November 2022",
+      "commentary": "The November 2022 FlyWire town hall, with presentations from Mala Murthy, Sven Dorkenwald, Philipp Schlegel and Amy Sterling. A project-status record from two years before the whole-brain connectome paper, and a separate event from the October 2024 town hall already in this index.",
+      "first_seen": "2026-11-28",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=luLSaqcw_Ko",
+          "video_id": "luLSaqcw_Ko",
+          "title": "FlyWire Town Hall",
+          "author": "FlyWire Princeton",
+          "published": "4y ago",
+          "views": "4,952 views",
+          "duration": "58:34"
+        }
+      ]
+    },
+    {
+      "id": "flywire-symposium-2025-session3",
+      "track": "science",
+      "title": "FlyWire symposium, Fall 2025: from new connectomes to discovery",
+      "commentary": "Session 3 of the Fall 2025 FlyWire symposium, opening with Mala Murthy and covering the BANC dataset and the work it is meant to enable. Conference talks rather than a demo or a release.",
+      "first_seen": "2026-11-28",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=-ZOWtTs4Zgc",
+          "video_id": "-ZOWtTs4Zgc",
+          "title": "FlyWire Symposium Session 3",
+          "author": "FlyWire Princeton",
+          "published": "1y ago",
+          "views": "388 views",
+          "duration": "1:12:20"
+        }
+      ]
+    },
+    {
+      "id": "fly-connectome-competition-workshop2",
+      "track": "science",
+      "title": "Workshop 2 of the 2025 Fly Connectome Research Competition",
+      "commentary": "The second tutorial workshop of the 2025 Fly Connectome Research Competition, walking entrants through the tools used to query a large connectome dataset. Instructional, aimed at people about to work with the data themselves.",
+      "first_seen": "2026-11-28",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=KV6b6EMLT4U",
+          "video_id": "KV6b6EMLT4U",
+          "title": "Workshop 2 - 2025 Fly Connectome Research Competition",
+          "author": "Clematis Research Empowerment Hub",
+          "published": "1y ago",
+          "views": "364 views",
+          "duration": "1:28:48"
+        }
+      ]
+    },
+    {
+      "id": "larry-abbott-mind-in-fly-brain",
+      "track": "science",
+      "title": "Larry Abbott: mind in the fly brain",
+      "commentary": "Larry Abbott's lecture from MIT's 2015 Brains, Minds and Machines summer course on what the fly's circuits suggest about how it computes. It predates the whole-brain connectome, so it shows which questions were already being asked before the wiring diagram existed.",
+      "first_seen": "2026-11-28",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=RTmoWFZQ-WE",
+          "video_id": "RTmoWFZQ-WE",
+          "title": "Seminar 1: Larry Abbott - Mind in the Fly Brain",
+          "author": "MIT OpenCourseWare",
+          "published": "8y ago",
+          "views": "15,749 views",
+          "duration": "52:45"
+        }
+      ]
+    },
+    {
+      "id": "building-a-connectome-egb",
+      "track": "science",
+      "title": "How a connectome is reconstructed, in 46 seconds",
+      "commentary": "A short explainer on how neurons are traced from stacks of 2D electron-microscope sections into 3D shapes. It covers the reconstruction step every fly connectome depends on, and nothing past it.",
+      "first_seen": "2026-11-28",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=qucn9BoKLsA",
+          "video_id": "qucn9BoKLsA",
+          "title": "Building a Connectome",
+          "author": "The Explorer's Guide to Biology",
+          "published": "3y ago",
+          "views": "722 views",
+          "duration": "0:46"
+        }
+      ]
+    },
+    {
+      "id": "wissner-gross-multi-behavior-upload",
+      "track": "science",
+      "title": "Calling the Eon fly the first multi-behaviour brain upload",
+      "commentary": "Alex Wissner-Gross arguing that Eon Systems' fly is the first multi-behaviour brain upload and that this marks a shift from purely artificial minds. The upload framing and the claim of a first are his; the video makes a case about significance rather than presenting data.",
+      "first_seen": "2026-11-28",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=e21OUXPlnhk",
+          "video_id": "e21OUXPlnhk",
+          "title": "The First Multi-Behavior Brain Upload",
+          "author": "The Innermost Loop with Dr. Alex Wissner-Gross",
+          "published": "8mo ago",
+          "views": "75,656 views",
+          "duration": "4:18"
+        }
+      ]
+    },
+    {
+      "id": "quorumetrix-mi1-lif-sim",
+      "track": "science",
+      "title": "Leaky integrate-and-fire simulations of Mi1 optic cells",
+      "commentary": "Tyler Sloan running leaky integrate-and-fire simulations on three Mi1 optic cells and then on whole columns, using the model published by Philip Shiu and colleagues, posted days after the 2024 FlyWire papers. An early case of someone outside the labs simulating connectome subcircuits rather than only rendering them.",
+      "first_seen": "2026-11-28",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/quorumetrix/status/1844758025640305019",
+          "author": "@quorumetrix",
+          "text": "One the cool possibilities from the #fly #connectome is the ability to run simulations. I've finally got around to experimenting with the \"Leaky Integrate and Fire\" model by @Philip_Shiu et al. Here are test simulations of 3x Mi1 optic cells, followed by their whole columns",
+          "published": "11 Oct 2024"
+        }
+      ]
+    },
+    {
+      "id": "flylab-connectome-coder",
+      "track": "viral",
+      "title": "FlyLab: a connectome-constrained controller pointed at a coding task",
+      "commentary": "A short demo of FlyLab, which its author describes as an open-source prototype testing whether a connectome-constrained neural controller can learn to operate a tool. The title's claim that the fly brain was turned into a coder runs well ahead of what the clip actually shows.",
+      "first_seen": "2026-11-28",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=rrBT2QBZ0BA",
+          "video_id": "rrBT2QBZ0BA",
+          "title": "I Turned a Fly Brain Into a Coder | Fruit Fly",
+          "author": "Sudharsan S",
+          "published": "2mo ago",
+          "views": "619 views",
+          "duration": "2:29"
+        }
+      ]
+    },
+    {
+      "id": "microduck-fly-brain",
+      "track": "viral",
+      "title": "A fly brain put in a Microduck",
+      "commentary": "A small walking robot driven by a fruit fly brain simulation. The upload carries no description, so which connectome was used and how it maps onto the robot's actuators are both unstated.",
+      "first_seen": "2026-11-28",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=asO7lHWphsQ",
+          "video_id": "asO7lHWphsQ",
+          "title": "We put a Fruit Fly Brain in a Microduck and...",
+          "author": "Ozmium",
+          "published": "2mo ago",
+          "views": "1,889 views",
+          "duration": "2:31"
+        }
+      ]
+    },
+    {
+      "id": "fly-lab-bad-apple",
+      "track": "viral",
+      "title": "A fourth Bad Apple played on a fly brain scan",
+      "commentary": "Another Bad Apple rendering on a fly brain scan, by a different creator from the three already in this index. The upload has no description, so what is driving the display is not stated.",
+      "first_seen": "2026-11-28",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=jycAPD9aQ1g",
+          "video_id": "jycAPD9aQ1g",
+          "title": "Fly Lab Brain Scan Bad Apple",
+          "author": "ลูกบาศก์ธรรมดามากๆ",
+          "published": "2mo ago",
+          "views": "3,676 views",
+          "duration": "0:38"
+        }
+      ]
+    },
+    {
+      "id": "dew-minecraft-fly-brain",
+      "track": "viral",
+      "title": "Another fly brain in Minecraft, by a different creator",
+      "commentary": "A further Minecraft build, separate from the several already indexed. The description is a joke rather than a method note, so nothing is stated about which connectome was used or how it maps to game input.",
+      "first_seen": "2026-11-28",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LLsVwP44xXE",
+          "video_id": "LLsVwP44xXE",
+          "title": "i put a real fruit fly brain in Minecraft",
+          "author": "dew",
+          "published": "3mo ago",
+          "views": "3,522 views",
+          "duration": "5:11"
+        }
+      ]
+    },
+    {
+      "id": "noel-miller-fruit-fly-punishments",
+      "track": "viral",
+      "title": "Ranking fruit fly punishments",
+      "commentary": "A comedy video ranking the things people have put the simulated fly through, by a creator with no connection to any of the projects. It is here as a marker of how far the meme travelled rather than for technical content.",
+      "first_seen": "2026-11-28",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Kgyxr2SNXGs",
+          "video_id": "Kgyxr2SNXGs",
+          "title": "ranking fruit fly punishments",
+          "author": "Noel Miller",
+          "published": "2mo ago",
+          "views": "580,798 views",
+          "duration": "21:09"
+        }
+      ]
+    },
+    {
+      "id": "hackwestern-flyswatter-game",
+      "track": "viral",
+      "title": "A physical flyswatter against a connectome-driven fly",
+      "commentary": "A Hack Western 13 project in which a player swings a real flyswatter at a fly that runs on 1,602 FlyWire neurons with looming detection, inside a Unity level built from a LiDAR scan of the room. The author lists an ESP32 IMU in the swatter and a QNX Pi 5 running the classifier, and says it took third place for hardware.",
+      "first_seen": "2026-11-28",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531230980620238848/",
+          "urn": "urn:li:activity:7531230980620238848",
+          "title": "we put a real fruit-fly brain inside a video game at Hack Western 13",
+          "author": "Eeshan Agarwal",
+          "author_url": "https://www.linkedin.com/in/eeshanagarwal1/",
+          "author_title": "engineering & ivey aeo @ western university",
+          "published": "3d ago",
+          "text": "we put a real fruit-fly brain inside a video game at Hack Western 13 this past weekend. you hunt a fly with a physical flyswatter, but the fly runs on an actual connectome; 1,602 neurons from FlyWire with looming detection. the hardware: ESP32 IMU in the swatter detects swings. QNX Pi 5 runs the TFLite classifier. LiDAR-scanned room becomes the Unity level."
+        }
+      ]
+    },
+    {
+      "id": "berkeley-taste-circuit-animation",
+      "track": "science",
+      "title": "UC Berkeley's animation of the fly taste circuit",
+      "commentary": "An animation from UC Berkeley showing activity spreading through the taste network of the adult fly brain, from sugar-sensing neurons to the motor neurons that extend the proboscis, and inhibitory neurons halting it when bitter is mixed in. The circuit comes from the FlyWire wiring diagram; the claim that simulations of it accurately predict firing in the real fly is Berkeley's, and the animation itself illustrates that model rather than testing it.",
+      "first_seen": "2026-11-28",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=bZVoPJumx8Y",
+          "video_id": "bZVoPJumx8Y",
+          "title": "Animation of fruit fly neuron taste circuit",
+          "author": "UC Berkeley",
+          "published": "7mo ago",
+          "views": "24,130 views",
+          "duration": "2:10"
+        }
+      ]
+    },
+    {
+      "id": "designerfly-foreleg-drawing",
+      "track": "viral",
+      "title": "A simulated fly tracing drawings with one foreleg",
+      "commentary": "A 26-second demo in which a simulated fruit fly traces drawings with a foreleg in MuJoCo, driven by what the creator describes as a trained connectome-constrained neural controller with a live neural monitor, citing the MaleCNS release. The clip shows the tracing; how much the connectome constrains the trained controller is not shown.",
+      "first_seen": "2026-11-28",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ekJNq7rWOOA",
+          "video_id": "ekJNq7rWOOA",
+          "title": "Fruit-fly trained to trace drawings with a simulated foreleg (FlyEM Project; Drosophila)",
+          "author": "Rahul Chakraborty",
+          "published": "2mo ago",
+          "views": "250 views",
+          "duration": "0:26"
         }
       ]
     }
