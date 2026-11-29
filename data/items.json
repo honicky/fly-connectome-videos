@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T15:19:49+00:00",
+  "updated": "2026-11-29T15:20:37+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -4411,6 +4411,153 @@
           "published": "2mo ago",
           "views": "250 views",
           "duration": "0:26"
+        }
+      ]
+    },
+    {
+      "id": "raindust-swarmstrike-rust",
+      "track": "viral",
+      "title": "A fly connectome flying the swarm in a Rust game",
+      "commentary": "A 20-minute walkthrough of SwarmStrike, a 3D aerial game written in Rust whose agents are driven by a fly connectome model instead of scripted game AI. It shows the wiring being used as a controller; it does not test whether the resulting behaviour resembles a real fly's.",
+      "first_seen": "2026-11-29",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=4usbTNSOBY8",
+          "video_id": "4usbTNSOBY8",
+          "title": "Real Fly Brain Powers This Rust Video Game | SwarmStrike",
+          "author": "RainDust",
+          "author_url": "https://www.youtube.com/@RainDustTech",
+          "published": "15h ago",
+          "views": "29 views",
+          "duration": "19:45"
+        }
+      ]
+    },
+    {
+      "id": "lord-of-the-flies-247-stream",
+      "track": "viral",
+      "title": "A simulated fly living 24/7 in a painted still life",
+      "commentary": "A round-the-clock livestream in which a simulated fly brain drives a fly moving through a painted still-life scene of a breakfast board and a roll. It is an art piece built on top of a connectome model rather than an experiment, and nothing in the stream compares the behaviour to a real fly's.",
+      "first_seen": "2026-11-29",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=rOKw281gqog",
+          "video_id": "rOKw281gqog",
+          "title": "Her Brain Is the Band — Simulated Fruit Fly, 24/7 Live in a Painted World",
+          "author": "Lord of the Flies",
+          "author_url": "https://www.youtube.com/@fly-overlord",
+          "published": "Streamed 3h ago",
+          "views": "3 views",
+          "duration": "2:02:20"
+        }
+      ]
+    },
+    {
+      "id": "wonderbound-brain-in-a-computer",
+      "track": "science",
+      "title": "The Race to Put a Brain in a Computer",
+      "commentary": "A 22-minute documentary surveying the field, placing the fruit fly simulation alongside human-neuron chips playing Doom and the people paying to have brains preserved. It is a general-audience overview rather than a demonstration of any particular model.",
+      "first_seen": "2026-11-29",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Bi8pr3bcE5U",
+          "video_id": "Bi8pr3bcE5U",
+          "title": "The Race to Put a Brain in a Computer",
+          "author": "Wonderbound",
+          "author_url": "https://www.youtube.com/@wonderboundofficial",
+          "published": "2d ago",
+          "views": "142 views",
+          "duration": "22:41"
+        }
+      ]
+    },
+    {
+      "id": "flydotai-looming-video-response",
+      "track": "viral",
+      "title": "Showing a connectome model looming video and reading the escape pathway",
+      "commentary": "fly.ai fed ordinary video to a connectome-derived model and reports that footage of a dog running at the camera lights up the giant fibre, the escape pathway a fly uses to dodge a swatter, while a calm beach scene barely registers. The account states the model runs 166,700 neurons from the real connectome with nothing trained; a looming-escape response is a behaviour the wiring is already expected to produce, and the clip does not show the output compared against recordings from live flies.",
+      "first_seen": "2026-11-29",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/flydotai/status/2126977696190116264",
+          "author": "@flydotai",
+          "text": "We showed a real fruit fly brain some videos 🪰🎬 A dog running at the camera: its escape neurons light up. That's the giant fibre, how a fly dodges a swatter. A calm beach: barely a flicker. 166,700 neurons from the real connectome, nothing trained.",
+          "published": "29 Nov 2026"
+        }
+      ]
+    },
+    {
+      "id": "sergi-nt-identity-check",
+      "track": "science",
+      "title": "Checking FlyWire's neurotransmitter predictions against RNA-seq",
+      "commentary": "A student project testing whether FlyWire's neurotransmitter predictions, which are made from electron microscopy images alone, agree with what gene expression says, using an adult optic lobe single-cell RNA-seq atlas (Özel et al., 2021). The published phase is setup rather than result: 62 optic lobe cell types were matched, 16 turned out to be in the predictor's training set and so serve as a positive control, leaving 45 types as an independent test that has not been run yet. The code is public.",
+      "first_seen": "2026-11-29",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532771273408589824/",
+          "urn": "urn:li:activity:7532771273408589824",
+          "title": "fly-optic-nt-identity, phase 0",
+          "author": "Sergi Celdrán Abraldes",
+          "author_url": "https://www.linkedin.com/in/sergiceldran/",
+          "author_title": "BSc Bioinformatics, Universitat Politècnica de Catalunya",
+          "published": "3h ago",
+          "text": "Comparing FlyWire's connectome-predicted neurotransmitter identity against an optic lobe scRNA-seq atlas. 62 cell types matched, 16 in the predictor's training set as a positive control, 45 left as the test set."
+        }
+      ]
+    },
+    {
+      "id": "neuraffica-biocompute-hackathon",
+      "track": "science",
+      "title": "A Berkeley hackathon putting the fly connectome on edge hardware",
+      "commentary": "A one-day hackathon at the Berkeley Gateway Accelerator on 5 December, run with bio-compute startup Neuraffica, challenging teams to use the fly connectome to make a machine see, move or decide better at the edge. The rules require that fly connectivity actually shape the model rather than appear on a slide, that results be compared against a standard baseline, and that the thing run on real hardware such as micro-drones or robot dogs.",
+      "first_seen": "2026-11-29",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531047418780377088/",
+          "urn": "urn:li:activity:7531047418780377088",
+          "title": "Fly Brain & Tiny Machines: A BioCompute Hackathon",
+          "author": "Matt Rappaport",
+          "author_url": "https://www.linkedin.com/in/mattrappaport-futurefrontier/",
+          "author_title": "General Partner, Berkeley Gateway Accelerator",
+          "published": "4d ago",
+          "text": "Hackathon on December 5th with Neuraffica: use the fly connectome to make a machine see, move or decide better at the edge, then measure it. The brain has to matter, compare against a baseline, run it on a real device."
+        }
+      ]
+    },
+    {
+      "id": "sosa-eye-to-optic-lobe",
+      "track": "science",
+      "title": "Mapping which patch of the world reaches each photoreceptor",
+      "commentary": "Sebastian Sosa's short films on registering a compound eye to the fruit fly optic lobe, so that a connectome response can be tied to the part of the visual field each photoreceptor sees. Framed around which neurons get the light when a wall moves toward the fly, Part 1 traces one assumption from a historical eye chart to a different motion cue; the clip pairs a housefly eye specimen with a fruit-fly brain to show why the lens has to match the input. It is methodology for interpreting simulations, not a simulation result.",
+      "first_seen": "2026-11-29",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532488686735826945/",
+          "urn": "urn:li:activity:7532488686735826945",
+          "title": "Which neurons actually get the light? Part 1",
+          "author": "Sebastian Sosa",
+          "author_url": "https://www.linkedin.com/in/sebastian-sosa-918b19184/",
+          "author_title": "Customer Foresight Engineer (AI Engineer)",
+          "published": "22h ago",
+          "text": "We can map the neurons in a fruit fly's brain. But when a wall moves toward it, which neurons actually get the light? A connectome gives us the wiring. To interpret a response, I also need to know which patch of the world reached each photoreceptor. Part 1 follows one assumption from a historical eye chart to a completely different motion cue."
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532564100036526080/",
+          "urn": "urn:li:activity:7532564100036526080",
+          "title": "Bringing the eye and the optic lobe together",
+          "author": "Sebastian Sosa",
+          "author_url": "https://www.linkedin.com/in/sebastian-sosa-918b19184/",
+          "author_title": "Customer Foresight Engineer (AI Engineer)",
+          "published": "17h ago",
+          "text": "Here's a housefly. Here's a fruit-fly brain. Look at what happens when I bring the eye and the optic lobe together. Registering two specimens is more than getting their shapes to line up. In this clip I show why matching a lens to a particular visual input matters."
         }
       ]
     }
