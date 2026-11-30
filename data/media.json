@@ -2222,6 +2222,30 @@
   ],
   "fetched": "2026-11-27"
  },
+ "x:2126798287638503736": {
+  "status": "ok",
+  "poster": "https://pbs.twimg.com/media/HYMW086WUAA7KQc.jpg",
+  "sources": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2126568475636224000/vid/avc1/320x568/VjmzlRD7Ipcp5TLD.mp4",
+    "bitrate": 632000
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2126568475636224000/vid/avc1/480x852/riEzqgM6Ba8CL3_S.mp4",
+    "bitrate": 950000
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2126568475636224000/vid/avc1/720x1280/tOlBXGcNkSFGGdbK.mp4",
+    "bitrate": 2176000
+   }
+  ],
+  "gif": false,
+  "aspect": [
+   9,
+   16
+  ],
+  "fetched": "2026-11-30"
+ },
  "x:2126977696190116264": {
   "status": "ok",
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2126977493512900608/img/-Cs8OyK_hKdRUXH1.jpg",

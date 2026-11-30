@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:20:37+00:00",
+  "updated": "2026-11-30T15:20:47+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -4558,6 +4558,164 @@
           "author_title": "Customer Foresight Engineer (AI Engineer)",
           "published": "17h ago",
           "text": "Here's a housefly. Here's a fruit-fly brain. Look at what happens when I bring the eye and the optic lobe together. Registering two specimens is more than getting their shapes to line up. In this clip I show why matching a lens to a particular visual input matters."
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=nP_XiYg1nNA",
+          "video_id": "nP_XiYg1nNA",
+          "title": "Can a digital fly see? The missing piece in a fly brain map",
+          "author": "Sebastian Sosa",
+          "author_url": "https://www.youtube.com/@sebastiansosa",
+          "published": "2 days ago",
+          "views": "4 views",
+          "duration": "5:13"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Sebasti54919704/status/2126798287638503736",
+          "author": "@Sebasti54919704",
+          "text": "Here's a housefly. Here's a fruit-fly brain. Look at what happens when I bring the eye and the optic lobe together. A clip from my fly optics experiments.",
+          "published": "28 Nov 2026"
+        }
+      ]
+    },
+    {
+      "id": "mikito3able-malecns-gguf-maze",
+      "track": "viral",
+      "title": "A MaleCNS model converted to GGUF, run on a maze",
+      "commentary": "mikito3able reports converting the MaleCNS fly brain model into GGUF, the quantised weight format used by llama.cpp, and then running it on a maze. The 32-second clip shows the result moving through the maze; the claim being demonstrated is that the conversion runs end to end, not that the fly solves the maze well. The creator's own write-up is linked from the video description.",
+      "first_seen": "2026-11-30",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=iF21Fs9sR30",
+          "video_id": "iF21Fs9sR30",
+          "title": "Fly Brain simulation on maze",
+          "author": "mikito3able",
+          "author_url": "https://www.youtube.com/channel/UCi9jMzszuEFZOY7WBDG1XqQ",
+          "published": "2 months ago",
+          "views": "544 views",
+          "duration": "0:32"
+        }
+      ]
+    },
+    {
+      "id": "brunton-walking-cpg-vnc",
+      "track": "science",
+      "title": "Hunting a walking central pattern generator in the nerve cord connectome",
+      "commentary": "A short companion video for work by Pugliese, Chou, Abe, Turcu, Lancaster, Tuthill and Brunton at the University of Washington, who built dynamic simulations of the Drosophila ventral nerve cord connectomes to look for the cells and synapses behind rhythmic leg movement. The authors state that the circuit structure of a walking central pattern generator is not known in any animal, which is the gap the simulations are aimed at. It presents a simulation result from a specific circuit hypothesis, not a whole-animal model.",
+      "first_seen": "2026-11-30",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=twAZlL6olS4",
+          "video_id": "twAZlL6olS4",
+          "title": "Connectome simulations identify a central pattern generator circuit for fly walking",
+          "author": "Bing Wen Brunton",
+          "author_url": "https://www.youtube.com/channel/UCWOKRLNMlSfPi43xFzoCkwg",
+          "published": "11 months ago",
+          "views": "2,144 views",
+          "duration": "2:19"
+        }
+      ]
+    },
+    {
+      "id": "signal-one-fly-upload-what-was-copied",
+      "track": "science",
+      "title": "A fly \"upload\": what was actually copied?",
+      "commentary": "A 14-minute explainer on the dispute over Eon Systems' description of its fly simulation as a \"brain upload\". It separates what came from the animal (FlyWire's connectome, which the video puts at 139,255 neurons and about 50 million connections) from what people built around it (the Shiu et al. 2024 model, the NeuroMechFly body in MuJoCo and a vision model), and sets out why critics call the result a model rather than an upload.",
+      "first_seen": "2026-11-30",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=raR0b95dK8U",
+          "video_id": "raR0b95dK8U",
+          "title": "A Fly \"Upload\": What Was Actually Copied?",
+          "author": "Signal One",
+          "author_url": "https://www.youtube.com/@S1_SignalOne",
+          "published": "2 days ago",
+          "views": "137 views",
+          "duration": "14:13"
+        }
+      ]
+    },
+    {
+      "id": "flywire-symposium-2025-session2",
+      "track": "science",
+      "title": "FlyWire symposium, Fall 2025: connectomics tech talks",
+      "commentary": "Session 2 of the Fall 2025 FlyWire symposium: an introduction by Arie Matsliah, a talk on inferring cell types from connectivity alone, and Dániel Barabási on the lognormal architecture of the connectome. Methods talks about analysing connectome data, not a visualization or a release; a separate video from the Session 3 entry already in this index.",
+      "first_seen": "2026-11-30",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=koaksmm9aEE",
+          "video_id": "koaksmm9aEE",
+          "title": "FlyWire Symposium Session 2",
+          "author": "FlyWire Princeton",
+          "author_url": "https://www.youtube.com/@flywireprinceton4189",
+          "published": "1y ago",
+          "views": "310 views",
+          "duration": "1:12:20"
+        }
+      ]
+    },
+    {
+      "id": "flywire-town-hall-2024-april",
+      "track": "science",
+      "title": "FlyWire town hall, April 2024",
+      "commentary": "The April 2024 FlyWire town hall, held as the BANC (brain and nerve cord) dataset opened for community proofreading. A project-status and community-process record, separate from the October 2024 and November 2022 town halls already in this index.",
+      "first_seen": "2026-11-30",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=AAIOYMw-W50",
+          "video_id": "AAIOYMw-W50",
+          "title": "FlyWire Town Hall April 4 2024",
+          "author": "FlyWire Princeton",
+          "author_url": "https://www.youtube.com/@flywireprinceton4189",
+          "published": "2y ago",
+          "views": "371 views",
+          "duration": "45:42"
+        }
+      ]
+    },
+    {
+      "id": "flywire-town-hall-2022-april",
+      "track": "science",
+      "title": "FlyWire town hall, April 2022",
+      "commentary": "The April 2022 FlyWire town hall, an update on the human-AI effort to proofread the whole fly brain wiring diagram two years before the connectome paper. A project-status record rather than a presentation of results.",
+      "first_seen": "2026-11-30",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=WHwYQHXggP8",
+          "video_id": "WHwYQHXggP8",
+          "title": "FlyWire Town Hall - Apr 8 2022",
+          "author": "FlyWire Princeton",
+          "author_url": "https://www.youtube.com/@flywireprinceton4189",
+          "published": "4y ago",
+          "views": "239 views",
+          "duration": "1:00:10"
+        }
+      ]
+    },
+    {
+      "id": "fly-connectome-competition-workshop1",
+      "track": "science",
+      "title": "Workshop 1 of the 2025 Fly Connectome Research Competition",
+      "commentary": "The first tutorial workshop of the 2025 Fly Connectome Research Competition, aimed at high-school and undergraduate entrants about to work with connectome data. Instructional; the companion to the Workshop 2 entry already in this index.",
+      "first_seen": "2026-11-30",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=UdH-_aHyV1E",
+          "video_id": "UdH-_aHyV1E",
+          "title": "Workshop 1 – 2025 Fly Connectome Research Competition",
+          "author": "Clematis Research Empowerment Hub",
+          "author_url": "https://www.youtube.com/@clematisresearch",
+          "published": "1y ago",
+          "views": "1,083 views",
+          "duration": "1:19:49"
         }
       ]
     }
