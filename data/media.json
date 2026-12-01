@@ -354,6 +354,10 @@
   "status": "novideo",
   "fetched": "2026-11-29"
  },
+ "linkedin:7533224912329629696": {
+  "status": "novideo",
+  "fetched": "2026-12-01"
+ },
  "x:1096481932211310593": {
   "status": "ok",
   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1096481601486290945/pu/img/dAZnEcnuIcNCQqoc.jpg",
@@ -401,6 +405,46 @@
    9
   ],
   "fetched": "2026-11-28"
+ },
+ "x:2030660154287644741": {
+  "status": "ok",
+  "poster": "https://pbs.twimg.com/tweet_video_thumb/HC5aiXZaQAAS9lh.jpg",
+  "sources": [
+   {
+    "url": "https://video.twimg.com/tweet_video/HC5aiXZaQAAS9lh.mp4",
+    "bitrate": 0
+   }
+  ],
+  "gif": true,
+  "aspect": [
+   2,
+   1
+  ],
+  "fetched": "2026-12-01"
+ },
+ "x:2030764512488677736": {
+  "status": "ok",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2030759639210655744/img/85DlmPkP1ms2U-JJ.jpg",
+  "sources": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2030759639210655744/vid/avc1/480x270/b7_Ch6W-hbqcujA_.mp4",
+    "bitrate": 256000
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2030759639210655744/vid/avc1/640x360/KIvfnmrg1WQF_5mc.mp4",
+    "bitrate": 832000
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2030759639210655744/vid/avc1/1280x720/MdJ-1-8-49IBCVWm.mp4",
+    "bitrate": 2176000
+   }
+  ],
+  "gif": false,
+  "aspect": [
+   16,
+   9
+  ],
+  "fetched": "2026-12-01"
  },
  "x:2095553014715093022": {
   "status": "novideo",
@@ -2269,5 +2313,29 @@
    9
   ],
   "fetched": "2026-11-29"
+ },
+ "x:2127571641064669453": {
+  "status": "ok",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2127571567433654272/img/BkDQTf9oVkIhhLek.jpg",
+  "sources": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2127571567433654272/vid/avc1/480x270/lk7Tt5YyXr3lxTw0.mp4",
+    "bitrate": 256000
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2127571567433654272/vid/avc1/640x360/GwSCB3MqfRHUP8_o.mp4",
+    "bitrate": 832000
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2127571567433654272/vid/avc1/1280x720/DQa60ZNH-xf8JknG.mp4",
+    "bitrate": 2176000
+   }
+  ],
+  "gif": false,
+  "aspect": [
+   16,
+   9
+  ],
+  "fetched": "2026-12-01"
  }
 }

@@ -11,6 +11,8 @@ __pycache__/
 _stale/git-abandoned/
 *.bundle
 publish.log
+# empty file-deletion probes left by Cowork sandbox runs
+.__deltest*
 
 # Claude Code Kanban session links (dangling symlinks break the Pages build)
 .kanban/

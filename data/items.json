@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T15:20:47+00:00",
+  "updated": "2026-12-01T15:22:08+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -549,6 +549,15 @@
           "url": "https://www.linkedin.com/posts/drewpcarson_just-when-you-think-youre-getting-used-to-activity-7436790710957375489-Q8rf",
           "author": "Drew Carson",
           "title": "Eon's fly brain connectome breakthrough"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/michaelandregg/status/2030764512488677736",
+          "author": "@michaelandregg",
+          "text": "We've uploaded a fruit fly. We took the @FlyWireNews connectome of the fruit fly brain, applied a simple neuron model (@Philip_Shiu Nature 2024) and used it to control a MuJoCo physics-simulated body, closing the loop from neural activation to action.",
+          "published": "8 Mar 2026",
+          "likes": "8,124",
+          "engagement": "8,124 likes / 232+ reposts"
         }
       ]
     },
@@ -4716,6 +4725,60 @@
           "published": "1y ago",
           "views": "1,083 views",
           "duration": "1:19:49"
+        }
+      ]
+    },
+    {
+      "id": "farel-fly-upload-recreation",
+      "track": "viral",
+      "title": "An independent recreation of the fly \"brain upload\"",
+      "commentary": "Far El's own reimplementation of the Eon Systems fly upload, posted the day Eon announced it. He describes the untrained connectome as taking actions he \"could only call fruitflyish\" and says he still has many open questions; that characterisation is his, and the post is a short clip rather than an evaluation of how fly-like the behaviour is.",
+      "first_seen": "2026-12-01",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/far__el/status/2030660154287644741",
+          "author": "@far__el",
+          "text": "i spent some time recreating the fruitfly \"brain\" upload. it's an interesting idea to simulate destructive brain uploads. the fly connectome is truly taking actions (completely untrained) that i could only call fruitflyish. i still have lots of questions so will explore this area further.",
+          "published": "8 Mar 2026",
+          "likes": "2,687",
+          "engagement": "2,687 likes / 232 reposts / 71 replies"
+        }
+      ]
+    },
+    {
+      "id": "viren-jain-latent-space-ring",
+      "track": "science",
+      "title": "Viren Jain on the fly brain's head-direction ring",
+      "commentary": "A clip from Viren Jain's (Google Research) Latent Space interview in which he describes a bump of neural activity in the fly brain that encodes the animal's current position and head direction in a ring. A researcher recounting a finding in conversation, not a data release or a demo; the clip was posted by an account that excerpts podcasts rather than by Jain or the show.",
+      "first_seen": "2026-12-01",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/AGI_Pulse/status/2127571641064669453",
+          "author": "@AGI_Pulse",
+          "text": "Viren Jain (Google Research) on Latent Space: We found a bump of neural activity in the fly brain that encodes their current position and head direction in a ring.",
+          "published": "1 Dec 2026"
+        }
+      ]
+    },
+    {
+      "id": "malecns-driving-simulator-thesis",
+      "track": "science",
+      "title": "A MaleCNS connectome model steering a car in a driving simulator",
+      "commentary": "Yechuan Wei's bachelor's thesis (Turku University of Applied Sciences) feeds camera images into the visual inputs of a MaleCNS-based model, reads descending neurons out as steering, and tunes existing connection strengths plus a small output layer with PPO. The attached GIF is, per the author, a recorded drive on an unseen road; the author says the fly learned to steer both ways and follow roads for minutes but not stably, so this shows a trained connectome-shaped controller, not an untrained fly brain driving.",
+      "first_seen": "2026-12-01",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533224912329629696/",
+          "urn": "urn:li:activity:7533224912329629696",
+          "title": "Have you ever seen a fruit fly brain drive a car?",
+          "author": "Yechuan Wei",
+          "author_url": "https://www.linkedin.com/in/yechuan-wei-78a9b0292/",
+          "author_title": "AI Application Developer",
+          "published": "21h ago",
+          "text": "Have you ever seen a fruit fly brain drive a car? For my bachelor's thesis, I tried to make one do exactly that, in a driving simulator. ... I started from MaleCNS, the complete wiring map of the male fruit fly's central nervous system, and asked: can a model built on it steer a car from camera images?"
         }
       ]
     }
