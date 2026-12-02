@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T15:22:08+00:00",
+  "updated": "2026-12-02T15:20:06+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -4460,6 +4460,17 @@
           "published": "Streamed 3h ago",
           "views": "3 views",
           "duration": "2:02:20"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=yE6a5U3vM3M",
+          "video_id": "yE6a5U3vM3M",
+          "title": "ASRM Her Brain Is the Band — Simulated Fruit Fly, 24/7 Live in a Painted World lowfi realtime/8",
+          "author": "Lord of the Flies",
+          "author_url": "https://www.youtube.com/@fly-overlord",
+          "published": "Live on 2026-12-02",
+          "views": "1 watching",
+          "duration": ""
         }
       ]
     },
@@ -4779,6 +4790,151 @@
           "author_title": "AI Application Developer",
           "published": "21h ago",
           "text": "Have you ever seen a fruit fly brain drive a car? For my bachelor's thesis, I tried to make one do exactly that, in a driving simulator. ... I started from MaleCNS, the complete wiring map of the male fruit fly's central nervous system, and asked: can a model built on it steer a car from camera images?"
+        }
+      ]
+    },
+    {
+      "id": "flywire-cell-type-atlas-supplementals",
+      "track": "science",
+      "title": "Supplemental videos for the FlyWire cell type atlas",
+      "commentary": "Two short supplemental videos Philipp Schlegel posted for \"A consensus cell type atlas from multiple connectomes\": a nine-second pass over the FlyWire connectome and a 1:16 render of its neuron superclasses. Renderings of the released dataset and its cell-type labels, not simulations, and both have a few hundred views.",
+      "first_seen": "2026-12-02",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=a7YejmMU8CI",
+          "video_id": "a7YejmMU8CI",
+          "title": "The FlyWire connectome",
+          "author": "Philipp Schlegel",
+          "author_url": "https://www.youtube.com/@philippschlegel5440",
+          "published": "3y ago",
+          "views": "274 views",
+          "duration": "0:09"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3obmOmQB0ak",
+          "video_id": "3obmOmQB0ak",
+          "title": "FlyWire Connectome Neuron Superclasses",
+          "author": "Philipp Schlegel",
+          "author_url": "https://www.youtube.com/@philippschlegel5440",
+          "published": "3y ago",
+          "views": "179 views",
+          "duration": "1:16"
+        }
+      ]
+    },
+    {
+      "id": "flywire-codex-connectivity-apps",
+      "track": "science",
+      "title": "A tour of Codex's connectivity apps",
+      "commentary": "Arie Matsliah walks through the Network, Pathways and Motifs apps in Codex, the FlyWire connectome explorer. Three minutes of interface, aimed at people about to query the data themselves; the companion to the longer Codex demo already in this index.",
+      "first_seen": "2026-12-02",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=DXvddMPhMKw",
+          "video_id": "DXvddMPhMKw",
+          "title": "FlyWire Codex Tutorial: Connectivity Apps",
+          "author": "FlyWire Princeton",
+          "author_url": "https://www.youtube.com/@flywireprinceton4189",
+          "published": "5mo ago",
+          "views": "855 views",
+          "duration": "2:59"
+        }
+      ]
+    },
+    {
+      "id": "fly-connectome-competition-workshop5",
+      "track": "science",
+      "title": "Workshop 5: exploring the complete fly CNS connectome",
+      "commentary": "A 54-minute workshop from the channel that also hosts Workshops 1 and 2 of the 2025 Fly Connectome Research Competition, this one organised around the release of the first complete connectome of an entire male Drosophila central nervous system. Instructional, for people about to work with the dataset.",
+      "first_seen": "2026-12-02",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=fvczLmiANkY",
+          "video_id": "fvczLmiANkY",
+          "title": "Workshop 5: Explore the Complete CNS Connectome of the Fly",
+          "author": "Clematis Research Empowerment Hub",
+          "author_url": "https://www.youtube.com/@clematisresearch",
+          "published": "1y ago",
+          "views": "379 views",
+          "duration": "53:44"
+        }
+      ]
+    },
+    {
+      "id": "ohm-noah-flywire-episode",
+      "track": "science",
+      "title": "A small channel's episode on the FlyWire connectome",
+      "commentary": "An eight-minute episode of a two-person show on a personal channel, with the FlyWire connectome as its subject. A conversational explainer rather than a demo, and it had 34 views when this index picked it up.",
+      "first_seen": "2026-12-02",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Ty8H9HayHAE",
+          "video_id": "Ty8H9HayHAE",
+          "title": "Ohm & Noah in the Evening Ep. 2: The FlyWire Connectome",
+          "author": "Ohm Patel",
+          "author_url": "https://www.youtube.com/@OhmPatel-q8z",
+          "published": "2w ago",
+          "views": "34 views",
+          "duration": "8:33"
+        }
+      ]
+    },
+    {
+      "id": "xenova-webgpu-fly-sim",
+      "track": "viral",
+      "title": "A MaleCNS fly simulation in hand-written WebGPU kernels",
+      "commentary": "A browser demo that runs connectivity for 166,700 MaleCNS neurons through custom WebGPU kernels on the visitor's own machine, where you paint neurons and watch the activity drive the fly's movement. The author credits GPT-6 Astra for building it. It shows the neuron-to-movement mapping working, which is not the same as a behavioural result.",
+      "first_seen": "2026-12-02",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/xenovacom/status/2096747780320498037",
+          "author": "@xenovacom",
+          "text": "Simulating a fruit fly's neural network using custom WebGPU kernels, running locally in a browser. The demo uses real connectivity data for 166,700 neurons from the MaleCNS connectome. Paint neurons and watch their activity drive the fly's movements. Built with GPT-6 Astra.",
+          "published": "2026-09-06",
+          "likes": "1,322 likes",
+          "engagement": "1,322 likes / 149 reposts / 33 replies / 159,624 views"
+        }
+      ]
+    },
+    {
+      "id": "jjs-vessel-fly-parody",
+      "track": "viral",
+      "title": "The fly-brain post template, parodied in a Roblox fandom",
+      "commentary": "A Jujutsu Shenanigans fan account reuses the Apex Legends fly-brain post almost word for word, swapping in its own game and character, and closes with the punchline that \"all neurons were completely unnecessary\". The clip is game footage beside a fly panel: a joke about the genre rather than a build, and worth keeping only as a marker of how far the template travelled.",
+      "first_seen": "2026-12-02",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/gdnotfacts/status/2100706587308646557",
+          "author": "@gdnotfacts",
+          "text": "The Fruit Fly can play Vessel on PC I trained all 166,700 neurons in the MaleCNS v1.0 fruit fly connectome to play Vessel in Jujustu Shenanigans, using YOLOv5 plus video pretraining. With using Vessel, all neurons were completely unnecessary. #JJS",
+          "published": "2026-09-17",
+          "likes": "4,443 likes",
+          "engagement": "4,443 likes / 676 reposts / 69 replies / 72,798 views"
+        }
+      ]
+    },
+    {
+      "id": "flywire-nt-animated-cover",
+      "track": "science",
+      "title": "An animated cover for the connectome's neurotransmitter atlas",
+      "commentary": "Amy Robinson Sterling shares the animated cover concept made for the paper on AI-driven neurotransmitter classification of every neuron in the fly connectome, noting that Cell did not choose it. A visualization produced around the paper rather than a result from it.",
+      "first_seen": "2026-12-02",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/amyneurons/status/1792923420268675395",
+          "author": "@amyneurons",
+          "text": "This animated cover was not chosen by @CellCellPress but the concept came out so cool I had to share! Check out the thread below for new paper ft AI-driven neurotransmitter classification of all neurons in the fly connectome. Explore the fruits of this labor at codex.flywire.ai",
+          "published": "2024-05-18",
+          "likes": "115 likes",
+          "engagement": "115 likes / 25 reposts / 1 reply / 16,072 views"
         }
       ]
     }

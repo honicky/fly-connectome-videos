@@ -33,6 +33,43 @@ Needs: a new way to get a post's activity id. Options not yet tried — the post
 (find the post entity and read its id from the same object rather than by text proximity);
 or LinkedIn's voyager API from the signed-in page session.
 
+### Tried 2026-12-02 (still blocked)
+
+Two more approaches ruled out, plus one useful check:
+
+- **Parsing the embedded JSON properly** works only where the post is server-rendered into the
+  page's hydration scripts. On the *content search* page one post's body sat 356 chars from its
+  own `urn:li:activity:` id, and that id matched the one already indexed for that post, so the
+  pairing is sound when the text is there. On `/in/<slug>/recent-activity/all/` the feed is
+  fetched client-side: neither the post bodies nor their ids are in the page. The five ids that
+  *are* present belong to other modules.
+- **Checking an id before trusting it**: an activity id is a snowflake, so
+  `new Date(Number(BigInt(id) >> 22n))` gives its post time. The five ids on one activity page
+  decoded to 2025-03 … 2026-11-05 while the visible posts were 1d and 3w old — proof they are
+  the wrong ids, and a cheap guard against ever pairing by proximity again.
+- **`read_network_requests`** starts capturing only after its first call and showed no voyager or
+  graphql traffic even after a reload, so the feed response could not be read back that way.
+
+Still untried: the post's `…` menu → "Copy link to post" plus a clipboard read, and the voyager
+API from the signed-in page session.
+
+Candidates lost this run (discovery only, no permalink) — all from
+`search/results/content/?keywords=fly connectome&datePosted="past-week"`:
+
+- **Yechuan Wei** (`/in/yechuan-wei-78a9b0292`, 1d) — BSc thesis at Turku UAS: a MaleCNS-based
+  model steering a car in a driving simulator. 817 grayscale values into 1,634 L1/L2 cells,
+  ~6.3M connections, 1,314 descending neurons read out as steering, PPO tuning existing weights,
+  trained on CSC's Roihu. Says the fly is "not a reliable driver yet". GIF of a recorded drive.
+  The strongest LinkedIn item seen so far.
+- **Eeshan Agarwal** (`/in/eeshanagarwal1`, 1w) — Hack Western 13 build: swat a fly with a
+  physical flyswatter (ESP32 IMU), fly runs 1,602 FlyWire neurons with looming detection, QNX on
+  a Pi 5, LiDAR-scanned room as the Unity level. 3rd best hardware hack.
+- **Sebastian Sosa** (`/in/sebastian-sosa-918b19184`, 3d) — part 1 of a series on which
+  photoreceptor sees which patch of the world; explainer, video unconfirmed.
+
+Sergi Celdrán Abraldes' 3d-old post is the one already indexed as `sergi-nt-identity-check`.
+Philip Fernandez and StartupHub.ai posts were link shares, not videos, so not candidates.
+
 ## Open 2026-12-01 — the Cowork scheduled task is redundant and still firing
 
 The daily job now runs twice: the launchd agent (`local.fly-connectome-daily`, 07:17 local,
