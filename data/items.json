@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T15:20:06+00:00",
+  "updated": "2026-12-03T15:22:19+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -4596,6 +4596,17 @@
           "author": "@Sebasti54919704",
           "text": "Here's a housefly. Here's a fruit-fly brain. Look at what happens when I bring the eye and the optic lobe together. A clip from my fly optics experiments.",
           "published": "28 Nov 2026"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532926993709973504/",
+          "urn": "urn:li:activity:7532926993709973504",
+          "title": "Three dots go dark",
+          "author": "Sebastian Sosa",
+          "author_url": "https://www.linkedin.com/in/sebastian-sosa-918b19184/",
+          "author_title": "Customer Foresight Engineer (AI Engineer)",
+          "published": "3d ago",
+          "text": "Three dots go dark. Is a wall coming toward you, or did something move sideways? This three-dot thought experiment makes a sensory mapping error visible. One physical location drops out and another drives two receptors. An approaching wall now supplies a different motion cue."
         }
       ]
     },
@@ -4770,6 +4781,16 @@
           "author": "@AGI_Pulse",
           "text": "Viren Jain (Google Research) on Latent Space: We found a bump of neural activity in the fly brain that encodes their current position and head direction in a ring.",
           "published": "1 Dec 2026"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0",
+          "video_id": "wxGF8K5Yk-0",
+          "title": "Ozempic is just the beginning - Viren Jain, Google Research",
+          "author": "Latent Space",
+          "published": "2 days ago",
+          "views": "4,963 views",
+          "duration": "1:21:15"
         }
       ]
     },
@@ -4935,6 +4956,137 @@
           "published": "2024-05-18",
           "likes": "115 likes",
           "engagement": "115 likes / 25 reposts / 1 reply / 16,072 views"
+        }
+      ]
+    },
+    {
+      "id": "ack3-solidity-fuzzing-race",
+      "track": "viral",
+      "title": "A fly brain raced against two Solidity fuzzers",
+      "commentary": "ack3 gave a fruit fly connectome model, Echidna and Wake the same 6,000 transactions against one Solidity maze contract and reports how many distinct assertions each reached. The comparison is the channel's own on a single contrived target, and the 25-second clip shows the resulting scoreboard rather than how the connectome model chose its transactions.",
+      "first_seen": "2026-12-03",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=A6clj1IoYqk",
+          "video_id": "A6clj1IoYqk",
+          "title": "Fruit fly connectome vs Echidna and Wake: a Solidity fuzzing race",
+          "author": "ack3",
+          "published": "9 days ago",
+          "views": "10 views",
+          "duration": "0:25"
+        }
+      ]
+    },
+    {
+      "id": "valancess-minecraft-malecns",
+      "track": "viral",
+      "title": "Another MaleCNS fly brain wired into Minecraft",
+      "commentary": "A 15-minute build in which the creator says they wired the male fruit fly connectome, which they give as MaleCNS v1.0 and 118,820 neurons, into Minecraft. It is one of several independent Minecraft wirings already in this index; the video had roughly 140 views when indexed, and the fidelity of the hookup is the creator's account rather than anything the recording verifies.",
+      "first_seen": "2026-12-03",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=d9xVMR0qgnw",
+          "video_id": "d9xVMR0qgnw",
+          "title": "What If a Real Fruit Fly Played Minecraft? (118,820 Real Neurons!)",
+          "author": "valancess",
+          "published": "2 days ago",
+          "views": "141 views",
+          "duration": "15:05"
+        }
+      ]
+    },
+    {
+      "id": "flywire-feedforward-sort-lecture",
+      "track": "science",
+      "title": "FlyWire Data Challenge award lecture: feedforward sort",
+      "commentary": "The winners' lecture for FlyWire's Feedforward Sort with Minimum Feedback challenge, posted by the project's own channel. It is a talk about ordering the connectome graph to minimise feedback edges, recorded about two years before the MaleCNS release, rather than a visualization or a new result.",
+      "first_seen": "2026-12-03",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=JsC5N1V0zjc",
+          "video_id": "JsC5N1V0zjc",
+          "title": "FlyWire Data Challenge Award Lecture: Feedforward Sort",
+          "author": "FlyWire Princeton",
+          "author_url": "https://www.youtube.com/@flywireprinceton4189",
+          "published": "2 years ago",
+          "views": "523 views",
+          "duration": "1:08:47"
+        }
+      ]
+    },
+    {
+      "id": "flywire-codex-100k-users",
+      "track": "science",
+      "title": "FlyWire Codex passes 100,000 users",
+      "commentary": "A 56-second announcement from FlyWire's channel that Codex, its connectome browser at codex.flywire.ai, has passed 100,000 users. It marks the tool's reach rather than reporting a finding, and the figure is the project's own.",
+      "first_seen": "2026-12-03",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=smohytAU8k4",
+          "video_id": "smohytAU8k4",
+          "title": "FlyWire Codex just passed 100,000 users!",
+          "author": "FlyWire Princeton",
+          "author_url": "https://www.youtube.com/@flywireprinceton4189",
+          "published": "1 month ago",
+          "views": "240 views",
+          "duration": "0:56"
+        }
+      ]
+    },
+    {
+      "id": "sosa-fly-optics-part-2",
+      "track": "science",
+      "title": "Testing whether a digital fly sees what a real fly sees",
+      "commentary": "Part 2 of Sebastian Sosa's fly-optics series: he replays published living-fly visual experiments on a model eye built on MaleCNS anatomy. By his account a revised fit cut median voltage error from 0.90 to 0.41 mV on held-out flicker sequences, yet two moving spots that separate in the living recording still merged in the replay. It is a check on the simulated visual input, not a finding about the brain model downstream of it.",
+      "first_seen": "2026-12-03",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=FoiqXm3TTew",
+          "video_id": "FoiqXm3TTew",
+          "title": "How do you test whether a digital fly sees what a real fly sees?",
+          "author": "Sebastian Sosa",
+          "author_url": "https://www.youtube.com/@sebastiansosa3072",
+          "published": "4 days ago",
+          "views": "3 views",
+          "duration": "4:06"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532851180939620352/",
+          "urn": "urn:li:activity:7532851180939620352",
+          "title": "A convincing wrong answer: Part 2",
+          "author": "Sebastian Sosa",
+          "author_url": "https://www.linkedin.com/in/sebastian-sosa-918b19184/",
+          "author_title": "Customer Foresight Engineer (AI Engineer)",
+          "published": "3d ago",
+          "text": "If the simulated eye sees the wrong scene, a perfectly good brain map can give you a very convincing wrong answer. Part 2 follows the comparison from the stimulus to the measurement. The flicker fit improved on held-out data. The two-spot test exposes a spatial error that the flicker score alone would have hidden."
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533214167873531904/",
+          "urn": "urn:li:activity:7533214167873531904",
+          "title": "A fly inside a striped drum",
+          "author": "Sebastian Sosa",
+          "author_url": "https://www.linkedin.com/in/sebastian-sosa-918b19184/",
+          "author_title": "Customer Foresight Engineer (AI Engineer)",
+          "published": "2d ago",
+          "text": "Put a fly inside a striped drum and turn the drum. Which way does the fly try to turn? A single-cell voltage trace and a whole-animal turning response constrain different parts of a simulation. This clip shows the two experimental setups and what each measures."
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533289055384584193/",
+          "urn": "urn:li:activity:7533289055384584193",
+          "title": "Starting a signal inside the jump circuit versus outside the eye",
+          "author": "Sebastian Sosa",
+          "author_url": "https://www.linkedin.com/in/sebastian-sosa-918b19184/",
+          "author_title": "Customer Foresight Engineer (AI Engineer)",
+          "published": "2d ago",
+          "text": "You can start a signal inside a fly's jump circuit. What changes when you start with light outside its eye? Circuit stimulation lets us follow a signal through known wiring. Visual stimulation also tests the path from a scene through the eye. That distinction is why I started working on fly optics."
         }
       ]
     }

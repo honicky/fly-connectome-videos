@@ -70,6 +70,68 @@ Candidates lost this run (discovery only, no permalink) — all from
 Sergi Celdrán Abraldes' 3d-old post is the one already indexed as `sergi-nt-identity-check`.
 Philip Fernandez and StartupHub.ai posts were link shares, not videos, so not candidates.
 
+### Tried 2026-12-03 (still blocked, and it corrects the 12-02 note above)
+
+Three approaches ruled out, and one earlier finding no longer holds:
+
+- **The content-search page no longer carries its own post ids.** The 12-02 note says a post body on
+  `search/results/content/` sat 356 chars from its own `urn:li:activity:` id and that pairing there was
+  sound. That is no longer true. The whole page holds only **6** unique urns (3 activity + 3 share), and
+  the snowflake guard decodes them to 2026-11-28, 11-29 and 11-30 while the three posts wanted were 4h,
+  19h and 2d old. The nearest urn to each post body was 164k-256k chars away. The content search feed is
+  now client-rendered like `/recent-activity/all/`, so both pages fail the same way.
+- **React props and fiber walk.** Reading `__reactProps$*` / `__reactFiber$*` off each post container and
+  walking up 14 ancestors yields urns only at `up:8`, and the same 6 wrong ids for all three posts.
+- **The same walk with the fiber graph blocked** (`return`, `child`, `sibling`, `stateNode`, `alternate`,
+  `_owner`, ...) so the scan cannot escape into shared state: unchanged, same 6 ids. The per-post activity
+  id is genuinely not in the props, not merely hidden behind a bad traversal.
+- The snowflake guard from 12-02 earned its keep, catching all three false pairings. Any candidate id whose
+  decoded time does not match the post's visible age is the wrong id; check before trusting one.
+
+Still untried, unchanged from 12-02: the post's `...` menu -> "Copy link to post" plus a clipboard read,
+and the voyager API from the signed-in page session.
+
+Candidates lost this run (discovery only, no permalink), all from
+`search/results/content/?keywords=fly connectome&datePosted="past-week"`:
+
+- **ELEKS** (company page, 4h) - 10,000 neurons and 180,000 directed connections taken from a fruit fly
+  connectome and used as the backbone of an edge AI model for a pasteurisation line: under 4 MB, ~21 ms
+  predictions, each sensor reporting on its own clock with no shared time grid. Explained by Volodymyr
+  Getmanskyi, their Head of AI Office. The most interesting non-game application seen so far.
+- **Sergey Lyakh / Сергей Лях** (director, 19h) - "From Topology to Traversal v3.0.0": two embodied
+  agents, Adam and Eva, combining a 166,700-neuron fruit fly connectome, active inference and a 16 KB 3D
+  voxel planner in Rust, run for more than 16M steps in a live Minecraft testbed with zero LLM calls. Claims
+  learned macro-skills cut late beam-search expansions by 74.1% and counterfactual credit assignment cut
+  upstream belief drift 27.5-fold; the first locked LEGO EV3 test went 0 for 10, was kept in the record, and
+  went 10 for 10 after a coordinate-frame fix. Streams the agents live on Kick, so there is playable video.
+- **Yechuan Wei** (2d) - the Turku UAS driving-simulator thesis, first seen 2026-12-01 and still the
+  strongest LinkedIn item; see the 12-01 entry above for its details.
+
+### RESOLVED 2026-12-03 (launchd run) — "Copy link to post" works
+
+The untried `...` menu route works, and no clipboard read is needed. On the content search
+page, in Claude in Chrome:
+
+1. Wrap `navigator.clipboard.writeText` so each call also pushes its argument onto
+   `window.__clip`.
+2. For each post, click `button[aria-label="Open control menu for post by <author>"]`, then the
+   menu entry whose text is exactly `Copy link to post`. Plain JS `.click()` is enough.
+3. `window.__clip` now holds a short link, `https://lnkd.in/p/<code>`.
+4. Fetch that link with `python3` (urllib, browser User-Agent, no login). It redirects to the
+   public `/posts/...` page, whose HTML has `data-activity-urn="urn:li:activity:<id>"` on the
+   main post. Use that id, not the `share-`/`ugcPost-` number in the redirected URL: they
+   differ, and `build.py` matches `activity`.
+
+The snowflake guard passed for all four posts tried (Wei, ELEKS, Lyakh, Sosa). The public post
+page also says whether the post has native video (`feed-native-video-content`) or only an image
+(`feed-images-content`), and lists the author's other recent posts with their activity ids.
+
+The "candidates lost" lists above are partly stale: Yechuan Wei
+(`malecns-driving-simulator-thesis`), Eeshan Agarwal (`hackwestern-flyswatter-game`) and Sosa's
+part 1 (`sosa-eye-to-optic-lobe`) were already in `data/items.json`. ELEKS and Lyakh were
+checked and left out on purpose: neither post has a video (an image plus an article link, and
+text plus a Kick stream link).
+
 ## Open 2026-12-01 — the Cowork scheduled task is redundant and still firing
 
 The daily job now runs twice: the launchd agent (`local.fly-connectome-daily`, 07:17 local,

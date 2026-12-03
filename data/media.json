@@ -354,9 +354,69 @@
   "status": "novideo",
   "fetched": "2026-11-29"
  },
+ "linkedin:7532851180939620352": {
+  "status": "ok",
+  "poster": "https://media.licdn.com/dms/image/v2/D5605AQEiLxpp1NIG6Q/videocover-high/B56aIgwvQvKoBI-/0/1795845986860?e=2147483647&v=beta&t=o1E08mECo-w6UEmW19LBYWdZzdpwXixn6UQ9zJr3xC4",
+  "sources": [
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D5605AQEiLxpp1NIG6Q/mp4-640p-30fp-crf28/B56aIgwvQvKoB0-/0/1795846004240?e=2147483647&v=beta&t=ARRxGYgLIFIVJfmaHOA7Ds8w_Kvt2iqTE4P7rcKwAWo",
+    "bitrate": 271978
+   },
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D5605AQEiLxpp1NIG6Q/mp4-720p-30fp-crf28/B56aIgwvQvKoB4-/0/1795846004239?e=2147483647&v=beta&t=E-Fq-KYS3ieBOH1qgvF9vizkJRQ06X2AZX2qmGD2asY",
+    "bitrate": 386771
+   }
+  ],
+  "fetched": "2026-12-03"
+ },
+ "linkedin:7532926993709973504": {
+  "status": "ok",
+  "poster": "https://media.licdn.com/dms/image/v2/D5605AQEO8ECg_Kip6g/videocover-high/B56aIgxEGZIoBI-/0/1795846065471?e=2147483647&v=beta&t=J7cqcWEtmYxMhIFlLdd91Rn8XVOpIjJIJubtlGATsB0",
+  "sources": [
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D5605AQEO8ECg_Kip6g/mp4-640p-30fp-crf28/B56aIgxEGZIoB0-/0/1795846070222?e=2147483647&v=beta&t=iEI4N_ZJdxIPRiPH40ho1BTObJ1QDKBWFg_ngOfefQg",
+    "bitrate": 265579
+   },
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D5605AQEO8ECg_Kip6g/mp4-720p-30fp-crf28/B56aIgxEGZIoB4-/0/1795846072532?e=2147483647&v=beta&t=uD-iuNFMOoFm5yqT8L4ojt1L_CPBgy-PcUFMBCSldJ4",
+    "bitrate": 382278
+   }
+  ],
+  "fetched": "2026-12-03"
+ },
+ "linkedin:7533214167873531904": {
+  "status": "ok",
+  "poster": "https://media.licdn.com/dms/image/v2/D5605AQF4_ss2h1X7MA/videocover-high/B56aIgxaTHK4BI-/0/1795846156191?e=2147483647&v=beta&t=Sf-OXVwWPjmlWivZzj1q6nUUOytXDBGKPE-CLibasCE",
+  "sources": [
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D5605AQF4_ss2h1X7MA/mp4-640p-30fp-crf28/B56aIgxaTHK4B0-/0/1795846160864?e=2147483647&v=beta&t=LQb_Gy0TH_IQfhsbnrFYyoDv9NKOMmWjkqXHNM0YID8",
+    "bitrate": 269210
+   },
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D5605AQF4_ss2h1X7MA/mp4-720p-30fp-crf28/B56aIgxaTHK4B4-/0/1795846161869?e=2147483647&v=beta&t=NpfNdG3yFf7jgk58LVQ0e-QNRDUASYJmmAUL3y3gqf0",
+    "bitrate": 381250
+   }
+  ],
+  "fetched": "2026-12-03"
+ },
  "linkedin:7533224912329629696": {
   "status": "novideo",
   "fetched": "2026-12-01"
+ },
+ "linkedin:7533289055384584193": {
+  "status": "ok",
+  "poster": "https://media.licdn.com/dms/image/v2/D5605AQFGSV-vKE606Q/videocover-high/B56aIgxhIrH0BI-/0/1795846183769?e=2147483647&v=beta&t=ivbZvMxGY4pM1EnHkiqC8jTe5kpFoLE5KGAwCyaHHus",
+  "sources": [
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D5605AQFGSV-vKE606Q/mp4-640p-30fp-crf28/B56aIgxhIrH0B0-/0/1795846187029?e=2147483647&v=beta&t=gJLMfzdS9JpesRB0xTRiBQusdbLwqJokejCvXCwLc7s",
+    "bitrate": 274634
+   },
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D5605AQFGSV-vKE606Q/mp4-720p-30fp-crf28/B56aIgxhIrH0B4-/0/1795846187028?e=2147483647&v=beta&t=If1Z66yI7JM1Mir-LnJsIyg3TpDrLOV8eBNuCQA2cg8",
+    "bitrate": 390081
+   }
+  ],
+  "fetched": "2026-12-03"
  },
  "x:1096481932211310593": {
   "status": "ok",

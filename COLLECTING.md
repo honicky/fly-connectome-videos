@@ -144,8 +144,16 @@ https://www.linkedin.com/search/results/content/?keywords=connectome%20fly%20bra
 `get_page_text` returns author names, headlines, relative timestamps and post
 bodies. It does **not** return permalinks.
 
-**Permalinks** — for each author found, open their activity page and pair URNs to
-post text:
+**Permalinks (working method, 2026-12-03)** — the activity-page extractor below stopped
+working on 2026-12-01. Use the post's own menu instead, on the search page: wrap
+`navigator.clipboard.writeText` to record its argument in a page variable, click
+`Open control menu for post by <author>` then `Copy link to post`, and read the
+`https://lnkd.in/p/<code>` short link back. Fetch it with `python3` (no login needed) and take
+`data-activity-urn` from the redirected public post page. Full steps and caveats:
+`PIPELINE-BLOCKED.md`, "RESOLVED 2026-12-03".
+
+**Permalinks (old method, broken since 2026-12-01)** — for each author found, open their
+activity page and pair URNs to post text:
 
 ```
 https://www.linkedin.com/in/<slug>/recent-activity/all/
