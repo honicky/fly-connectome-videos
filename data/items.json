@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:22:19+00:00",
+  "updated": "2026-12-04T15:21:40+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -558,6 +558,17 @@
           "published": "8 Mar 2026",
           "likes": "8,124",
           "engagement": "8,124 likes / 232+ reposts"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=EZRQ-PZj6VM",
+          "video_id": "EZRQ-PZj6VM",
+          "title": "Scientist Just Uploaded Fly Brain to Computer",
+          "author": "Dr Ben Miles",
+          "author_url": "https://www.youtube.com/@DrBenMiles",
+          "published": "Mar 12, 2026",
+          "views": "1,718,194 views",
+          "duration": "1:17"
         }
       ]
     },
@@ -5087,6 +5098,66 @@
           "author_title": "Customer Foresight Engineer (AI Engineer)",
           "published": "2d ago",
           "text": "You can start a signal inside a fly's jump circuit. What changes when you start with light outside its eye? Circuit stimulation lets us follow a signal through known wiring. Visual stimulation also tests the path from a scene through the eye. That distinction is why I started working on fly optics."
+        }
+      ]
+    },
+    {
+      "id": "frankenfly-browser-lab",
+      "track": "viral",
+      "title": "Frankenfly: a MaleCNS model you can lesion in the browser",
+      "commentary": "A Kiroween 2026 hackathon entry that runs a MaleCNS v1.0 model in the browser on the visitor's own graphics card; the creator states 166,700 neurons and 25.6 million connections, with controls to stimulate it, cut connections, silence cell types or scramble the wiring. A second mode attaches the same model to a six-legged physics body in a 3D platformer, with a scoreboard that, by the creator's description, separates what the brain did from what the surrounding code did. The demo and MIT-licensed source are public, so that split can be checked rather than taken on trust.",
+      "first_seen": "2026-12-04",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=2z7BbbrFZdU",
+          "video_id": "2z7BbbrFZdU",
+          "title": "Frankenfly: a real fruit fly's brain, live in your browser | Kiroween 2026",
+          "author": "Tanishq",
+          "author_url": "https://www.youtube.com/@Tanishq1601",
+          "published": "Dec 4, 2026",
+          "views": "No views",
+          "duration": "2:23"
+        }
+      ]
+    },
+    {
+      "id": "jjs-two-flies-fight",
+      "track": "viral",
+      "title": "Two fly brains set to fight each other in Jujutsu Shenanigans",
+      "commentary": "A two-minute Roblox clip billed as two fly brains fighting each other in Jujutsu Shenanigans. The description gives no detail on the model, which connectome it uses or how its output becomes game input, so the clip shows a fight and not what is driving it.",
+      "first_seen": "2026-12-04",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=KC7-fpjIRN4",
+          "video_id": "KC7-fpjIRN4",
+          "title": "I Made Two Real Flies Brain Fight Each other in JJS",
+          "author": "Evoke",
+          "author_url": "https://www.youtube.com/@FakeEvoke",
+          "published": "Sep 21, 2026",
+          "views": "152,980 views",
+          "duration": "2:01"
+        }
+      ]
+    },
+    {
+      "id": "fly-mario3-live-training",
+      "track": "viral",
+      "title": "A FlyWire model training on Super Mario Bros. 3, streamed live",
+      "commentary": "A livestream of more than two hours showing a FlyWire-based model being trained on World 1-1 of Super Mario Bros. 3, separate from the two Super Mario builds already in this index. The channel states 138,639 neurons and 15,091,983 connections with the wiring frozen, a policy trained with PPO plus self-imitation, and game RAM used only for reward. It also says the model had not finished the level, so this is a record of training in progress, not of a fly brain beating the game.",
+      "first_seen": "2026-12-04",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=f1QZbPOeSEI",
+          "video_id": "f1QZbPOeSEI",
+          "title": "Fruit Fly Brain Playing Mario 3 LIVE",
+          "author": "Beyond Prompting",
+          "author_url": "https://www.youtube.com/@BeyondPrompting",
+          "published": "Sep 23, 2026",
+          "views": "889 views",
+          "duration": "2:14:50"
         }
       ]
     }

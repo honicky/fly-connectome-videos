@@ -70,7 +70,23 @@ Candidates lost this run (discovery only, no permalink) — all from
 Sergi Celdrán Abraldes' 3d-old post is the one already indexed as `sergi-nt-identity-check`.
 Philip Fernandez and StartupHub.ai posts were link shares, not videos, so not candidates.
 
-### Tried 2026-12-03 (still blocked, and it corrects the 12-02 note above)
+### Tried 2026-12-03 - and the blocker looks sandbox-specific, not global
+
+**Read this first.** The same day's launchd run added `sosa-fly-optics-part-2` with three working LinkedIn
+permalinks (`urn:li:activity:7532851180939620352`, `...7533214167873531904`, `...7533289055384584193`). All
+three pass the snowflake guard: they decode to 2026-11-29, 11-30 and 11-30 against stated ages of 3d, 2d and
+2d, so they are genuine, not mis-paired. The launchd run therefore has a working extraction path that the
+Cowork sandbox run does not - most likely the local session's clipboard, i.e. the `...` menu -> "Copy link to
+post" route that both earlier entries list as untried.
+
+So this open item is probably mis-stated. It is not "LinkedIn permalinks cannot be extracted"; it is "the
+Cowork sandbox run cannot extract them, and the launchd run can". Since launchd is the intended runner and
+the sandbox task is redundant anyway (see the next section), this may not be worth fixing at all - deleting
+the Cowork task would close it. Worth confirming how the launchd run gets the ids before closing it, and
+recording that method here.
+
+The rest of this section is what the sandbox run ruled out, which still stands for the sandbox:
+
 
 Three approaches ruled out, and one earlier finding no longer holds:
 
