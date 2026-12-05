@@ -418,6 +418,36 @@
   ],
   "fetched": "2026-12-03"
  },
+ "linkedin:7534754655092936704": {
+  "status": "ok",
+  "poster": "https://media.licdn.com/dms/image/v2/D4D05AQEFP2x99SQMnQ/videocover-high/B4DaJDTXNdIcBM-/0/1796425482410?e=2147483647&v=beta&t=v6L9v53TPZAeyISHe5slpdiBkR8u-O6m27eV-K8tyrM",
+  "sources": [
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQEFP2x99SQMnQ/mp4-640p-30fp-crf28/B4DaJDTXNdIcB4-/0/1796425491319?e=2147483647&v=beta&t=LuzALZ9fhgEqUAXANPPSvOA6UwkswVLdXn9WbYSQsX8",
+    "bitrate": 713773
+   },
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQEFP2x99SQMnQ/mp4-720p-30fp-crf28/B4DaJDTXNdIcB8-/0/1796425491318?e=2147483647&v=beta&t=2YiwYbtDNJXScjKfubTj-xH0itGiiknoemcIH5cjtns",
+    "bitrate": 982198
+   }
+  ],
+  "fetched": "2026-12-05"
+ },
+ "linkedin:7534980491217854464": {
+  "status": "ok",
+  "poster": "https://media.licdn.com/dms/image/v2/D4D05AQEIGYwRqAafRw/videocover-high/B4DaJGgxW8IcBM-/0/1796479329548?e=2147483647&v=beta&t=5KRCNj2aVFc3ht6s09ikp0N78eMued1FgpT40IFKmVI",
+  "sources": [
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQEIGYwRqAafRw/mp4-640p-30fp-crf28/B4DaJGgxW8IcB4-/0/1796479334659?e=2147483647&v=beta&t=WhyR-omYUV7v6QR0PTrxP0NgkV-LpeJbFbbRozYzHsU",
+    "bitrate": 324783
+   },
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQEIGYwRqAafRw/mp4-720p-30fp-crf28/B4DaJGgxW8IcB8-/0/1796479334659?e=2147483647&v=beta&t=s7aGkIWwQl_2mi-TtauziQl3iOl0FHNXRmDrXvHQj9A",
+    "bitrate": 437265
+   }
+  ],
+  "fetched": "2026-12-05"
+ },
  "x:1096481932211310593": {
   "status": "ok",
   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1096481601486290945/pu/img/dAZnEcnuIcNCQqoc.jpg",
@@ -2469,5 +2499,29 @@
    9
   ],
   "fetched": "2026-12-01"
+ },
+ "x:2128078212022542832": {
+  "status": "ok",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2128077657413754880/img/rZwCYMljyLLCqrgb.jpg",
+  "sources": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2128077657413754880/vid/avc1/320x568/_XsgNwUM8OlNafBC.mp4?tag=14",
+    "bitrate": 632000
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2128077657413754880/vid/avc1/480x852/01nrJslL-c76UNIO.mp4?tag=14",
+    "bitrate": 950000
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2128077657413754880/vid/avc1/720x1280/T7z6_eclOsRXXB1S.mp4?tag=14",
+    "bitrate": 2176000
+   }
+  ],
+  "gif": false,
+  "aspect": [
+   9,
+   16
+  ],
+  "fetched": "2026-12-05"
  }
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T15:21:40+00:00",
+  "updated": "2026-12-05T15:22:06+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -5158,6 +5158,62 @@
           "published": "Sep 23, 2026",
           "views": "889 views",
           "duration": "2:14:50"
+        }
+      ]
+    },
+    {
+      "id": "sugirov-unitree-g1-fly-escape",
+      "track": "viral",
+      "title": "A FlyWire escape circuit telling a Unitree G1 humanoid when to dodge",
+      "commentary": "A spiking model of the FlyWire connectome (the author states 138,639 neurons, using the LIF model from Shiu et al. 2024 ported to GPU) decides whether and in which direction a Unitree G1 humanoid should step away from an approaching person; the video shows approaches on the real robot from several angles beside the model's activity. The author is explicit that the fly model only makes the flee-and-direction decision, while object detection from depth camera and lidar, thresholds, dodge strength and walking are his own engineering plus Unitree's stock controller. He also reports that specificity was only partly confirmed, because a control stimulus drove the giant fibre too, later and more weakly.",
+      "first_seen": "2026-12-05",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534980491217854464/",
+          "urn": "urn:li:activity:7534980491217854464",
+          "title": "Fruit fly brain model on a Unitree G1 humanoid",
+          "author": "Meirambek Sugirov",
+          "author_url": "https://www.linkedin.com/in/meirambek-sugirov-a20a10306/",
+          "author_title": "Robotics & Physical AI Developer",
+          "published": "5 Dec 2026",
+          "text": "I hooked up a whole fruit fly brain model to a Unitree G1 humanoid so it can dodge people coming from any direction. The brain only handles high-level decisions, meaning whether to flee and which way to go."
+        }
+      ]
+    },
+    {
+      "id": "fukaya-flywire-credit-risk",
+      "track": "viral",
+      "title": "A FlyWire connectome pitched as a credit-risk model",
+      "commentary": "A short presenter-led clip, in Portuguese, of a credit-risk scoring demo that the author says he trained on the FlyWire connectome. The post gives no neuron count, benchmark or comparison with a conventional credit model, so its headline question, whether a fly brain could beat a credit model, is left unanswered. The further claims that the same model flies, feels hunger and fear, and shares what it learns across a swarm are the author's and are not demonstrated in the post.",
+      "first_seen": "2026-12-05",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534754655092936704/",
+          "urn": "urn:li:activity:7534754655092936704",
+          "title": "Fly connectome for credit risk analysis",
+          "author": "Marcos Fukaya",
+          "author_url": "https://www.linkedin.com/in/marcosfukaya/",
+          "author_title": "Head of Pre-Sales, FinTech",
+          "published": "4 Dec 2026",
+          "text": "What if a fly's brain, mapped by scientists at Princeton and Cambridge, could beat your credit model? I trained a real fly connectome from the FlyWire project to analyze credit risk."
+        }
+      ]
+    },
+    {
+      "id": "six-fly-brains-virtual-carnival",
+      "track": "viral",
+      "title": "Six fly brains in a virtual carnival",
+      "commentary": "A short phone-shot clip of a monitor showing six fly avatars in a striped tent with a checkerboard floor, captioned \"I put 6 fruit fly brains into a virtual carnival\". It was posted by a meme account alongside a joke about what the internet does with connectome data, with no credit and no technical detail, so who built it and what model, if any, drives the flies is not stated.",
+      "first_seen": "2026-12-05",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Skyline_Husky/status/2128078212022542832",
+          "author": "@Skyline_Husky",
+          "text": "SCIENTISTS: Hey we fully mapped a fruit fly brain and uploaded what is essentially its conciseness to the internet. INTERNET USERS: Ok so now in front of god and man i will now commit atrocities to this fly for memes",
+          "published": "2 Dec 2026"
         }
       ]
     }
