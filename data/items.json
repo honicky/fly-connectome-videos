@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T15:22:06+00:00",
+  "updated": "2026-12-06T15:21:59+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -4558,6 +4558,14 @@
           "author_title": "General Partner, Berkeley Gateway Accelerator",
           "published": "4d ago",
           "text": "Hackathon on December 5th with Neuraffica: use the fly connectome to make a machine see, move or decide better at the edge, then measure it. The brain has to matter, compare against a baseline, run it on a real device."
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/sakows/status/2129558077733310670",
+          "author": "@sakows",
+          "text": "Engineering is moving from desks to floor. Great demos today at the Fly Brain & Tiny Machine hackathon! If you wanna get sense what is hacking look like today, check them out!",
+          "published": "6 Dec 2026",
+          "views": "35"
         }
       ]
     },
@@ -5214,6 +5222,44 @@
           "author": "@Skyline_Husky",
           "text": "SCIENTISTS: Hey we fully mapped a fruit fly brain and uploaded what is essentially its conciseness to the internet. INTERNET USERS: Ok so now in front of god and man i will now commit atrocities to this fly for memes",
           "published": "2 Dec 2026"
+        }
+      ]
+    },
+    {
+      "id": "robot-dog-hello-world-fly-brain",
+      "track": "viral",
+      "title": "A robot dog saying hello \"from my fly brain\"",
+      "commentary": "An eight-second clip of a small yellow quadruped robot moving on a desk, captioned \"hello world (sent from my fly brain)\" and posted by a Berkeley student the night of the Fly Brain & Tiny Machines hackathon, where a sponsor had said it would supply robot dogs. The post gives no technical detail and does not mention the hackathon, so what part of the fly connectome, if any, drives the robot is not stated.",
+      "first_seen": "2026-12-06",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/mohul_shukla/status/2129443141124268172",
+          "author": "@mohul_shukla",
+          "text": "hello world (sent from my fly brain)",
+          "published": "6 Dec 2026",
+          "likes": "20",
+          "views": "404"
+        }
+      ]
+    },
+    {
+      "id": "robot831-are-virtual-flies-sentient",
+      "track": "viral",
+      "title": "A gaming channel asks whether virtual flies are sentient",
+      "commentary": "A seven-and-a-half-minute video essay from a gaming channel on whether simulated flies are sentient. Its credits list FlyWire's published renders, MaleCNS v1.0 data that the channel says it simulated and rendered itself, and the Shiu et al. feeding model; the question in the title is the channel's framing, not something those sources claim to answer.",
+      "first_seen": "2026-12-06",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=WsIiULTCqTE",
+          "video_id": "WsIiULTCqTE",
+          "title": "Are Virtual Flies Sentient?",
+          "author": "Robot831",
+          "author_url": "https://www.youtube.com/@Robot831",
+          "published": "Sep 23, 2026",
+          "views": "955,569 views",
+          "duration": "7:36"
         }
       ]
     }
