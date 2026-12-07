@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T15:21:59+00:00",
+  "updated": "2026-12-07T15:19:48+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -5260,6 +5260,44 @@
           "published": "Sep 23, 2026",
           "views": "955,569 views",
           "duration": "7:36"
+        }
+      ]
+    },
+    {
+      "id": "chetaslua-fly-and-riscv-inside-qwen4",
+      "track": "viral",
+      "title": "A fly brain and a RISC-V computer inside Qwen4",
+      "commentary": "A follow-up to the author's earlier demo of a RISC-V processor built from 16 extra transformer layers in Qwen4: per the post, all 138,639 FlyWire neurons now run alongside that in-weights computer, and the fly plays DOOM on it. The \"4x faster in calculation\" figure and the DOOM claim are the author's; the post links no code or measurements, and it does not say what counts as the fly playing.",
+      "first_seen": "2026-12-07",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/chetaslua/status/2129606074940657782",
+          "author": "@chetaslua",
+          "text": "We put a real fruit fly brain and computer inside Qwen4. all 138,639 neurons from FlyWire, running next to the computer that lives in its weights. 4x times faster in calculation and fly can play DOOM inside qwen using computer that is also inside it",
+          "published": "6 Dec 2026",
+          "likes": "97",
+          "views": "7,929"
+        }
+      ]
+    },
+    {
+      "id": "connectomics-competition-2026-workshop1",
+      "track": "science",
+      "title": "Workshop 1 of the 2026–2027 Connectomics Research Competition",
+      "commentary": "The opening workshop of this year's student competition from the channel behind the 2025 Fly Connectome Research Competition workshops, now widened to two tracks: synapse-level fly connectomics and human functional connectomics. Two PhD students introduce the field and the competition format, then Neuroglancer and neuPrint for the fly track. Instructional, for entrants about to work with the data.",
+      "first_seen": "2026-12-07",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=r5fexmWFlaU",
+          "video_id": "r5fexmWFlaU",
+          "title": "Workshop 1: Connectome 2026–2027",
+          "author": "Clematis Research Empowerment Hub",
+          "author_url": "https://www.youtube.com/@clematisresearch",
+          "published": "Dec 5, 2026",
+          "views": "142 views",
+          "duration": "1:18:42"
         }
       ]
     }

@@ -2571,5 +2571,29 @@
    16
   ],
   "fetched": "2026-12-06"
+ },
+ "x:2129606074940657782": {
+  "status": "ok",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2129605888294187009/img/sxAqX_miTadPVlny.jpg",
+  "sources": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2129605888294187009/vid/avc1/480x270/aInvDRUAZBgSBPdV.mp4",
+    "bitrate": 256000
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2129605888294187009/vid/avc1/640x360/IkYAsx0_0yYMogsJ.mp4",
+    "bitrate": 832000
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2129605888294187009/vid/avc1/1280x720/OakSsGE-36IwLVvS.mp4",
+    "bitrate": 2176000
+   }
+  ],
+  "gif": false,
+  "aspect": [
+   16,
+   9
+  ],
+  "fetched": "2026-12-07"
  }
 }
