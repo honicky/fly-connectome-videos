@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T15:19:48+00:00",
+  "updated": "2026-12-08T15:20:55+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -4810,6 +4810,17 @@
           "published": "2 days ago",
           "views": "4,963 views",
           "duration": "1:21:15"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535702980478652416/",
+          "urn": "urn:li:activity:7535702980478652416",
+          "title": "Your mind actually is in the wiring diagram!",
+          "author": "RJ Honicky",
+          "author_url": "https://www.linkedin.com/in/rj-honicky/",
+          "author_title": "CTO MiraOmics",
+          "published": "7 Dec 2026",
+          "text": "We recently released an absolutely fantastic conversation with Viren Jain, head of Google Research’s Connectomics team. This is the team that release the (in)famous fruit-fly connectome that turned into a bunch of meme demos. We focused on separating hype from science."
         }
       ]
     },
@@ -5298,6 +5309,24 @@
           "published": "Dec 5, 2026",
           "views": "142 views",
           "duration": "1:18:42"
+        }
+      ]
+    },
+    {
+      "id": "connectoformer-wiring-from-morphology",
+      "track": "science",
+      "title": "Connectoformer: predicting fly wiring from neuron shape",
+      "commentary": "A NeurIPS 2026 paper announcement with a short explainer video. Per the authors, Connectoformer is a transformer that predicts directed synaptic connectivity from 3D neuron morphology skeletons across the adult Drosophila connectome, and it beats spatial and graph baselines at predicting synaptic partners. It is a method for inferring wiring from shape, tested against an existing connectome; nothing is simulated or run forward in time.",
+      "first_seen": "2026-12-08",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/sgoel_/status/2130117867517751605",
+          "author": "@sgoel_",
+          "text": "How much of the brain’s wiring can be learned purely from the shape of its neurons? Introducing Connectoformer (#NeurIPS2026), we predict directed synaptic connectivity from 3D neuronal morphology skeletons across the adult Drosophila connectome.",
+          "published": "7 Dec 2026",
+          "likes": "99",
+          "views": "4,266"
         }
       ]
     }
