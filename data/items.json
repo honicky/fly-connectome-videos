@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:20:55+00:00",
+  "updated": "2026-12-09T15:22:19+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -5005,6 +5005,15 @@
           "published": "9 days ago",
           "views": "10 views",
           "duration": "0:25"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536437297442004993/",
+          "urn": "urn:li:activity:7536437297442004993",
+          "title": "Who audits better: a fruit fly's brain or two fuzzers?",
+          "author": "ack3",
+          "published": "9 Dec 2026",
+          "text": "Who audits better: a fruit fly's brain or two fuzzers? In September, Google and Janelia released the complete fruit-fly connectome. We wired it to a smart contract maze from the Daedaluzz benchmark and ran it beside Echidna by Trail of Bits and our own Wake."
         }
       ]
     },
@@ -5327,6 +5336,23 @@
           "published": "7 Dec 2026",
           "likes": "99",
           "views": "4,266"
+        }
+      ]
+    },
+    {
+      "id": "sosa-enigma-decoder-simulated-fly",
+      "track": "science",
+      "title": "Decoding which photo a simulated fly was shown",
+      "commentary": "A 7-minute film in which Sebastian Sosa adapts ENIGMA, Alljoined's decoder for human brain recordings, to activity recorded from a simulated fruit fly and reconstructs the image the model was shown. The test is a person picking which of two reconstructions matches a photo; by his account she got 7 of 10, where guessing would average 5. The recordings come from a simulation, so this probes what image information the model's activity carries, not what a living fly sees.",
+      "first_seen": "2026-12-09",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Sebasti54919704/status/2130491367507849491",
+          "author": "@Sebasti54919704",
+          "text": "I gave Uma two reconstructions and asked which matched a photo. She got 7/10. The recordings behind them came from a simulated fruit fly. I adapted Alljoined’s ENIGMA decoder to find out what a fly’s brain activity could tell me about an image. Here’s the full experiment.",
+          "published": "9 Dec 2026",
+          "views": "24"
         }
       ]
     }
