@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:22:19+00:00",
+  "updated": "2026-12-10T15:20:24+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -5353,6 +5353,26 @@
           "text": "I gave Uma two reconstructions and asked which matched a photo. She got 7/10. The recordings behind them came from a simulated fruit fly. I adapted Alljoined’s ENIGMA decoder to find out what a fly’s brain activity could tell me about an image. Here’s the full experiment.",
           "published": "9 Dec 2026",
           "views": "24"
+        }
+      ]
+    },
+    {
+      "id": "neuroos-compass-wiring-swap",
+      "track": "science",
+      "title": "NeuroOS: swapping the connectome under a fly compass model",
+      "commentary": "A 48-second clip introducing NeuroOS, an open-source tool that re-runs a circuit model on a different connectome reconstruction and reports what changed. It shows a 434-neuron model of the fly's heading circuit having its wiring swapped and two compass needles drifting about 108 degrees apart, a figure the author says comes straight from the tool's output. By the authors' account in their arXiv preprint, processing differences alone moved the wiring more than halfway to the gap between two different flies; that is their claim about one circuit, not an independent result.",
+      "first_seen": "2026-12-10",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536634845913935874/",
+          "urn": "urn:li:activity:7536634845913935874",
+          "title": "NeuroOS: what happens when a brain model is rebuilt on another fly's wiring",
+          "author": "MD ALI ASHRAF Y.",
+          "author_url": "https://www.linkedin.com/in/md-ali-ashraf-y-28867524b/",
+          "author_title": "ML Research @ MIT Critical Data",
+          "published": "10 Dec 2026",
+          "text": "What if you rebuilt a brain model on another fly's wiring, and it stopped working? In our preprint we took the fly's internal compass, the circuit that tells it which way it's facing, and swapped its wiring between reconstructions."
         }
       ]
     }

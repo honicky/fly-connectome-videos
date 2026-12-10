@@ -482,6 +482,21 @@
   ],
   "fetched": "2026-12-09"
  },
+ "linkedin:7536634845913935874": {
+  "status": "ok",
+  "poster": "https://media.licdn.com/dms/image/v2/D4D05AQGnA0nA7tSRkg/videocover-high/B4DaJeBasuHkBM-/0/1796873761994?e=2147483647&v=beta&t=5BJLz0vIVeCFKz-BXLy1w_gP6LpoHfDrNY1BA5bjYuI",
+  "sources": [
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQGnA0nA7tSRkg/mp4-640p-30fp-crf28/B4DaJeBasuHkB4-/0/1796873766128?e=2147483647&v=beta&t=UPrwdFtLPaiIemhIkVfoDRASMhSQRrE8jKe5eGIhiP0",
+    "bitrate": 190316
+   },
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQGnA0nA7tSRkg/mp4-720p-30fp-crf28/B4DaJeBasuHkB8-/0/1796873766466?e=2147483647&v=beta&t=xM-1zYtsbwNk2CpL2BmG4awqJ_hbHQj7aqiVkYL35DI",
+    "bitrate": 257847
+   }
+  ],
+  "fetched": "2026-12-10"
+ },
  "x:1096481932211310593": {
   "status": "ok",
   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1096481601486290945/pu/img/dAZnEcnuIcNCQqoc.jpg",
