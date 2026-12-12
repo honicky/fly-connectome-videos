@@ -2113,6 +2113,30 @@
   ],
   "fetched": "2026-11-22"
  },
+ "x:2118012730607095815": {
+  "status": "ok",
+  "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2118012588835442688/pu/img/717U2e_1hkkMRiWl.jpg",
+  "sources": [
+   {
+    "url": "https://video.twimg.com/ext_tw_video/2118012588835442688/pu/vid/avc1/480x270/y53M23fYFrMFfufH.mp4?tag=12",
+    "bitrate": 256000
+   },
+   {
+    "url": "https://video.twimg.com/ext_tw_video/2118012588835442688/pu/vid/avc1/640x360/SvgOFAU_S4nEltmp.mp4?tag=12",
+    "bitrate": 832000
+   },
+   {
+    "url": "https://video.twimg.com/ext_tw_video/2118012588835442688/pu/vid/avc1/1280x720/Atdfm_sugiv7f7P5.mp4?tag=12",
+    "bitrate": 2176000
+   }
+  ],
+  "gif": false,
+  "aspect": [
+   16,
+   9
+  ],
+  "fetched": "2026-12-12"
+ },
  "x:2118397452730707972": {
   "status": "ok",
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2118397093966692352/img/CuXXv_X1Oey0RnMC.jpg",
@@ -2692,5 +2716,53 @@
    16
   ],
   "fetched": "2026-12-09"
+ },
+ "x:2130990574501347540": {
+  "status": "ok",
+  "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2130990519946039296/pu/img/JJCQbpzkrj7_MXY8.jpg",
+  "sources": [
+   {
+    "url": "https://video.twimg.com/ext_tw_video/2130990519946039296/pu/vid/avc1/480x270/re8cl9Ge9B5qElsD.mp4?tag=12",
+    "bitrate": 256000
+   },
+   {
+    "url": "https://video.twimg.com/ext_tw_video/2130990519946039296/pu/vid/avc1/640x360/rqS42kI08w07V88F.mp4?tag=12",
+    "bitrate": 832000
+   },
+   {
+    "url": "https://video.twimg.com/ext_tw_video/2130990519946039296/pu/vid/avc1/1280x720/R0te7MvMjKrEObzi.mp4?tag=12",
+    "bitrate": 2176000
+   }
+  ],
+  "gif": false,
+  "aspect": [
+   16,
+   9
+  ],
+  "fetched": "2026-12-12"
+ },
+ "x:2131140385183334767": {
+  "status": "ok",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2131140246066618368/img/W3MgqIJjqAxzOOG7.jpg",
+  "sources": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131140246066618368/vid/avc1/480x270/-BAFi5TB-Z6Z_kxp.mp4",
+    "bitrate": 256000
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2131140246066618368/vid/avc1/640x360/Qos6JUpbWa9mq2Kt.mp4",
+    "bitrate": 832000
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2131140246066618368/vid/avc1/1280x720/Ud54cJs3efmn7U2K.mp4",
+    "bitrate": 2176000
+   }
+  ],
+  "gif": false,
+  "aspect": [
+   16,
+   9
+  ],
+  "fetched": "2026-12-12"
  }
 }

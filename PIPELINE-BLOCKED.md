@@ -164,3 +164,33 @@ The Cowork task's stored prompt is also stale: it still refers to `publish.sh pu
 Suggested: delete the Cowork scheduled task and keep launchd as the only runner. Its only
 current value is as a backup if launchd stops firing.
 
+
+### 2026-12-11 - the Cowork sandbox CAN get LinkedIn permalinks, and a urn trap
+
+Two corrections to the "Open 2026-12-01" item above, both found from the Cowork sandbox run.
+
+- **The "Copy link to post" route works from Claude in Chrome**, not only from the launchd run's
+  local session. Wrapping `navigator.clipboard.writeText` in a page variable, clicking
+  `Open control menu for post by <author>` and then the `Copy link to post` menu item returns
+  `https://lnkd.in/p/<code>` as the wrapper's recorded argument. Two notes: the menu item is a
+  `div[role="menuitem"]`, so match it by text and click the nearest clickable ancestor rather
+  than by exact `innerText`; and the write lands asynchronously, so read the page variable back
+  in a *separate* `javascript_tool` call, not in the one that clicks.
+- **Resolve the short link in the browser, not with python3.** COLLECTING.md section 3 says to
+  fetch `lnkd.in` with `python3` and read `data-activity-urn`. That cannot work here -
+  linkedin.com is off the egress allowlist from both the sandbox and the cloud container. It is
+  also unnecessary: navigating Chrome to the short link lands on
+  `/posts/<slug>-(ugcPost|share|activity)-<id>-<code>/`, and `document.location.pathname` carries
+  the id directly. The public post page itself had **no** `urn:li:activity:` string in its HTML,
+  so `data-activity-urn` would not have been readable anyway.
+- **The trap: "Copy link to post" returns the ugcPost/share urn, not the activity urn, and they
+  are different numbers for the same post.** ack3's Solidity-fuzzing post resolved to
+  `ugcPost:7536437296468844544`, while the same post is already indexed as
+  `activity:7536437297442004993` - about 232 ms apart by snowflake, same post. Because
+  `build.py:LI_ACTIVITY` only matches `activity[-:](\d+)`, a ugcPost url gets the `url:` fallback
+  canonical and will **not** dedup against the activity url of the same post. So before adding any
+  LinkedIn item found this way, grep items.json for the author/project, not just for the id.
+  This run caught two that way (ack3, Sugirov) that would otherwise have been duplicates.
+
+The snowflake guard still earns its keep: all four ids resolved this run decoded to within a
+minute of the post's stated age.

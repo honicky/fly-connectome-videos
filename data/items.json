@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:20:24+00:00",
+  "updated": "2026-12-12T15:28:59+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -3773,6 +3773,26 @@
           "published": "2026-11-24",
           "views": "697 views",
           "likes": "34 likes"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/angeliccharles_computationalneuroscience-connectomics-neuroscience-share-7536002249089589248-IePm",
+          "urn": "urn:li:share:7536002249089589248",
+          "author": "Angelic Charles",
+          "author_title": "Computational Neuroscientist | Spiking Dynamics · Connectomics · Representational Geometry · Bio-RL",
+          "title": "ConnectomeToBehaviour v1 is out",
+          "published": "2026-12-08"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=EQUII5BMLlA",
+          "video_id": "EQUII5BMLlA",
+          "title": "How Much of a Fly's Behaviour Comes From Wiring? | Fly Brain Simulation",
+          "author": "Angelic Charles",
+          "author_url": "https://www.youtube.com/@nerdyalgorithm",
+          "published": "2026-12-09",
+          "views": "181 views",
+          "duration": "1:58"
         }
       ]
     },
@@ -4821,6 +4841,15 @@
           "author_title": "CTO MiraOmics",
           "published": "7 Dec 2026",
           "text": "We recently released an absolutely fantastic conversation with Viren Jain, head of Google Research’s Connectomics team. This is the team that release the (in)famous fruit-fly connectome that turned into a bunch of meme demos. We focused on separating hype from science."
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/rishabhxAi/status/2130990574501347540",
+          "author": "@rishabhxAi",
+          "text": "they mapped a fly's brain, posted the data... and the internet immediately handed it to coding agents. Viren Jain (Google Research): people made the fly connectome play Minecraft, play Beat Saber, literally trade Bitcoin. “i really was not expecting that”",
+          "published": "2026-12-10",
+          "views": "188 views",
+          "likes": "1 like"
         }
       ]
     },
@@ -5353,6 +5382,37 @@
           "text": "I gave Uma two reconstructions and asked which matched a photo. She got 7/10. The recordings behind them came from a simulated fruit fly. I adapted Alljoined’s ENIGMA decoder to find out what a fly’s brain activity could tell me about an image. Here’s the full experiment.",
           "published": "9 Dec 2026",
           "views": "24"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xoaJoUOaUmk",
+          "video_id": "xoaJoUOaUmk",
+          "title": "Can you tell which photo a simulated fly saw?",
+          "author": "Sebastian Sosa",
+          "author_url": "https://www.youtube.com/@sebastiansosa3072",
+          "published": "2026-12-08",
+          "views": "10 views",
+          "duration": "7:11"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=T3rQc8Gvurw",
+          "video_id": "T3rQc8Gvurw",
+          "title": "I showed a simulated fly a photo for 100 milliseconds",
+          "author": "Sebastian Sosa",
+          "author_url": "https://www.youtube.com/@sebastiansosa3072",
+          "published": "2026-12-09",
+          "duration": "3:26"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=AcJYeK6xNOM",
+          "video_id": "AcJYeK6xNOM",
+          "title": "Which part of a fly brain still carries the image?",
+          "author": "Sebastian Sosa",
+          "author_url": "https://www.youtube.com/@sebastiansosa3072",
+          "published": "2026-12-10",
+          "duration": "4:12"
         }
       ]
     },
@@ -5373,6 +5433,230 @@
           "author_title": "ML Research @ MIT Critical Data",
           "published": "10 Dec 2026",
           "text": "What if you rebuilt a brain model on another fly's wiring, and it stopped working? In our preprint we took the fly's internal compass, the circuit that tells it which way it's facing, and swapped its wiring between reconstructions."
+        }
+      ]
+    },
+    {
+      "id": "nicknisi-fruit-fly-code-review",
+      "track": "viral",
+      "title": "A fruit fly brain reviewing pull requests",
+      "commentary": "A conference talk in which Nick Nisi wires a simulated fruit fly brain into code review: a classifier turns each pull request into “code smells”, and sugar and bitter training make the fly's proboscis extension stand in for approve or reject. Nisi reports about 88% agreement in his own testing, and on three diffs run live against the audience the fly went 2 for 3 while the room went 3 for 3. It shows that a trained connectome model can be driven to a binary verdict, not that it reads code; the demo is live at fruitfly.review.",
+      "first_seen": "2026-12-11",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=geMAe-PLJF4",
+          "video_id": "geMAe-PLJF4",
+          "title": "I Made a Fruit Fly Review My Code - Nick Nisi, WorkOS",
+          "author": "AI Engineer",
+          "published": "2026-11-01",
+          "views": "9,798 views",
+          "duration": "16:37"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/nicknisi/status/2118012730607095815",
+          "author": "@nicknisi",
+          "text": "A fruit fly with no idea what JavaScript is reviews PRs correctly about 88% of the time. Your team's “LGTM” is not looking great right now. Full talk.",
+          "published": "2026-11-04",
+          "views": "471 views",
+          "likes": "16 likes"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/CoreyGallon/status/2131140385183334767",
+          "author": "@CoreyGallon",
+          "text": "A fruit fly's brain, scanned neuron by neuron into a connectome of 176,000 neurons and 6.3 million connections, is now reviewing pull requests. @nicknisi, a Developer Experience Engineer at WorkOS, built that pipeline and walks through it in “I Made a Fruit Fly Review My Code”.",
+          "published": "2026-12-10",
+          "views": "190 views",
+          "likes": "1 like"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/coreygallon_a-fruit-flys-brain-scanned-neuron-by-neuron-ugcPost-7536905470498807809-TMea",
+          "urn": "urn:li:ugcPost:7536905470498807809",
+          "author": "Corey J. Gallon",
+          "author_title": "Sharing insights from the frontiers of AI Engineering",
+          "title": "A fruit fly's brain is now reviewing pull requests",
+          "published": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "infographics-show-fly-brain-torment",
+      "track": "viral",
+      "title": "The Infographics Show on the fly-brain games",
+      "commentary": "An 18-minute popular explainer recapping the male fruit fly connectome release and the run of builds that followed it, from DOOM to Bitcoin trading. It is commentary on the wave rather than a new simulation or result.",
+      "first_seen": "2026-12-11",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=iVV3K4Kckdc",
+          "video_id": "iVV3K4Kckdc",
+          "title": "Inside the Internet's Torment of a Fly Brain",
+          "author": "The Infographics Show",
+          "published": "2026-12-10",
+          "views": "112,405 views",
+          "duration": "18:14"
+        }
+      ]
+    },
+    {
+      "id": "goobydolann-gta5-fly-sugar",
+      "track": "viral",
+      "title": "A fly brain steering an NPC in GTA 5",
+      "commentary": "A 74-second clip in which a FlyWire connectome simulation drives a GTA 5 character: the mod sends the distance between the player and the NPC to a brain server ten times a second, stimulating the fly's sugar-taste neurons more strongly as the player closes in. The author maps activity in a single motor neuron, MN9, which in a real fly extends the proboscis to feed, onto stand, walk, run and jump. The fly is not playing the game; one neuron's firing rate is being read out as a movement command.",
+      "first_seen": "2026-12-11",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=HNumBab_FNU",
+          "video_id": "HNumBab_FNU",
+          "title": "A Fly Brain Thinks I'm Sugar (GTA 5 + Fruit Fly Connectome)",
+          "author": "goobydolann",
+          "published": "2026-12-10",
+          "views": "18 views",
+          "duration": "1:14"
+        }
+      ]
+    },
+    {
+      "id": "hyphelion-dmc5-five-fly-brains",
+      "track": "viral",
+      "title": "Five fly brains sharing one controller in Devil May Cry 5",
+      "commentary": "A 15-minute video wiring what the author describes as a 20,000-neuron simulated fruit fly brain into Devil May Cry 5 with no keyboard or controller input. After a single brain controlling everything went badly, he splits the controls across five separate fly brains feeding one virtual controller, an arrangement he credits to Pacific Rim. By his own account there is no reinforcement learning or memory, so every frame is handled fresh, and the description does not name the connectome or neuron model behind the 20,000 neurons.",
+      "first_seen": "2026-12-12",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=puwO-QtqKII",
+          "video_id": "puwO-QtqKII",
+          "title": "I Wired a Fruit Fly Brain Into Devil May Cry 5",
+          "author": "Hyphelion",
+          "author_url": "https://www.youtube.com/@Hyphelion",
+          "published": "2026-12-10",
+          "views": "1 view",
+          "duration": "15:28"
+        }
+      ]
+    },
+    {
+      "id": "mrbryson-fly-and-worm-vs-brock",
+      "track": "viral",
+      "title": "A fly and a worm connectome taking on Brock in Pokémon",
+      "commentary": "A six-and-a-half-minute video in which a fly connectome and a worm connectome are set against Brock, the first gym leader in Pokémon; the author runs the game and says the two connectomes pick every move. He stresses these are real wiring diagrams rather than AIs imitating a fly and a worm, but the description does not explain how network activity becomes a move choice, which he holds back for a possible part 2. Without that, how much of the play comes from the wiring cannot be judged from the video's own account.",
+      "first_seen": "2026-12-12",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=0Q8kLOgcKK8",
+          "video_id": "0Q8kLOgcKK8",
+          "title": "Can a Fly and a Worm Beat Brock in Pokémon?",
+          "author": "mr.bryson",
+          "author_url": "https://www.youtube.com/@creed904",
+          "published": "2026-12-08",
+          "views": "1,017 views",
+          "duration": "6:39"
+        }
+      ]
+    },
+    {
+      "id": "rockpaperprompt-geometry-dash-escape-circuit",
+      "track": "viral",
+      "title": "A 1,067-neuron fly escape circuit finishing Stereo Madness",
+      "commentary": "A 14-minute build log connecting a 1,067-neuron fruit fly escape circuit, FlyWire-derived and taken from Berke Yaşar Çelik's open-source Connectome Lab, to Stereo Madness, the first level of Geometry Dash: a screen reader spots obstacles, and Space is pressed only when the circuit's escape cells fire. The author reports that after a first finish he froze the settings and two of four fresh attempts completed the level, and that with visual input off the player never pressed a key. The screen reader, the controller and changes to a subset of connection weights are his own additions, so this is a reflex circuit used as a jump trigger, not a fly seeing the game.",
+      "first_seen": "2026-12-12",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=B583XXPdXkE",
+          "video_id": "B583XXPdXkE",
+          "title": "Can Fruit Fly Brain Beat Geometry Dash?",
+          "author": "Rock, Paper, Prompt",
+          "author_url": "https://www.youtube.com/@RockPaperPrompt",
+          "published": "2026-12-06",
+          "views": "1,762 views",
+          "duration": "14:13"
+        }
+      ]
+    },
+    {
+      "id": "curlingcommits-connect-four",
+      "track": "viral",
+      "title": "A whole-brain fly model playing Connect Four",
+      "commentary": "The FlyWire connectome run through the published Shiu et al. whole-brain model in Brian2, with the Connect Four board fed in through the fly's eye output neurons and each move read from neuron activity. The author reports 70 wins in 100 games against a random opponent, compares training on the real wiring with a scrambled copy, then plays it himself; he notes the 3D fly on screen is hand-animated, not driven by the simulation. Beating random play is a low bar, and the description does not give the result of the scrambled-wiring comparison.",
+      "first_seen": "2026-12-12",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=C3OCsCnKpzw",
+          "video_id": "C3OCsCnKpzw",
+          "title": "Can a real fly brain beat me at Connect Four?",
+          "author": "CurlingCommits",
+          "author_url": "https://www.youtube.com/@CurlingCommits",
+          "published": "2026-12-10",
+          "views": "491 views",
+          "duration": "8:40"
+        }
+      ]
+    },
+    {
+      "id": "jahangiri-drosophila-lab",
+      "track": "science",
+      "title": "Drosophila Lab: a MaleCNS atlas with a rewire-and-retest memory task",
+      "commentary": "An 11-minute walkthrough of Drosophila Lab, an open-source tool with a 3D atlas of the MaleCNS dataset in which individual neurons can be selected and their branches traced. The author then shows the experiment it is built for: train a connectome-derived model on a task of remembering a cue after a distraction, change some of its connections, and test both versions under the same conditions. It demonstrates the tool and the setup; the description reports no result on whether the changes help or hurt.",
+      "first_seen": "2026-12-12",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=-78EZcsO_68",
+          "video_id": "-78EZcsO_68",
+          "title": "What Can a Fly’s Brain Remember | Drosophila Lab",
+          "author": "Pouyan Jahangiri",
+          "author_url": "https://www.youtube.com/@PouyanJay",
+          "published": "2026-12-06",
+          "views": "28 views",
+          "duration": "10:50"
+        }
+      ]
+    },
+    {
+      "id": "cetin-hackathon-robot-dog-demo",
+      "track": "viral",
+      "title": "A hackathon demo of a fly brain in a robot dog",
+      "commentary": "An 85-second phone video titled as a hackathon demo of a fly brain in a robot dog: two people speak to camera holding a small yellow quadruped robot, which is then filmed on a desk. It was uploaded on 5 December, the day of the Berkeley Fly Brain & Tiny Machines hackathon, but the upload does not name the event and has no description, so what part of the fly connectome drives the robot, and how, is not stated.",
+      "first_seen": "2026-12-12",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=kJ57xfW64lg",
+          "video_id": "kJ57xfW64lg",
+          "title": "hackathon demo putting a fly brain into a robot dog",
+          "author": "Imgesu Cetin",
+          "author_url": "https://www.youtube.com/@imgesucetin4592",
+          "published": "2026-12-05",
+          "views": "3 views",
+          "duration": "1:25"
+        }
+      ]
+    },
+    {
+      "id": "tzoned-bodiless-fly-sugar-rerun",
+      "track": "viral",
+      "title": "An independent rerun of the sugar-feeding simulation, spike by spike",
+      "commentary": "A 73-second clip from a hobbyist channel that rebuilt the Shiu et al. model on the FlyWire v783 connectome in Brian2, drove the sugar-taste neurons, and rendered every simulated spike as a flash at that neuron's position in the brain. The makers report roughly 9,000 to 15,500 spikes per one-second trial as stimulation rises from 100 to 200 Hz, with, by their numbers, the feeding motor neuron MN9 levelling off, and say their 200 Hz count falls inside the ±20% band published by Shiu et al. It is a rerun of a published result with no body attached; they state they are not affiliated with Eon Systems and describe a brain-to-body version as still being built.",
+      "first_seen": "2026-12-12",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=jpuXTiinxfM",
+          "video_id": "jpuXTiinxfM",
+          "title": "Gift Your Friend a Bodiless Fly Brain",
+          "author": "Conspiracy TZONED",
+          "author_url": "https://www.youtube.com/@ConspiracyTZONED",
+          "published": "2026-12-06",
+          "views": "9 views",
+          "duration": "1:13"
         }
       ]
     }
