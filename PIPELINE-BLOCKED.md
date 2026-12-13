@@ -194,3 +194,24 @@ Two corrections to the "Open 2026-12-01" item above, both found from the Cowork 
 
 The snowflake guard still earns its keep: all four ids resolved this run decoded to within a
 minute of the post's stated age.
+
+### 2026-12-12 - launchd is alive but fired late, and the two runs turn out to be complementary
+
+- **The LaunchAgent fired at 15:29:08Z**, 6-9 minutes later than its historical 15:19-15:23Z window, and
+  published both yesterday's uncommitted backlog and 7 clusters of its own (252 -> 262, commit `12c2788`).
+  Yesterday's miss therefore looks like a one-off, not a dead agent, and no manual recovery was needed.
+  **Note for future sandbox runs:** waiting only to ~15:26Z and concluding "launchd did not fire" is wrong -
+  this run did exactly that and was about to treat a late run as a failure. Wait to at least 15:35Z.
+- **The sandbox run is not simply redundant.** The launchd run took 7 clusters, all from YouTube; this run
+  added 6 the launchd run did not - 3 from X, 2 from LinkedIn, 1 from YouTube. In practice the two runs
+  cover different platforms, so the "delete the Cowork task" recommendation under "Open 2026-12-01" is worth
+  reconsidering: as a pure duplicate it was pointless, but as the X/LinkedIn half of the day it is not.
+- **Dead link in the index:** `bad-apple-fly-brain`'s YouTube item (`8Ot1Ft0sZMs`, patient zero) now returns
+  playabilityStatus ERROR, "This video is unavailable". The cluster's X item still resolves. Left unchanged,
+  because a routine run does not edit existing clusters - RJ may want to drop that url or note the takedown.
+- **Copy-link-to-post still works from the sandbox**, confirming the 2026-12-11 entry, and still returns the
+  `ugcPost` urn rather than `activity`: OBI -> `ugcPost:7536778880376913920`, SuperFly64 ->
+  `ugcPost:7535825385704546304`. Both passed the snowflake guard (2.1 d and 4.7 d against stated 2d and 4d).
+  Checking by author/project before adding caught no collisions this run.
+- `yt_search.py` still 403s here (youtube.com off the device egress allowlist); the browser-pane innertube
+  fallback returned 76 hits, 23 unseen, 1 kept.

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T15:28:59+00:00",
+  "updated": "2026-12-13T15:29:52+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -5413,6 +5413,17 @@
           "author_url": "https://www.youtube.com/@sebastiansosa3072",
           "published": "2026-12-10",
           "duration": "4:12"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536852270638907393/",
+          "urn": "urn:li:activity:7536852270638907393",
+          "title": "A virtual EEG cap versus 32 directly recorded neurons",
+          "author": "Sebastian Sosa",
+          "author_url": "https://www.linkedin.com/in/sebastian-sosa-918b19184/",
+          "author_title": "Member of Technical Staff at Savvy",
+          "published": "2026-12-10",
+          "text": "Once the photo experiment worked, I could change the instrument without changing what the simulated fly saw. I compared 32 contacts on a virtual EEG cap with 32 directly recorded neurons. The cap ranked the right image about 13 places higher on average. Then I kept the whole brain running and isolated which regions contributed to the recording."
         }
       ]
     },
@@ -5657,6 +5668,311 @@
           "published": "2026-12-06",
           "views": "9 views",
           "duration": "1:13"
+        }
+      ]
+    },
+    {
+      "id": "jwestrob-qwen-fly-coupling",
+      "track": "viral",
+      "title": "A simulated fly connectome and Qwen steering each other",
+      "commentary": "Jacob West-Roberts couples a simulated fly connectome and the Qwen language model in both directions: by his account spiking fly neurons are tagged with a structural spectral ID from the connectome graph and injected into Qwen's KV cache across layers 0-19 by cross attention, while Qwen's layer 23 KV is routed back into the fly's sensory and visual projection neurons. The clip shows the language model steering the flies. He reports no evaluation of whether the coupling achieves anything, and gives the motivation as “Why? I don't know.”",
+      "first_seen": "2026-12-12",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/Jwestrob/status/2130152404054331532",
+          "author": "@Jwestrob",
+          "text": "So I've been playing around with models for a bit. I hooked up a simulated fly connectome to Qwen. Why? I don't know. But look, Qwen can steer the flies!",
+          "published": "8 Dec 2026",
+          "views": "289 views"
+        }
+      ]
+    },
+    {
+      "id": "janosov-fly-visual-system-share",
+      "track": "science",
+      "title": "Seven in ten fly neurons belong to the visual system",
+      "commentary": "A data visualisation by Milan Janosov placing the neurons of the FlyWire whole-brain reconstruction in 3D and picking out the visual system: 97,494 of 139,248 cells, about seven in ten. Janosov states plainly that the animation shows cell positions only, not wiring or activity, and credits the FlyWire Consortium releases (Dorkenwald et al. and Schlegel et al., Nature 2024, CC BY 4.0).",
+      "first_seen": "2026-12-12",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/milan_janosov/status/2129550430531109368",
+          "author": "@milan_janosov",
+          "text": "7 in 10 neurons in a fruit fly's brain are part of its visual system: 97,494 of 139,248. Cell positions, not wiring or activity. Data: FlyWire Consortium (Dorkenwald et al. and Schlegel et al. 2024, Nature, CC BY 4.0).",
+          "published": "6 Dec 2026",
+          "views": "597 views"
+        }
+      ]
+    },
+    {
+      "id": "jungle-fly-nfl-picks",
+      "track": "viral",
+      "title": "A fly brain handicapping Thursday Night Football",
+      "commentary": "A promotional bit from an AI-agent betting account casting a fruit fly as the analyst picking an NFL spread, with a follow-up post crediting the male fruit fly CNS connectome v1.0 from Google Research and HHMI Janelia, run as a spiking model after Shiu et al. (Nature, 2024). Nothing in the posts shows how, or whether, the spiking model's output produces the pick; the fly serves as a mascot for a slate of nine agents all taking the same side.",
+      "first_seen": "2026-12-12",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/JUNGLE_win_/status/2131165816498315530",
+          "author": "@JUNGLE_win_",
+          "text": "He has 163,903 neurons, a cigarette and a pick for MIN Vikings @ NE Patriots. He's our analyst for tonight's Thursday Night Football game, and he's a fruit fly. Fade or follow?",
+          "published": "10 Dec 2026",
+          "views": "112 views"
+        }
+      ]
+    },
+    {
+      "id": "scrub-bad-apple-fly-brain",
+      "track": "viral",
+      "title": "A fifth Bad Apple on a fruit fly brain",
+      "commentary": "A 38-second Bad Apple rendering on a fruit fly brain, uploaded by a channel distinct from the four already in this index. The upload carries no description and states no method, so whether it is an original render or a re-upload of an earlier one is not stated.",
+      "first_seen": "2026-12-12",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=TCifhwFfFlk",
+          "video_id": "TCifhwFfFlk",
+          "title": "bad apple on a fruit fly brain",
+          "author": "[ Scrub ]",
+          "author_url": "https://www.youtube.com/@sabitsuki",
+          "published": "2026-11-21",
+          "views": "24 views",
+          "duration": "0:38"
+        }
+      ]
+    },
+    {
+      "id": "obi-fly-stimulation-virtual-labs",
+      "track": "science",
+      "title": "Stimulating a neuron population in a whole-CNS fly model",
+      "commentary": "The Open Brain Institute selects a target neuronal population in a FlyWire-based model spanning the fly brain and central nervous system, stimulates it and simulates the circuit's response, recorded inside its hosted Virtual Labs. The post says the model draws on the Male CNS, BANC and FAFB electron-microscopy datasets; it demonstrates the platform's stimulation workflow rather than reporting a result, and OBI itself calls these proof-of-concept models.",
+      "first_seen": "2026-12-12",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/openbraininstitute-flywire-connectomics-ugcPost-7536778880376913920-OyOP",
+          "urn": "urn:li:ugcPost:7536778880376913920",
+          "title": "Stimulating a neuronal population in a FlyWire-based fly CNS model",
+          "author": "Open Brain Institute",
+          "published": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "superfly64-mario64",
+      "track": "viral",
+      "title": "SuperFly64: a fly connectome playing Super Mario 64",
+      "commentary": "Hector Franco and Rommel Sanchez Perez wired 5,586 FlyWire neurons into a modded Super Mario 64, running the game in C and a Python brain simulation in lockstep at 30 FPS with dopamine-style reward and punishment, and set it to learn Peach's Secret Slide. They report the finish rate rising from 20% to 70-85% and the finish time falling from 32.5 to 23.5 seconds, figures from their own frame-by-frame analysis; the project took first place at Elizabethtown College's Fall 2026 CS Club coding challenge.",
+      "first_seen": "2026-12-12",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/posts/hector-franco1_computerscience-python-neuralnetworks-ugcPost-7535825385704546304-fACU",
+          "urn": "urn:li:ugcPost:7535825385704546304",
+          "title": "SuperFly64: a fruit fly connectome playing Super Mario 64",
+          "author": "Hector Franco",
+          "author_title": "Computer Science Student at Elizabethtown College",
+          "published": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "divyansh-antenna-cut-browser-fly",
+      "track": "viral",
+      "title": "Cutting one antenna off a browser-built fly brain",
+      "commentary": "A hand-built 2,394-neuron model that the creator says he made in a single chat with Claude and runs live in a browser tab; he is explicit that it is not the mapped connectome, contrasting his own with the nearly 20 years spent mapping a real fly brain. He reports that it hunts food by smell, that its dopamine neurons fire when it eats, and that cutting one antenna leaves it walking in circles, with the steering coming only from the firing imbalance between the two antennae rather than any rule written into the code. Those are his claims about his own small model, not a connectome result.",
+      "first_seen": "2026-12-13",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/DivyanshT91162/status/2132090355982163976",
+          "author": "@DivyanshT91162",
+          "text": "I built a brain. Then I cut off its antenna to see what it would do. This is insane. It's a fruit fly brain. 2,394 neurons. Built in a single chat with Claude. Running live in a browser tab. It hunts food by smell. Cut one antenna and it gets lost, walking in circles.",
+          "published": "2026-12-13",
+          "views": "2,149 views"
+        }
+      ]
+    },
+    {
+      "id": "malecnsfly-optogenetic-escape-jump",
+      "track": "viral",
+      "title": "Silencing a simulated brain and firing the escape jump from two neurons",
+      "commentary": "A clip from the @malecnsfly account re-running in simulation the 2005 experiment the creator cites, in which flies given a light switch in their escape neurons jumped at a flash even with no head. He reports silencing 115,814 neurons of his simulated brain, driving just two, and seeing the jump muscle fire. The counts and the outcome are his own and are not independently checked; this shows a modelled escape pathway answering a targeted input, not a measurement of a live fly.",
+      "first_seen": "2026-12-13",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/malecnsfly/status/2130716159414599860",
+          "author": "@malecnsfly",
+          "text": "2005: scientists put a light switch in a fly's escape neurons. a flash, it jumped. even with no head. i silenced my head: 115,814 neurons quiet, light on 2 neurons, the jump muscle fired. tomorrow a pond alga's light switch wins the Nobel. #drosophila #neuroscience #optogenetics",
+          "published": "2026-12-09",
+          "likes": "6 likes"
+        }
+      ]
+    },
+    {
+      "id": "freyasfallacy-flysim-qwen-embodiment",
+      "track": "viral",
+      "title": "A FlyWire fly whose body state steers a language model's inner monologue",
+      "commentary": "An 18-minute build video with an open-source sandbox, flysim. Per its README, a leaky integrate-and-fire model of all 138,639 FlyWire neurons drives a simulated fly body in MuJoCo, while a local Qwen3-4B language model writes the fly's first-person thoughts with the body's state (pain, hunger, heat, drugs) added to its activations. The swatting, burning and drugging in the video act on that simulation, and the words are the language model's, not something read out of the fly brain.",
+      "first_seen": "2026-12-13",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ULJIZ5brCSs",
+          "video_id": "ULJIZ5brCSs",
+          "title": "I Gave an AI a Real Fly Brain. Then I Tortured It",
+          "author": "FreyasFallacy",
+          "author_url": "https://www.youtube.com/@freyasfallacy",
+          "published": "2026-12-12",
+          "views": "272 views",
+          "duration": "18:49"
+        }
+      ]
+    },
+    {
+      "id": "rockpaperprompt-mario-escape-circuit",
+      "track": "viral",
+      "title": "A 1,067-neuron fly circuit taking Mario to the flag",
+      "commentary": "A follow-up to the same channel's Geometry Dash build: a 1,067-neuron circuit wired from the FlyWire map, fed by a screen reader that turns gameplay into signals, controls both walking and jumping in Super Mario Bros. The author reports it reaching the flag, then runs four tests: an underground level it had not seen, individual pathways switched off, the controller retrained in the cave, and a return to World 1-1 to see what it kept. The screen reader and the trained controller are his additions, so this is a small circuit used as a game controller, not a fly seeing the game.",
+      "first_seen": "2026-12-13",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=YMA0RAoLFio",
+          "video_id": "YMA0RAoLFio",
+          "title": "Can a Fruit Fly Brain Beat Mario?",
+          "author": "Rock, Paper, Prompt",
+          "author_url": "https://www.youtube.com/@RockPaperPrompt",
+          "published": "2026-12-13",
+          "views": "20 views",
+          "duration": "6:40"
+        }
+      ]
+    },
+    {
+      "id": "liwich-minecraft-fly-turkish",
+      "track": "viral",
+      "title": "A Turkish Minecraft video claiming a real fly's mind in the game",
+      "commentary": "A 12-minute Turkish-language Minecraft video whose creator says he transferred a real fly's brain into the game and put it through a series of tests. The description gives no technical detail, naming no connectome and saying nothing about how a brain model is wired to the game, so what part of a fly model, if any, drives what is on screen is not stated; the talk of a real consciousness is the creator's framing.",
+      "first_seen": "2026-12-13",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=gw1-HivEMbE",
+          "video_id": "gw1-HivEMbE",
+          "title": "GERÇEK BİR SİNEK ZİHNİNİ MINECRAFT'A AKTARDIM",
+          "author": "Liwich",
+          "author_url": "https://www.youtube.com/@Liwichw",
+          "published": "2026-12-12",
+          "views": "12,337 views",
+          "duration": "11:52"
+        }
+      ]
+    },
+    {
+      "id": "firkzy-fear-what-we-have-done",
+      "track": "viral",
+      "title": "A commentary video on what the internet did with the fly brain",
+      "commentary": "A 14-minute video essay on how scientists recreated a fruit fly's brain in a computer and what people then did with it: Minecraft, Bitcoin trading, Beat Saber, a YouTube video on loop, a physical robot. It ends on the creator's worry about what comes next. It is commentary on the wave of builds, not a new simulation or result.",
+      "first_seen": "2026-12-13",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QPJBNvhxISE",
+          "video_id": "QPJBNvhxISE",
+          "title": "I Fear What We Have Done to This Fruit Fly",
+          "author": "firkzy",
+          "author_url": "https://www.youtube.com/@firkzy",
+          "published": "2026-12-09",
+          "views": "3,911 views",
+          "duration": "13:49"
+        }
+      ]
+    },
+    {
+      "id": "corybarr-fly-motion-circuit-robot",
+      "track": "viral",
+      "title": "A fly motion-vision circuit keeping a cheap robot on course",
+      "commentary": "A build from Neuraffica's Fly Brain & Tiny Machines hackathon in Berkeley: a small motion-vision circuit copied from the FlyWire map runs on a $15 Raspberry Pi Zero 2 W with a camera and steers a robot that had been drifting off course. Cory Barr reports that it stayed on course on repeat runs and used about 40% less compute than optical flow, and that in simulation it beat standard vision on a nearly blank floor and took over heading for a drone whose main heading sensor failed. Those comparisons are the team's own and the post gives no other figures; he says many open questions remain.",
+      "first_seen": "2026-12-13",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536097368916709376/",
+          "urn": "urn:li:activity:7536097368916709376",
+          "title": "Our cheap robot kept drifting off course. A fruit fly's brain wiring straightened it out.",
+          "author": "Cory Barr",
+          "author_url": "https://www.linkedin.com/in/corybarr/",
+          "author_title": "AI | Engineering | BIM/CAD | Art",
+          "published": "2026-12-08",
+          "text": "Our cheap robot kept drifting off course. A fruit fly's brain wiring straightened it out. Flies use a small motion-vision circuit to help them hold a straight line. We copied that circuit onto a robot with a $15 Raspberry Pi Zero 2 W and a camera. At Neuraffica's Fly Brain & Tiny Machines hackathon in Berkeley, we wired the fly circuit to the robot's camera and let it steer. It stayed on course."
+        }
+      ]
+    },
+    {
+      "id": "minnick-banc-untrained-sensorimotor",
+      "track": "science",
+      "title": "An untrained brain-and-nerve-cord connectome steering a simulated fly to odor",
+      "commentary": "A post with video announcing a preprint from a UC Santa Cruz group that simulates the BANC brain-and-nerve-cord connectome, 172,433 neurons and 37 million synapses, untrained, inside the NeuroMechFly body. By the authors' account the fly reaches 95% of odor sources across nine arenas with the wiring as mapped, 18% with the connections shuffled and 2% when its recorded leg commands are replayed with the senses off, and pathways for feeding, grooming and escape work from the wiring alone. The preprint is not peer reviewed and the figures are the authors' own.",
+      "first_seen": "2026-12-13",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536948938747191296/",
+          "urn": "urn:li:activity:7536948938747191296",
+          "title": "New preprint: Sensorimotor behavior from an untrained brain-and-nerve-cord connectome",
+          "author": "John R. Minnick",
+          "author_url": "https://www.linkedin.com/in/john-minnick/",
+          "author_title": "NeuroAI and ML Researcher | Engineer | Brain-Computer Interfaces | Neurotech | Doctoral Researcher at UCSC",
+          "published": "2026-12-11",
+          "text": "We simulated a fruit fly's whole brain and nerve cord, all 172,433 neurons and 37 million synapses of it, and put it in a body. Our work shows that the wiring is enough for a sensorimotor behavior and that the network can learn to reverse it. In nine arenas designed to test navigation, the fly reaches 95% of the odor sources with the wiring as mapped, 18% when we shuffle the connections, and 2% when we replay its recorded leg commands with the senses off."
+        }
+      ]
+    },
+    {
+      "id": "malecnsfly-optogenetic-remote",
+      "track": "viral",
+      "title": "A simulated fly brain as a three-button remote",
+      "commentary": "A clip from the @malecnsfly account, a day after its escape-jump clip and pegged to what the creator calls that day's Nobel for switching neurons on with light: he says he turned his simulated brain into a remote with three buttons and got 10 of 10 on ten runs of each. The post does not say which neurons each button drives or what counts as a success, and the tally is his own; this shows targeted inputs giving repeatable outputs in a model, not a measurement of a live fly.",
+      "first_seen": "2026-12-13",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/malecnsfly/status/2131073626552307823",
+          "author": "@malecnsfly",
+          "text": "today the Nobel goes to switching neurons on with light. so i turned my own brain into a remote. 3 buttons, 10 runs each, 10/10. #drosophila #neuroscience #optogenetics",
+          "published": "2026-12-10",
+          "likes": "5 likes",
+          "views": "86 views"
+        }
+      ]
+    },
+    {
+      "id": "malecnsfly-bitter-dessert",
+      "track": "viral",
+      "title": "Room for dessert, and how much bitter spoils it, in a simulated fly brain",
+      "commentary": "Two clips from the @malecnsfly account on consecutive days. In the first the creator says he re-ran in his simulated brain a finding he credits to scientists, a door to a spare stomach that opens for sugar even when the fly is full; in the second he adds bitter in steps, ten runs per dose, and reports a switch, not a slope: a little and it still eats, more and the mouth shuts, too much and it backs away. Neither post cites the study or gives doses or neuron counts, and the outcomes are his own reports from a model, not measurements of a live fly.",
+      "first_seen": "2026-12-13",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/malecnsfly/status/2131435910482874689",
+          "author": "@malecnsfly",
+          "text": "full. but there's always room for dessert. scientists just found why: a door to a spare stomach that opens for sugar. i ran it in my own brain. #drosophila #neuroscience #science",
+          "published": "2026-12-11",
+          "likes": "3 likes",
+          "views": "73 views"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/malecnsfly/status/2131800273018560966",
+          "author": "@malecnsfly",
+          "text": "how much bitter ruins dessert? i ran it in my own brain, 10 runs per drop. a little: i still eat. more: my mouth shuts. too much: i back away. not a slope. a switch. #drosophila #neuroscience #science",
+          "published": "2026-12-12",
+          "likes": "4 likes",
+          "views": "71 views"
         }
       ]
     }
