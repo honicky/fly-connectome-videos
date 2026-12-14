@@ -215,3 +215,28 @@ minute of the post's stated age.
   Checking by author/project before adding caught no collisions this run.
 - `yt_search.py` still 403s here (youtube.com off the device egress allowlist); the browser-pane innertube
   fallback returned 76 hits, 23 unseen, 1 kept.
+
+### 2026-12-13 - merge before the launchd window, and a third LinkedIn urn form
+
+- **Merging before launchd, not after, is the right order.** The 12-11 and 12-12 sandbox runs merged after launchd had
+  already published, so their clusters sat uncommitted for a day. This run merged at 15:12Z, launchd fired at 15:30:05Z,
+  and the 2 sandbox clusters went out the same day alongside the 8 launchd found. The runs composed cleanly - 0 duplicate
+  urls, 0 duplicate cluster ids - and launchd's own `malecnsfly-optogenetic-remote` commentary cites this run's
+  `malecnsfly-optogenetic-escape-jump`, so it read the merged file rather than clobbering it.
+- **The write can be made atomic.** `os.replace()` succeeds in the mount even though `rm` returns "Operation not
+  permitted" (rename over an existing path needs no unlink the sandbox blocks). So write the new items.json to a temp
+  file beside it and `os.replace` onto it; there is then no window in which a concurrent `publish-local.sh` could read a
+  half-written file. This is what makes merging ahead of the window safe.
+- **launchd's window has moved later.** 15:30:05Z today, 15:29:08Z on 12-12, against the historical 15:19-15:23Z. The
+  12-12 note says wait to at least 15:35Z before calling it a failure; on this evidence 15:40Z is the safer bound.
+- **"Copy link to post" returned a third urn form: `share-`.** The 12-11 note records `ugcPost` where COLLECTING.md
+  expects `activity`. Today Kushagra Agarwal's post resolved to `/posts/...-share-7535319408915935232-6_Ac/`. So all
+  three forms are in play, and since `build.py:LI_ACTIVITY` matches only `activity[-:](\d+)`, both `ugcPost` and `share`
+  urls fall back to the `url:` canonical and will not dedup against the same post's activity url. Keep grepping
+  items.json by author/project before adding any LinkedIn item, not by id.
+- **Resolving the short link in the browser still beats python3**, as 12-11 found: linkedin.com is off the sandbox
+  egress allowlist. `document.location.pathname` after navigating to the `lnkd.in/p/<code>` link carries the id.
+  On the signed-in page `data-activity-urn` is absent; to tell video from image, read the logged-in DOM markers
+  (`update-components-video` vs `update-components-image`) instead of the public page's `feed-native-video-content`.
+- **github.io is reachable from the browser pane** even though it is off the egress allowlist from both the sandbox and
+  the cloud container. That is a simpler end-to-end check of the published site than the Pages API route the 12-10 run used.

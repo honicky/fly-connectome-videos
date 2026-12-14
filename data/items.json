@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T15:29:52+00:00",
+  "updated": "2026-12-14T15:28:56+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -5347,6 +5347,14 @@
           "published": "Dec 5, 2026",
           "views": "142 views",
           "duration": "1:18:42"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536202719812927488/",
+          "author": "Clematis Research Empowerment Hub",
+          "text": "Workshop 1: Connectome 2026-2027 is now on YouTube. The full recording of the first workshop covers the competition and both research tracks: Track 1 synapse-level fly connectomics (Neuroglancer and neuPrint), Track 2 human functional connectomics, plus a walkthrough of the programming guide and a Q&A.",
+          "published": "2026-12-08",
+          "views": ""
         }
       ]
     },
@@ -5973,6 +5981,86 @@
           "published": "2026-12-12",
           "likes": "4 likes",
           "views": "71 views"
+        }
+      ]
+    },
+    {
+      "id": "neuromuha-tanks-blitz-stream",
+      "track": "viral",
+      "title": "A MaleCNS model driving a tank in Tanks Blitz, streamed nonstop",
+      "commentary": "A Russian-language open-ended livestream in which the channel says a MaleCNS v1.0 model (166,700 neurons, 25.6 million directed connections) plays Tanks Blitz: a 240x240 retina is the model's input, named descending neurons are read out as controls (DNpe017 for forward, DNa02 for steering, the moonwalker neurons for reverse), enemy tanks are presented to the fly as females marked by an odour, and each hit taken is delivered as a shock. By the creator's own description a hand-built “translator” sits between neuron activity and the tank's controls and aiming is fed in as a computed ray to the target, so the stream does not show how much of the play comes from the connectome. The description also advertises a Telegram shop for in-game purchases.",
+      "first_seen": "2026-12-14",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=9LXlLWAxUkw",
+          "video_id": "9LXlLWAxUkw",
+          "title": "Подключил МОЗГ МУХИ к танкам и заставляю ее брать 3 отметки TANKS BLITZ (вечный стрим)",
+          "author": "глупая муха",
+          "author_url": "https://www.youtube.com/@neuromuha",
+          "published": "Live on 2026-12-14",
+          "views": "live stream",
+          "duration": "LIVE"
+        }
+      ]
+    },
+    {
+      "id": "cbu-flyvis-f1-silverstone",
+      "track": "viral",
+      "title": "A fly-vision model and a central-complex network learn to drive an F1 car",
+      "commentary": "A machine-learning final project at California Baptist University: the team puts flyvis, the pretrained fly visual-system model from Lappalainen et al., in front of a 4,096-neuron network modelled on the central complex and trains it by reinforcement learning to steer, brake and accelerate from 721 brightness values per frame. They report that 60 to 70% of its drives finish a lap of their MuJoCo copy of Silverstone, and that after 43 hours of further learning in Assetto Corsa it had driven 67 laps, the fastest in 2:54.3. The driving is learned by the added network, which the post does not say is wired from a connectome, so this shows a fly-derived visual front end can feed a learned driver, not that a fly brain drives.",
+      "first_seen": "2026-12-14",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536550449563222016/",
+          "urn": "urn:li:activity:7536550449563222016",
+          "title": "We taught a model of a fruit fly's eye and brain to drive an F1 car",
+          "author": "Joey Russell",
+          "author_url": "https://www.linkedin.com/in/josephbernrussell/",
+          "author_title": "Software Engineer Intern @ Southern California Edison",
+          "published": "2026-12-09",
+          "text": "We taught a model of a fruit fly's eye and brain to drive an F1 car, hahaha. That's a sentence I never thought I'd say. For our machine learning final at California Baptist University, we took flyvis, a pretrained model of the fruit fly's visual system from Lappalainen et al. (TuragaLab and HHMI Janelia), wired from FlyWire's complete map of a fruit fly brain. Behind the eye we put a 4,096-neuron brain modelled on the fly's central complex, the part of its brain that handles navigation, and trained it to drive."
+        }
+      ]
+    },
+    {
+      "id": "solomin-upload-consciousness-virtual-fly",
+      "track": "science",
+      "title": "A Russian explainer on mind uploading that starts from the virtual fly",
+      "commentary": "A 35-minute Russian-language episode from Gleb Solomin's science channel that uses the virtual Drosophila driven by a model of a real fly's brain as its way into mind uploading. By the chapter list roughly the first eleven minutes cover how the fly brain was digitised, how far that is from a copy of a human brain and what the digital fly lacks, before the episode turns to theories of consciousness and personal identity. It explains other people's work and adds no demonstration of its own; its stated position is that copying behaviour is still a long way from transferring consciousness.",
+      "first_seen": "2026-12-14",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=iDLzXW2LZtc",
+          "video_id": "iDLzXW2LZtc",
+          "title": "Можно ли ЗАГРУЗИТЬ СОЗНАНИЕ в компьютер? — Глеб Соломин",
+          "author": "Наука Соломина",
+          "author_url": "https://www.youtube.com/@solomin_science",
+          "published": "2026-12-12",
+          "views": "42,906 views",
+          "duration": "34:52"
+        }
+      ]
+    },
+    {
+      "id": "truly-roblox-obby-steering-signal",
+      "track": "viral",
+      "title": "A fly connectome steering through a Roblox obby",
+      "commentary": "A Roblox YouTuber's ten-minute build video from September, found late by this index: by the description the creator ran the 166,700-neuron fly connectome released by Google and HHMI Janelia on a home PC, found a left/right steering signal in a small cluster of neurons, connected it to a live Roblox screen and had it fail an obstacle course repeatedly before clearing it. The description does not say which neurons carry the signal or how the screen reaches the model, so how much of the run is the connectome and how much is the surrounding code cannot be judged from it.",
+      "first_seen": "2026-12-14",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=rvuk13Lcf-s",
+          "video_id": "rvuk13Lcf-s",
+          "title": "I Got a Real Fly's Brain to Play Roblox (Literally!)",
+          "author": "Truly",
+          "author_url": "https://www.youtube.com/@HelloItsTruly",
+          "published": "2026-09-23",
+          "views": "14,434 views",
+          "duration": "10:14"
         }
       ]
     }
