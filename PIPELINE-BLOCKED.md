@@ -240,3 +240,69 @@ minute of the post's stated age.
   (`update-components-video` vs `update-components-image`) instead of the public page's `feed-native-video-content`.
 - **github.io is reachable from the browser pane** even though it is off the egress allowlist from both the sandbox and
   the cloud container. That is a simpler end-to-end check of the published site than the Pages API route the 12-10 run used.
+
+### 2026-12-15 - nothing new, and one substantive candidate excluded by the video rule
+
+All three platforms worked from the sandbox; 0 new clusters and 0 new platform copies. YouTube
+browser-pane innertube returned 80 hits / 22 unseen / 0 kept (older recaps, off-topic Bad Apple
+and human-connectome matches, or the AI-slop profile: 14-666 views, generic hype titles). X via
+Chrome: the TapeOut / fruitfly_world "50-gate NAND brain" campaign is now being pushed by at
+least five accounts (onvex_eth, mdtoukib34567, Ankon_boss, PowerArko, plus banknotes_btc's
+"FLY VISION" NFT listing and flydotai's trading-bot posts) - all skipped per the crypto-mint
+rule. LinkedIn discovery returned 9 posts over the two runbook queries; the 5 on-topic ones were
+already indexed (ack3, Corey Gallon, Clematis Workshop 1, MD ALI ASHRAF's NeuroOS, Angelic
+Charles's ConnectomeToBehaviour - whose YouTube explainer EQUII5BMLlA is already the cluster's
+third item, checked rather than assumed).
+
+**The judgment call RJ may want to overrule.** Gadila Sai prashanth reddy (Shiv Nadar University),
+posted ~11 h before this run, is the most substantive new fly-connectome item of the day and was
+left out **only** because it carries a static summary image rather than a video:
+
+- Reproduced the feeding and grooming circuits of Shiu et al. (Nature 2024) on the 138,639-neuron
+  FlyWire connectome, ported to sparse PyTorch; he reports it matches the Brian2 reference spike
+  for spike (Jaccard 1.0000 on 17,193 spikes) and runs 28x faster.
+- He then tested the viral "the wiring learns" claim against his own pre-set gate - the fly wiring
+  must beat both a random network and an echo-state network over 5 seeds. On CartPole it beat
+  random (p = 0.004) but not the echo-state network (p = 0.075); he then reports finding a flaw in
+  his own method that made the task unable to separate networks at all, and a harder odour-plume
+  task failed its gate too. Project paused, posted as a negative result.
+- Write-up: https://gadilasaiprashanth.com/projects/fly-brain/ (no video there either; the page
+  redirects to the site root and has no embed).
+
+Excluded per the standing rule and the three precedents for it (ELEKS and Lyakh, "RESOLVED
+2026-12-03"; Kushagra Agarwal's Sekiro post, 2026-12-13): a post with no video is not indexed.
+Noted rather than dropped silently because the rule and the data model disagree here - section 6
+says fetch_media.py caches video-less posts as `novideo` and they "stay text cards", so the
+renderer supports exactly this item, and section 4 defines a cluster as "one underlying video **or
+the same specific artifact**". If RJ wants video-less science artifacts in, this is the post to
+start from; an unattended run should not change the inclusion rule on its own.
+
+### 2026-12-16 - launchd missed a SECOND consecutive day, and this time content is stranded
+
+- **No launchd run again.** Polled HEAD every 15 s from 15:13Z to 15:41:41Z: HEAD and `origin/main` both
+  stayed `82c8ac4` ("Publish 2026-12-14: 282 entries"), no new `publish.log` line, and no write anywhere in
+  the repo in the preceding 30 min except this run's own `items.json`/`index.html`. Same signature as
+  2026-12-11 and 2026-12-15: the agent does not start at all rather than starting and dying. It fired
+  15:29:04-15:30:05Z on 12-12/12-13/12-14, so the 15:40Z bound from the 12-13 entry was cleared with margin.
+  Three misses in six days, two of them consecutive. `~/Library/LaunchAgents` and
+  `~/Library/Logs/fly-connectome/` are outside the connected folder, so neither the plist nor the agent's
+  own log can be read from the sandbox - **this one needs RJ.**
+- **The "delete the Cowork task" recommendation under "Open 2026-12-01" is now clearly wrong.** With launchd
+  down two days running, the sandbox run is the only thing still collecting. It cannot push, but merging into
+  the working tree means the next launchd run that *does* fire publishes the backlog automatically - which is
+  exactly what happened on 12-12 for 12-11's clusters.
+- **A third form of the proximity trap**, this time for video detection rather than urns. Walking up from a
+  post's text to find `update-components-video` matches the *neighbouring* post: Hetvi Solanki's video-less
+  "Connecto Explorer" post reported `video:true` at `up:8` because that ancestor had swallowed Akash Thakur's
+  post, which does have video. Scope each post by its own
+  `button[aria-label^="Open control menu for post by <author>"]` container instead; that gave the correct
+  answer for all six posts on the page. Worth adding to COLLECTING.md section 3 alongside the urn caveats.
+- **f=top alone is not enough for a daily run.** `min_faves:30` with `f=top` returned 66 posts of which only
+  ONE was newer than 2026-11-20: engagement ranking surfaces the all-time September wave, which is already
+  fully indexed. Both of today's X candidates came from a second `f=live&filter:videos` pass. The task prompt
+  says to rank by engagement and not recency; in practice a daily run needs the recency pass to *find*
+  candidates and engagement only to *rank* them once found.
+- Copy-link-to-post returned `ugcPost` again (`ugcPost:7538140989882863616`); the activity urn
+  (`activity:7538141040965378048`, 22 occurrences vs 30) came from regexing the signed-in post page's
+  embedded JSON, as the 12-14 entry describes. Both snowflake-decode to 2026-12-14T07:21Z against a stated
+  2d age.

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T15:28:56+00:00",
+  "updated": "2026-12-17T15:26:24+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -1246,6 +1246,17 @@
           "published": "2 days ago",
           "views": "494 views",
           "duration": "0:57"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=R4Ogbf33Gfo",
+          "video_id": "R4Ogbf33Gfo",
+          "title": "Fruit Fly Brain Plays Five Nights at Freddy's 1- Now it reaches 5 AM on Night 3",
+          "author": "Artur Arruda",
+          "author_url": "https://www.youtube.com/@arturarruda7475",
+          "published": "2026-10-05",
+          "views": "261 views",
+          "duration": "0:42"
         }
       ],
       "first_seen": "2026-09-22"
@@ -4298,6 +4309,16 @@
           "author": "@quorumetrix",
           "text": "One the cool possibilities from the #fly #connectome is the ability to run simulations. I've finally got around to experimenting with the \"Leaky Integrate and Fire\" model by @Philip_Shiu et al. Here are test simulations of 3x Mi1 optic cells, followed by their whole columns",
           "published": "11 Oct 2024"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=HjpZnGXtUoQ",
+          "video_id": "HjpZnGXtUoQ",
+          "title": "In the Eye of a Fly: Connectome spiking neural activity simulation",
+          "author": "Quorumetrix Studio",
+          "published": "2 years ago",
+          "views": "1,125 views",
+          "duration": "1:06"
         }
       ]
     },
@@ -5517,6 +5538,17 @@
           "published": "2026-12-10",
           "views": "112,405 views",
           "duration": "18:14"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Uo8fWNKz4ys",
+          "video_id": "Uo8fWNKz4ys",
+          "title": "Internet sekarang lagi menyiksa otak lalat...",
+          "author": "Acara Infografis",
+          "author_url": "https://www.youtube.com/@AcaraInfografis",
+          "published": "2026-12-10",
+          "views": "1,067 views",
+          "duration": "18:13"
         }
       ]
     },
@@ -6021,6 +6053,16 @@
           "author_title": "Software Engineer Intern @ Southern California Edison",
           "published": "2026-12-09",
           "text": "We taught a model of a fruit fly's eye and brain to drive an F1 car, hahaha. That's a sentence I never thought I'd say. For our machine learning final at California Baptist University, we took flyvis, a pretrained model of the fruit fly's visual system from Lappalainen et al. (TuragaLab and HHMI Janelia), wired from FlyWire's complete map of a fruit fly brain. Behind the eye we put a 4,096-neuron brain modelled on the fly's central complex, the part of its brain that handles navigation, and trained it to drive."
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536642872578666498/",
+          "urn": "urn:li:activity:7536642872578666498",
+          "title": "So we taught a fruit fly to drive a Ferrari. Kind of.",
+          "author": "Ryan Stoffel",
+          "author_url": "https://www.linkedin.com/in/ryan-stoffel/",
+          "published": "2026-12-10",
+          "text": "For our machine learning final at California Baptist University, we built Formula Fly: a simulated fruit fly that sees the road through a model of a real fly's eye and learns to drive with a tiny fly-shaped brain. Team: Payton Henry, Ryan Stoffel, Elijah Tabor, Joey Russell."
         }
       ]
     },
@@ -6061,6 +6103,223 @@
           "published": "2026-09-23",
           "views": "14,434 views",
           "duration": "10:14"
+        }
+      ]
+    },
+    {
+      "id": "mindseed-flywire-visual-worlds",
+      "track": "viral",
+      "title": "MINDSEED: the FlyWire connectome as six visual worlds",
+      "commentary": "A design studio turning the FlyWire connectome into a six-part series of rendered 'visual worlds'. K28 Design Lab cites 138,639 neurons and over 15 million connections as the source data. This is an art and design piece built from published connectome geometry, not a simulation — nothing here is running as a model of the fly.",
+      "first_seen": "2026-12-16",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/K28DesignLab/status/2133207599688634679",
+          "author": "@K28DesignLab",
+          "text": "138,639 neurons. Over 15 million connections. One fruit fly brain. I turned published neuroscience into six visual worlds. MINDSEED explores how art, code and design can make biological computation legible.",
+          "published": "16 Dec 2026"
+        }
+      ]
+    },
+    {
+      "id": "thakur-malecns-car-pong-odour",
+      "track": "science",
+      "title": "A frozen MaleCNS connectome driving a car, Pong and an odour choice",
+      "commentary": "Akash Thakur rebuilt the MaleCNS connectome — 167,106 neurons by his count — as a spiking model and wired it into a driving track, Pong, a tilting-floor physics model and an odour choice. He is explicit that the wiring itself is never trained: only a readout over about 11,000 neurons is, and he reports the car staying crash-free 90% of the time with that readout against 5% without it, and Pong returns collapsing to 1 in 10 with the eyes covered. The one place he let synapses change was the mushroom body, where he reports an odour preference moving from 62% to 100% for petrol; he also reports a failure, that the model could not be taught faces, which he attributes to the memory centre receiving little visual input in this wiring.",
+      "first_seen": "2026-12-16",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538141040965378048/",
+          "urn": "urn:li:activity:7538141040965378048",
+          "title": "Last night a fruit fly drove a car around a track it had never seen before",
+          "author": "Akash Thakur",
+          "author_url": "https://www.linkedin.com/in/akashthakur4552/",
+          "author_title": "AI Engineer @Bossworks AI | Brewing Ideas into Reality",
+          "published": "2d ago",
+          "text": "Last night a fruit fly drove a car around a track it had never seen before. It crashed about 3 times a minute. In September, Janelia and Google released the complete wiring diagram of a male fruit fly: 167,106 neurons, every connection traced. I rebuilt it as a working, spiking brain on my laptop and gave it a body. Its real compound eyes (nearly 1,500 facets) watch the road and the whole brain processes the scene. The only thing I trained was a small readout that turns 11,000 of its neurons into a steering angle. The wiring itself was never touched."
+        }
+      ]
+    },
+    {
+      "id": "dabkowicz-malecns-f1-braking",
+      "track": "viral",
+      "title": "A frozen MaleCNS network predicts F1 braking, and a rewired control does slightly better",
+      "commentary": "Maciej Dąbkowicz froze the MaleCNS wiring map, which he gives as ~167,000 neurons and ~124 million synapses, fed it what a driver sees as the corner ahead plus speed from Abu Dhabi GP 2026 telemetry via the OpenF1 API, and trained only a linear readout to predict throttle and brake on held-out laps. He then ran four rewired controls over nine seeds with Holm-corrected statistics and reports that a shuffled network scored slightly better than the real wiring, which he presents as an honest negative result rather than a win. The video shows his model's brake prediction next to the real one, so this tests whether the measured connectivity carries the computation and finds that here it does not.",
+      "first_seen": "2026-12-17",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538384397654286336/",
+          "urn": "urn:li:activity:7538384397654286336",
+          "title": "I tried to make a fruit fly drive an Formula 1 lap",
+          "author": "Maciej Dąbkowicz",
+          "author_url": "https://www.linkedin.com/in/maciej-d%C4%85bkowicz-b86860233/",
+          "author_title": "Building @ThreeWhites | AI & M&A Financial & Business Analyst",
+          "published": "2026-12-14",
+          "text": "I tried to make a fruit fly drive an Formula 1 lap. This year, Howard Hughes Medical Institute (HHMI) and Google Research released the wiring map of a male fruit fly's nervous system: ~167,000 neurons and ~124 million synaptic connections. I froze that network, fed it what a driver \"sees\" (the corner ahead, the speed) and trained only a simple linear readout to predict throttle and brake on laps it had never seen. Test case: Abu Dhabi GP 2026, real telemetry from OpenF1 API and MaleCNS v1.0 connectome in Google Colab. The real question isn't \"can a fly drive?\" It's: does the real wiring compute better than the same network with its connections randomly shuffled? So I ran four rewired controls, 9 seeds, held-out laps and Holm-corrected statistics. Result: a rewired control did slightly better than the real wiring. Not what I hoped for, but an honest answer."
+        }
+      ]
+    },
+    {
+      "id": "shirzadeh-llm-agents-edit-connectome",
+      "track": "science",
+      "title": "AI agents rewiring a simulated fly connectome from a plain-language goal",
+      "commentary": "A preprint announcement with an animated figure: Siavash Shirzadeh and Fatemeh Siavoshi gave LLM agents the connection table and activity of a simulated male fly nervous system (164,506 neurons, 5.9 million connections) and asked for changes in plain language. They report the agents repaired a known fault, in which every smell sets off the same runaway activity, by changing 0.14 to 0.38% of connections, and that 11 of 13 agents turned an attractive smell aversive. The authors add that no agent succeeded from the wiring alone and that one repair passed the stated test while only hiding the fault; this is one simplified model, not a living fly.",
+      "first_seen": "2026-12-17",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ShirzadehMD/status/2132510197838950601",
+          "author": "@ShirzadehMD",
+          "text": "New preprint: Can AI agents edit a brain's wiring from a plain-language goal? In a simulated fruit fly connectome (164k neurons, 5.9M connections), LLM agents fixed a known smell fault and turned an attractive smell aversive. No training and changed <0.7% of connections.",
+          "published": "14 Dec 2026"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538632476244738048/",
+          "urn": "urn:li:activity:7538632476244738048",
+          "title": "New preprint: AI agents can edit a simulated brain connectome",
+          "author": "siavash shirzadeh",
+          "author_url": "https://www.linkedin.com/in/theeon/",
+          "published": "2026-12-15",
+          "text": "We now have complete wiring diagrams of biological brains, and we can turn them into computer simulations. So we asked a simple question: can a general-purpose AI model edit that wiring from a goal written in plain language? With Fatemeh Siavoshi, I tested this on a simulation of the full adult male fruit fly nervous system: 164,506 neurons and 5.9 million connections."
+        }
+      ]
+    },
+    {
+      "id": "overcomputed-seven-fly-experiments",
+      "track": "viral",
+      "title": "Seven experiments on a simulated FlyWire brain, from cocaine to language",
+      "commentary": "A 25-minute video that runs the FlyWire wiring as a simulation and then shrinks it, enlarges it, speeds it up, removes its inhibition, alters its simulated chemistry and tries to teach it a tiny language; the creator says only one of the seven changes improved it at anything. The description is unusually candid: the 'chemicals' are settings on how neurons fire rather than molecules, and in the language chapter the sugar reward is injected directly, the context is handed over, the smell circuit is repaired and nothing learned reaches a leg.",
+      "first_seen": "2026-12-17",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=kKLoC4XLwsE",
+          "video_id": "kKLoC4XLwsE",
+          "title": "I Gave a Fly Brain Cocaine and Seizures to Make It Smarter",
+          "author": "Overcomputed",
+          "author_url": "https://www.youtube.com/@overcomputed",
+          "published": "2026-12-16",
+          "views": "2,617 views",
+          "duration": "24:50"
+        }
+      ]
+    },
+    {
+      "id": "ammar-malik-flywire-flapping-game",
+      "track": "viral",
+      "title": "A FlyWire brain at a flapping game, with a shuffled-wiring control",
+      "commentary": "A 77-second build video in which Ammar Malik simulates the FlyWire connectome, 139,255 neurons by his count, as a spiking network that sees a one-button flapping game through the fly's compound eyes; the brain stays frozen and a linear readout of 7,952 neurons picks flap or glide. Its on-screen findings include the control most game ports skip: read near the eye, a shuffled brain plays just as well, so there the win comes from the learner, while read from the optic lobe's outputs he reports the real wiring beating the shuffled one by 9.8 pipes to 2.8.",
+      "first_seen": "2026-12-17",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=EKd-JVjf1Ng",
+          "video_id": "EKd-JVjf1Ng",
+          "title": "A Fruit Fly's Brain Learns to Flap",
+          "author": "Ammar Malik",
+          "author_url": "https://www.youtube.com/@Ammar-S-Malik",
+          "published": "2026-12-15",
+          "views": "16 views",
+          "duration": "1:17"
+        }
+      ]
+    },
+    {
+      "id": "kawade-giant-fiber-drone-bird-dodge",
+      "track": "viral",
+      "title": "A simulated drone dodging a bird through the fly's escape circuit",
+      "commentary": "Darshan Kawade's simulated drone is attacked by a bird and dodges using MaleCNS wiring: a simple eye feeds the looming-detector neurons, they drive the giant fiber, and that fires the jump neuron. He says it runs on a laptop CPU with the Shiu et al. neuron model, and is clear about the limits: the map gives connections and synapse counts but not their strength, so the rest is educated guesses. It is a simulation and, in his words, a learning project, with no real drone involved.",
+      "first_seen": "2026-12-17",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539313492718358528/",
+          "urn": "urn:li:activity:7539313492718358528",
+          "title": "I put a fruit fly's brain inside a drone. Then I sent a bird to attack it.",
+          "author": "Darshan Kawade",
+          "author_url": "https://www.linkedin.com/in/darshan-kawade-ai-research/",
+          "published": "2026-12-17",
+          "text": "I put a fruit fly's brain inside a drone. Then I sent a bird to attack it. Here's what happened. To be clear: not literally. It's a simulation, using the fly's real wiring map. In my simulation experiment: a simple eye feeds the fly's looming-detector neurons, they drive the giant fiber, the fly's escape command neuron, that fires the jump neuron, the drone dodges."
+        }
+      ]
+    },
+    {
+      "id": "malpartida-fly-wiring-concentration",
+      "track": "science",
+      "title": "Fly learning-centre wiring tested on the card game Concentration",
+      "commentary": "Bregy Malpartida turned the wiring of the fly brain region tied to learning, about 6,800 neurons and 1.2 million connections, into a trainable network and tested its memory on the card-matching game Concentration. He reports that the real wiring beat the same network with its connections shuffled, but that a much smaller standard network beat it and that it fell apart on bigger boards. Here the connectome is a starting architecture that then gets trained, not a simulation of a fly remembering cards.",
+      "first_seen": "2026-12-17",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539001172825735168/",
+          "urn": "urn:li:activity:7539001172825735168",
+          "title": "What if a fly's brain wiring could teach us something about AI memory?",
+          "author": "Bregy Malpartida",
+          "author_url": "https://www.linkedin.com/in/bregy/",
+          "published": "2026-12-16",
+          "text": "Recently I took a real piece of the fruit fly brain, the region tied to learning, and turned its wiring map into a trainable network. About 6,800 neurons and 1.2 million connections. Then I gave it a memory test: the card-matching game Concentration. The good news is that the real wiring did better than the same network with its connections shuffled at random. The less good news is that a much smaller, standard network beat it, and it fell apart on bigger boards."
+        }
+      ]
+    },
+    {
+      "id": "leetzerzz-pokemon-firered-pi5",
+      "track": "viral",
+      "title": "A FlyWire brain on a Raspberry Pi 5 playing Pokemon FireRed, trained by chat",
+      "commentary": "One of a long run of roughly 12-hour streams in which the creator says a FlyWire simulation of 139,255 neurons runs on a Raspberry Pi 5 and presses the buttons in Pokemon FireRed. Twitch chat can deliver 'pain' or 'pleasure' to train it and can also drive the game directly when the fly gets stuck, so progress in the game cannot be credited to the connectome alone. The recording linked here is from October; the channel had a new stream listed on 17 December.",
+      "first_seen": "2026-12-17",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zIgeMEq060k",
+          "video_id": "zIgeMEq060k",
+          "title": "Lab Run 1 · Fruit Fly Plays Pokemon 24/7 - chat controls it live on Twitch",
+          "author": "leetzerzz",
+          "author_url": "https://www.youtube.com/@leetzerzz",
+          "published": "2026-10-16",
+          "views": "370 views",
+          "duration": "11:55:00"
+        }
+      ]
+    },
+    {
+      "id": "k1rallik-gtafly-gta5-driving",
+      "track": "viral",
+      "title": "GTAFLY: a fly-inspired controller shown driving in GTA V",
+      "commentary": "A September clip, found late by this index, presented on X as a simulated fly brain of 166,700 neurons driving a car in GTA V. The project's own README is much more modest: the released code works on recorded footage and sends no input to the game, the 166,700 figure describes a topology file, and the part that proposes steering, throttle and brake is a 96-cell readout. It states that it does not prove a fly can drive.",
+      "first_seen": "2026-12-17",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/k1rallik/status/2098368304914059272",
+          "author": "@k1rallik",
+          "text": "I built GTAFLY with GPT-6 Astra. A simulated fly brain that drives a car in GTA V. The game's visual feed is converted into neural signals and processed across 166,700 simulated neurons. Their activity controls steering, acceleration, and braking.",
+          "published": "11 Sep 2026",
+          "likes": "278 likes"
+        }
+      ]
+    },
+    {
+      "id": "digao-fly-games-roundup-pt",
+      "track": "viral",
+      "title": "A Brazilian roundup of the fly-brain game builds",
+      "commentary": "An 11-minute Portuguese-language video from the gaming channel O Digão covering other people's builds: Terraria, Five Nights at Freddy's, Geometry Dash, Friday Night Funkin', GTA V and Trackmania, each credited with links in the description. It is commentary on the wave and adds no simulation of its own.",
+      "first_seen": "2026-12-17",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=AGrh90zr_pA",
+          "video_id": "AGrh90zr_pA",
+          "title": "A internet perdeu o controle dessa mosca",
+          "author": "O Digão",
+          "author_url": "https://www.youtube.com/@1ODig%C3%A3o",
+          "published": "2026-12-12",
+          "views": "1,341 views",
+          "duration": "11:08"
         }
       ]
     }

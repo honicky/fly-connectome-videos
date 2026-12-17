@@ -532,6 +532,21 @@
   ],
   "fetched": "2026-12-10"
  },
+ "linkedin:7536642872578666498": {
+  "status": "ok",
+  "poster": "https://media.licdn.com/dms/image/v2/D4D05AQF4y2h59yNE3Q/videocover-high/B4DaJeISOQJEBQ-/0/1796875561844?e=2147483647&v=beta&t=dEpKy1O7owthqs_Vmm1qaJT_Y3PxEDjfzW-GFrk8u6Q",
+  "sources": [
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQF4y2h59yNE3Q/mp4-640p-30fp-crf28/B4DaJeISOQJEB8-/0/1796875563557?e=2147483647&v=beta&t=qfS3nEDrs9nZukdkeKgty4272VtLlFVUce5L39Lsyns",
+    "bitrate": 593041
+   },
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQF4y2h59yNE3Q/mp4-720p-30fp-crf28/B4DaJeISOQJECA-/0/1796875563464?e=2147483647&v=beta&t=fM1FoFDY75Zuoa2eMXmtiutmnXFiAMed2UZ5lsU5gb0",
+    "bitrate": 836737
+   }
+  ],
+  "fetched": "2026-12-17"
+ },
  "linkedin:7536852270638907393": {
   "status": "ok",
   "poster": "https://media.licdn.com/dms/image/v2/D5605AQFHdjgMdHU4cg/videocover-high/B56aJYujtBKIBM-/0/1796784933417?e=2147483647&v=beta&t=nR_cT-Ia4_b378elxZhR8ggDEZ55DG5lNiJ_DP_OjY0",
@@ -561,6 +576,70 @@
    }
   ],
   "fetched": "2026-12-13"
+ },
+ "linkedin:7538141040965378048": {
+  "status": "ok",
+  "poster": "https://media.licdn.com/dms/image/v2/D4D05AQGIp1tsts4pww/videocover-high/B4DaJzbSdiIgBI-/0/1797232865354?e=2147483647&v=beta&t=r3gnUJIfidVLmBdjqhvTp6SwP6UDSqvfCaZcSA6BMRs",
+  "sources": [
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQGIp1tsts4pww/mp4-640p-30fp-crf28/B4DaJzbSdiIgB0-/0/1797232870883?e=2147483647&v=beta&t=_o6sqJQmu21nzDMp-WfUuVi5BspeTzqd1FrZgucZlWM",
+    "bitrate": 281906
+   },
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQGIp1tsts4pww/mp4-720p-30fp-crf28/B4DaJzbSdiIgB4-/0/1797232871046?e=2147483647&v=beta&t=3zjzuxbXKjhfSUPpUF31k4v8IbI5rqGfMhkTMs0U47g",
+    "bitrate": 365961
+   }
+  ],
+  "fetched": "2026-12-17"
+ },
+ "linkedin:7538384397654286336": {
+  "status": "ok",
+  "poster": "https://media.licdn.com/dms/image/v2/D4D05AQF5-Zm196XEjA/videocover-high/B4DaJ24pG4JIBQ-/0/1797290890973?e=2147483647&v=beta&t=59lH9-yCqzq1rSS6hdTYiTfo3Jd72Sd3l5azN8No-X0",
+  "sources": [
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQF5-Zm196XEjA/mp4-640p-30fp-crf28/B4DaJ24pG4JIB8-/0/1797290892174?e=2147483647&v=beta&t=wc_8PKsUdvZswDL_H_voYDudC4zunCawuVPGhNOuI50",
+    "bitrate": 51212
+   },
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQF5-Zm196XEjA/mp4-720p-30fp-crf28/B4DaJ24pG4JICA-/0/1797290892174?e=2147483647&v=beta&t=FnrgeOsQmshjCO2msCwxv0nv0-KDoYqAEqTlJQK73AE",
+    "bitrate": 63585
+   }
+  ],
+  "fetched": "2026-12-17"
+ },
+ "linkedin:7538632476244738048": {
+  "status": "novideo",
+  "fetched": "2026-12-17"
+ },
+ "linkedin:7539001172825735168": {
+  "status": "ok",
+  "poster": "https://media.licdn.com/dms/image/v2/D4E05AQH9YQY70UqNrw/videocover-high/B4EaJ_pjZCH0BM-/0/1797437931057?e=2147483647&v=beta&t=O5GnMhnLZssjmDtK4ThikSDaxRiyFgejruD3ito3MX0",
+  "sources": [
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQH9YQY70UqNrw/mp4-640p-30fp-crf28/B4EaJ_pjZCH0B4-/0/1797437934055?e=2147483647&v=beta&t=Ql_Q1Uyo4aJnppuWCYy94OLpBYTQHbrf-noHvKCm8Ko",
+    "bitrate": 146365
+   },
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQH9YQY70UqNrw/mp4-720p-30fp-crf28/B4EaJ_pjZCH0B8-/0/1797437934055?e=2147483647&v=beta&t=gzW4r4mVSAzrWSAd5fmNoRLOsHRNnDgDyTemtqPMx_k",
+    "bitrate": 195790
+   }
+  ],
+  "fetched": "2026-12-17"
+ },
+ "linkedin:7539313492718358528": {
+  "status": "ok",
+  "poster": "https://media.licdn.com/dms/image/v2/D4D05AQEGCXoB0xmQqA/videocover-high/B4DaJwh7qMHcBM-/0/1797184277102?e=2147483647&v=beta&t=WIj4gN48zmUQ92SDSfmFVWkAhe4RKegzzJGwYD8UAdI",
+  "sources": [
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQEGCXoB0xmQqA/mp4-640p-30fp-crf28/B4DaJwh7qMHcB4-/0/1797184283393?e=2147483647&v=beta&t=5LyGeLn8qxC-mqTz13q1Sbrbpc08XDH1dwQz7YVI-1A",
+    "bitrate": 457773
+   },
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQEGCXoB0xmQqA/mp4-720p-30fp-crf28/B4DaJwh7qMHcB8-/0/1797184283393?e=2147483647&v=beta&t=_lBGqZJ9aWVv7WvBhfaxT2rcjSojEKbctoyRr6H-5t4",
+    "bitrate": 648580
+   }
+  ],
+  "fetched": "2026-12-17"
  },
  "x:1096481932211310593": {
   "status": "ok",
@@ -993,6 +1072,30 @@
    1143
   ],
   "fetched": "2026-11-22"
+ },
+ "x:2098368304914059272": {
+  "status": "ok",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2098367332498210816/img/DQ2GnvCnetD0jZOY.jpg",
+  "sources": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2098367332498210816/vid/avc1/480x270/9YK82cHYMdowZ733.mp4",
+    "bitrate": 256000
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2098367332498210816/vid/avc1/640x360/coAswfQqiXXfUvfs.mp4",
+    "bitrate": 832000
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2098367332498210816/vid/avc1/1280x720/aeNkp5OspWGLQL53.mp4",
+    "bitrate": 2176000
+   }
+  ],
+  "gif": false,
+  "aspect": [
+   16,
+   9
+  ],
+  "fetched": "2026-12-17"
  },
  "x:2098373490038485150": {
   "status": "ok",
@@ -3021,5 +3124,45 @@
    523
   ],
   "fetched": "2026-12-13"
+ },
+ "x:2132510197838950601": {
+  "status": "ok",
+  "poster": "https://pbs.twimg.com/tweet_video_thumb/HZgxFRgXEAAvVvQ.jpg",
+  "sources": [
+   {
+    "url": "https://video.twimg.com/tweet_video/HZgxFRgXEAAvVvQ.mp4",
+    "bitrate": 0
+   }
+  ],
+  "gif": true,
+  "aspect": [
+   16,
+   9
+  ],
+  "fetched": "2026-12-17"
+ },
+ "x:2133207599688634679": {
+  "status": "ok",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2133207328321355778/img/rBR1em06gb0jcrwr.jpg",
+  "sources": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2133207328321355778/vid/avc1/386x270/_5O3h4Lto-pYbTSL.mp4",
+    "bitrate": 256000
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2133207328321355778/vid/avc1/514x360/UhF5JW0JdYT4k-jr.mp4",
+    "bitrate": 832000
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2133207328321355778/vid/avc1/1028x720/zfLFWYl--PBsxx6F.mp4",
+    "bitrate": 2176000
+   }
+  ],
+  "gif": false,
+  "aspect": [
+   193,
+   135
+  ],
+  "fetched": "2026-12-17"
  }
 }
