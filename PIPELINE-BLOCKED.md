@@ -306,3 +306,89 @@ start from; an unattended run should not change the inclusion rule on its own.
   (`activity:7538141040965378048`, 22 occurrences vs 30) came from regexing the signed-in post page's
   embedded JSON, as the 12-14 entry describes. Both snowflake-decode to 2026-12-14T07:21Z against a stated
   2d age.
+
+### 2026-12-17 - launchd recovered; the LaunchAgent log is blocked by policy, not just scope
+
+- **launchd fired at 15:26:35Z** after missing 12-15 and 12-16, published `cef6a91` (293 entries / 372 posts)
+  and cleared the stranded backlog. Misses now run 3 of the last 7 days (12-11, 12-15, 12-16), all of them
+  silent no-starts rather than runs that died. It is intermittent, not dead, so a sandbox run that merges
+  before the window is still the right hedge.
+- **The agent's own log cannot be read from a sandbox run, by policy.** A read-only
+  `device_request_folder_access` for `~/Library/Logs/fly-connectome` and `~/Library/LaunchAgents` was refused
+  by the auto-mode classifier, not by folder scoping. Earlier entries (12-11, 12-15, 12-16) assumed the log was
+  merely outside the connected folder and implied a future run might reach it. It cannot. Diagnosing the misses
+  needs RJ at the Mac: `launchctl print gui/$UID/local.fly-connectome-daily` and
+  `~/Library/Logs/fly-connectome/`. Future runs should not spend a call on the request.
+- **`f=top` with `min_faves:` is now effectively dead for this topic.** `min_faves:25 since:2026-12-09` returned
+  exactly one post, and it was off topic. The 12-16 note called this out; a second day confirms it. The
+  engagement-ranked pass is still worth one call as a cheap check, but `f=live` with `filter:videos` is the pass
+  that finds material, and the stored task prompt's "rank by engagement using min_faves:, not by recency" is now
+  misleading guidance that costs a call and returns nothing.
+- **Copy-link-to-post returned `ugcPost` again** (`ugcPost:7538384370340929537`), activity urn recovered from the
+  signed-in page's embedded JSON (`activity:7538384397654286336`, 30 occurrences vs 15). Three for three on the
+  ugcPost form since 12-14; `activity` from the short link is now the exception, not the rule.
+- **Borderline inclusion call, excluded, flagged for RJ:** `@gillbatess`
+  (`x:2133264927066566775`, 2026-12-17, video, 11 likes) - "the fly can feel bitcoin now - every block falls at
+  its brain. 165,122 neurons, and the ones that mean *jump* decide what the body does; the robot here is still a
+  drawing", with an SDK promised. It is **not** a mint, a token or an NFT, so the crypto-mint rule does not
+  squarely cover it, and unlike the TapeOut/fruitfly_world campaign it is one person's own build. It was excluded
+  because feeding block arrivals to jump neurons demonstrates nothing about the connectome - the same standard
+  that keeps out @malecnsfly's mood clips. If RJ disagrees, the rule to write down is "a build must demonstrate
+  something about the wiring, not merely be driven by an arbitrary signal", which would also retire several
+  existing borderline entries.
+- **The video-only rule now has a sharper edge.** `dabkowicz-malecns-f1-braking` went in today: a *negative*
+  result (a rewired control beat the real wiring) that qualifies only because it has a video. Gadila Sai prashanth
+  reddy's negative result, text plus one image, has now been excluded three runs running (12-15, 12-16, 12-17).
+  The index therefore publishes one honest null result and hides another on format alone. Still not an unattended
+  run's call to change - see the 12-15 note - but it is getting harder to defend.
+
+### 2026-12-18 - nothing new; X engagement ranking is now a crypto feed, and a near-miss cluster pair
+
+Cowork sandbox run, all three platforms collected, **0 new clusters and 0 new platform
+copies**, so `data/items.json` was not touched. Second no-op day after 2026-12-15.
+
+**X `f=top` is now actively misleading, not merely empty.** `("fly brain" OR "fly
+connectome" OR MaleCNS) min_faves:20 since:2026-12-11` with `f=top` returned 5 posts and
+**4 of them are crypto**: @onvex_eth's on-chain fruitfly_world (already a standing skip),
+@Jackker123's "fly.ai ... neuroscience, AI, and blockchain", @nxt3d's "Trader Fly ... a
+real fruit-fly connectome that trades on Robinhood Chain", plus @ymatias's off-topic
+Google Research year-in-review. The fifth was @sciam's images-of-the-year listicle (no
+video). The 12-16 and 12-17 notes said engagement ranking had stopped surfacing new
+material; it is now worse than that - the engagement on this topic belongs to token
+promotion, so `f=top` costs a call and returns a skip list. `f=live filter:videos`
+remains the only pass that has produced a keep in the last week. The stored task prompt
+still says "Rank by engagement using min_faves:, not by recency", which is now the wrong
+instruction for this topic; it is run anyway each day, and each day it yields nothing.
+
+**Near-miss worth recording so a future run does not merge them.** The YouTube sweep
+surfaced `2aL0qffE-ZM` (makerATL, "Simulating a fruit fly's whole brain: 138,639 neurons
+making decisions"), which is ALREADY indexed as `makeratl-flywire-decision-engine`
+(first_seen 2026-11-25). It resembles Gadila Sai prashanth reddy's excluded LinkedIn
+negative result closely enough to invite a merge - both reproduce Shiu et al. 2024 over
+all 138,639 FlyWire neurons, both pre-register predictions, both report honest negative
+findings - but the specifics differ (makerATL: smell-to-decision engine, home-made fish
+and tunnel bodies, retina and decoder; Gadila: sparse PyTorch reproduction, Jaccard
+1.0000 on 17,193 spikes, 28x speedup, CartPole beating random p=0.004 but not an
+echo-state network p=0.075). None of the section 4 "same thing" signals is confirmed -
+different titles, no shared handle, neither links the other - so they stay separate. An
+unattended run should not merge on resemblance alone. If RJ knows these are the same
+person, that is a one-line fix and the LinkedIn post becomes a platform copy of an
+already-indexed video, which would also dissolve the video-rule question below for this
+case.
+
+**Video-rule backlog grew by one.** New this week and excluded for having no video:
+siavash shirzadeh's "AI agents can edit a simulated brain connectome" preprint
+announcement (2d, LinkedIn, text only). It joins Gadila's negative result (now 3d and
+surfacing in both LinkedIn queries for the fourth consecutive run), Yervand Azatian's
+dense-core-vesicle preprint, and the Ferhat Dilman / Aftab Ahmad Chattha article shares.
+The 12-15 note is still the place to settle whether a video-less post can ever be a
+cluster; nothing about it changed today and no unattended run should change it.
+
+**Stored Cowork prompt is still stale on three points**, unchanged since 12-09:
+`publish.sh pull|push` and the `$HOME/fly-work` clone are obsolete per COLLECTING.md
+section 6, and the mount is `$HOME/mnt/fly-connectome-videos`, so the prompt's
+`$HOME/mnt/personal/...` cat of the runbook still fails as the run's first command.
+Following the prompt's STEP 2/STEP 5 literally would push from a second clone and put
+origin ahead of the Mac's clone, which `publish-local.sh` refuses - turning one stale day
+into a blocked pipeline. This run did what 12-13/12-14/12-17 did instead: collect, and
+leave publishing to launchd.

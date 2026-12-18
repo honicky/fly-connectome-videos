@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:26:24+00:00",
+  "updated": "2026-12-18T15:23:36+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -6320,6 +6320,57 @@
           "published": "2026-12-12",
           "views": "1,341 views",
           "duration": "11:08"
+        }
+      ]
+    },
+    {
+      "id": "glowydev-flybrain-geometry-dash",
+      "track": "viral",
+      "title": "A fly-brain CLI that plays any Wayland window, tried on Geometry Dash",
+      "commentary": "GlowyDev's open-source Rust and Python CLI (GlowyDeveloper/flybrain) captures a game window's frames through the Wayland compositor, feeds them to a fly-brain model and maps chosen neurons to key presses, then tries it on Geometry Dash through a mod. It is a separate build from LBlazen's Geode-hitbox version and Adithya CB's Giant Fiber jumper; the video includes a training step, and neither the description nor the README says which connectome or how many neurons it uses.",
+      "first_seen": "2026-12-18",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=S8c48-2n0SE",
+          "video_id": "S8c48-2n0SE",
+          "title": "Can I get a fly to play Geometry Dash?",
+          "author": "GlowyDev",
+          "author_url": "https://www.youtube.com/@GlowyDev",
+          "published": "2026-12-12",
+          "views": "1,206 views",
+          "duration": "5:20"
+        }
+      ]
+    },
+    {
+      "id": "sayers-claude-opus-flywire-body",
+      "track": "viral",
+      "title": "Claude Opus standing in for a FlyWire fly's descending neurons",
+      "commentary": "Zackery Sayers (TaterLabs) replaces the descending-neuron drive of a 138,639-neuron FlyWire simulation with Claude Opus 4.6: sensory input passes through the connectome's pathways and the language model returns the motor commands for a six-legged MuJoCo fly body, with no motor training, on what he says is a $140 refurbished Dell Precision 7530. Because the model rather than the connectome makes the motor decisions, this shows an LLM steering a fly body from connectome-processed input, not the wiring doing the steering. Posted in April 2026 with a Zenodo preprint; the linked repository's README describes Enrique Rojas Aliaga's earlier embodied FlyWire simulation, which appears to be its base.",
+      "first_seen": "2026-12-18",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=vZ_VyaBXUWU",
+          "video_id": "vZ_VyaBXUWU",
+          "title": "Claude Opus in the FlyWire connectome — full demo, walking and navigation",
+          "author": "legacy indie",
+          "author_url": "https://www.youtube.com/@legacyindieradio",
+          "published": "2026-04-10",
+          "views": "19 views",
+          "duration": "9:14"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=nhdwA9KCHTg",
+          "video_id": "nhdwA9KCHTg",
+          "title": "Claude Opus controlling a fly body through the FlyWire connectome — zero training",
+          "author": "legacy indie",
+          "author_url": "https://www.youtube.com/@legacyindieradio",
+          "published": "2026-04-10",
+          "views": "51 views",
+          "duration": "4:54"
         }
       ]
     }
