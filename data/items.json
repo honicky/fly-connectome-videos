@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:23:36+00:00",
+  "updated": "2026-12-19T15:26:55+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -5196,6 +5196,17 @@
           "published": "Dec 4, 2026",
           "views": "No views",
           "duration": "2:23"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=PnEAAfY8HMg",
+          "video_id": "PnEAAfY8HMg",
+          "title": "Frankenfly: a real fruit fly's brain, live in your browser | Kiroween 2026",
+          "author": "Tanishq",
+          "author_url": "https://www.youtube.com/@Tanishq1601",
+          "published": "2026-12-04",
+          "views": "10 views",
+          "duration": "2:45"
         }
       ]
     },
@@ -5725,6 +5736,14 @@
           "text": "So I've been playing around with models for a bit. I hooked up a simulated fly connectome to Qwen. Why? I don't know. But look, Qwen can steer the flies!",
           "published": "8 Dec 2026",
           "views": "289 views"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Jwestrob/status/2130171580739436707",
+          "author": "@Jwestrob",
+          "text": "Qwen can pilot a minion with a fly brain too!!",
+          "published": "8 Dec 2026",
+          "views": "227 views"
         }
       ]
     },
@@ -6205,6 +6224,17 @@
           "published": "2026-12-16",
           "views": "2,617 views",
           "duration": "24:50"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Jv_PLVPWOSQ",
+          "video_id": "Jv_PLVPWOSQ",
+          "title": "I Overclocked a Real Fly Brain and Gave It Cocaine",
+          "author": "Overcomputed",
+          "author_url": "https://www.youtube.com/@overcomputed",
+          "published": "2026-12-18",
+          "views": "157 views",
+          "duration": "24:50"
         }
       ]
     },
@@ -6371,6 +6401,166 @@
           "published": "2026-04-10",
           "views": "51 views",
           "duration": "4:54"
+        }
+      ]
+    },
+    {
+      "id": "xtreme-fly-gilla-vr",
+      "track": "viral",
+      "title": "Simulated flies trained to play the VR game Gilla",
+      "commentary": "A VR channel says it put a simulated fly brain inside a Gilla character, trained batches of 24 by cloning the best walker, and got some of them to fetch the key card and reach the back rooms. By its own account the flies had a lot of help: the turning was wired up by hand, a ramp was added, the key card was made to smell of food, and the game swaps between separately trained brains for walking and for grabbing. It names no dataset, method or code, so the fly-brain claim cannot be checked from the video.",
+      "first_seen": "2026-12-19",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=h2nOmP4I4D4",
+          "video_id": "h2nOmP4I4D4",
+          "title": "I Taught A Fly How To Play Gilla... (Seriously)",
+          "author": "xtreme",
+          "author_url": "https://www.youtube.com/@xtreme_vr",
+          "published": "2026-12-09",
+          "views": "1,452,100 views",
+          "duration": "8:02"
+        }
+      ]
+    },
+    {
+      "id": "senzu-rocket-league-two-flies",
+      "track": "viral",
+      "title": "Two ways to make a fly brain play Rocket League, against the same bot",
+      "commentary": "Senzu compares a spiking FlyWire model, whose wiring stays fixed while evolution tunes how it is plugged into the car, with a network that has MaleCNS wiring but ordinary trainable neurons that copy an existing bot. He reports about 13 of 64 test situations scored for the first and 52 of 64 for the second, then a 3-2 win (helped by an own goal) and a 28-0 win over the game's Rookie bot. He says plainly that the spiking fly never learned anything and that the other plays well because it copied a bot that already could; there is no rewired-network control, so it does not show that the fly's wiring helps.",
+      "first_seen": "2026-12-19",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=2kTMdPg79rY",
+          "video_id": "2kTMdPg79rY",
+          "title": "I trained a FLY to play ROCKET LEAGUE",
+          "author": "Senzu",
+          "author_url": "https://www.youtube.com/@SenzuAI",
+          "published": "2026-12-04",
+          "views": "2,190 views",
+          "duration": "12:31"
+        }
+      ]
+    },
+    {
+      "id": "rnk-roblox-parallel-parking",
+      "track": "viral",
+      "title": "A frozen fly connectome learning to parallel park in Roblox",
+      "commentary": "A student runs a fly connectome of about 139,000 neurons on a local server and trains a readout to steer a Roblox car by imitating a hand-coded parking script. He reports that three rounds of corrected practice took it from 33% to about 60% of attempts parked, against roughly 80% for the script it copies. The fly model only steers; throttle, brakes and reversing are ordinary code.",
+      "first_seen": "2026-12-19",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=HXPpYLzMrXc",
+          "video_id": "HXPpYLzMrXc",
+          "title": "I Put a Fruit Fly in Roblox and Taught It How to Parallel Park",
+          "author": "rnk",
+          "author_url": "https://www.youtube.com/@70rnk",
+          "published": "2026-11-30",
+          "views": "743 views",
+          "duration": "14:55"
+        }
+      ]
+    },
+    {
+      "id": "alfayadh-fly-traffic-lights",
+      "track": "viral",
+      "title": "Can a fly control traffic? A student test with a shuffled control",
+      "commentary": "Fahmi Alfayadh's reinforcement-learning coursework freezes 2,500 central-complex and mushroom-body neurons from FlyWire and trains small adapters around them to run a four-way junction's traffic lights. His write-up reports that it beats a fixed timer in ordinary traffic, but that across three training seeds it is not distinguishable from the same network with its connections shuffled, and that plain MLP and GRU controllers do as well or better. An early advantage for the fly wiring reversed on the next seed, and he says so.",
+      "first_seen": "2026-12-19",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=OMQAehqpz5s",
+          "video_id": "OMQAehqpz5s",
+          "title": "can fly brain control traffic ? (demo tugas reinforcement learning)",
+          "author": "Fahmi Alfayadh",
+          "author_url": "https://www.youtube.com/@fahmialfayadh6146",
+          "published": "2026-11-27",
+          "views": "17 views",
+          "duration": "5:39"
+        }
+      ]
+    },
+    {
+      "id": "chimera-flyvis-virtual-drone",
+      "track": "viral",
+      "title": "CHIMERA: a virtual drone's camera fed through a fly vision model",
+      "commentary": "A Kiroween 2026 hackathon entry that passes recorded views from a simulated quadcopter through Flyvis, a pretrained model of the fly's visual system, and lets the visitor switch off motion-detecting cells and see what changes downstream. The authors state that it does not demonstrate biologically controlled flight: the drone flies on conventional control, the neural comparisons are offline, and their write-up keeps the failed tests, including a looming detector that caught 0 of 8 approaches.",
+      "first_seen": "2026-12-19",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=VnJKoAjawX8",
+          "video_id": "VnJKoAjawX8",
+          "title": "CHIMERA Giving a Drone a Fruit Fly's Visual Nervous System | Kiroween 2026",
+          "author": "Krish Mehan",
+          "author_url": "https://www.youtube.com/@Mr.McSizzle",
+          "published": "2026-12-02",
+          "views": "4 views",
+          "duration": "2:42"
+        }
+      ]
+    },
+    {
+      "id": "mel-geometry-dash-stream",
+      "track": "viral",
+      "title": "MEL, a small fly-style vision network, attempting Stereo Madness live",
+      "commentary": "A three-hour stream from a Geometry Dash stats channel in which an agent called MEL plays the real game from the start on every attempt. The channel says it sees through a computer model of a fly's eye and decides when to press with a small network laid out like the fly's visual system, so this is fly-inspired wiring rather than a whole-brain connectome. It gives 97% of the level as the best run before the stream.",
+      "first_seen": "2026-12-19",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=6JXJZtlZva4",
+          "video_id": "6JXJZtlZva4",
+          "title": "MEL vs Stereo Madness: an AI fruit fly brain goes for the clear!",
+          "author": "Daily GD Stats",
+          "author_url": "https://www.youtube.com/@daily.gd_stats",
+          "published": "2026-11-30",
+          "views": "18 views",
+          "duration": "3:03:19"
+        }
+      ]
+    },
+    {
+      "id": "waish-minecraft-fly-persian",
+      "track": "viral",
+      "title": "A Persian-language tour of a Minecraft fly-brain mod",
+      "commentary": "Iranian Minecraft creator Waish walks through a mod that puts a simulated fly in the game, setting off its escape response with looming objects and testing its reactions to light, heat, rain and food. He says near the end that someone else made the mod and he is only showcasing it. The video does not show how much of each reaction comes from the connectome and how much from the mod's own code.",
+      "first_seen": "2026-12-19",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=gEP7sjEcFp8",
+          "video_id": "gEP7sjEcFp8",
+          "title": "یه مگس واقعی رو وارد ماینکرفت کردم!",
+          "author": "Waish",
+          "author_url": "https://www.youtube.com/@WaishChannel",
+          "published": "2026-11-27",
+          "views": "5,233 views",
+          "duration": "12:54"
+        }
+      ]
+    },
+    {
+      "id": "memory-connectome-decoding-meetup-2026",
+      "track": "science",
+      "title": "Can a memory be read from a wiring diagram? A 2026 panel",
+      "commentary": "Recording of Aspirational Neuroscience's meetup at SfN 2026, where Srinivas Turaga and Kenneth Hayworth (HHMI Janelia), Nuno Maçarico da Costa (Allen Institute) and Clay Reid discuss which experiments could decode a learned memory from a static connectome, the target of a $100,000 prize. The subject is connectomics in general rather than the fly alone, but the panel has sections on constraining whole-optic-lobe fly models and on individuality in flies.",
+      "first_seen": "2026-12-19",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=7514RLiOkxg",
+          "video_id": "7514RLiOkxg",
+          "title": "Memory & Connectome Decoding Meetup 2026",
+          "author": "Aspirational Neuroscience",
+          "author_url": "https://www.youtube.com/@AspirationalNeuroscience",
+          "published": "2026-11-22",
+          "views": "245 views",
+          "duration": "1:24:41"
         }
       ]
     }

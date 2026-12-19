@@ -392,3 +392,107 @@ Following the prompt's STEP 2/STEP 5 literally would push from a second clone an
 origin ahead of the Mac's clone, which `publish-local.sh` refuses - turning one stale day
 into a blocked pipeline. This run did what 12-13/12-14/12-17 did instead: collect, and
 leave publishing to launchd.
+
+### 2026-12-18 (addendum) - the sandbox's YouTube fallback has materially worse recall than yt_search.py
+
+launchd fired at 15:23:49Z (commit `ca8246d`, 295 entries / 375 posts, pushed, tree
+clean, no new `.git/*.lock`) - back for a second consecutive day after the 12-15 and
+12-16 misses. It added 2 YouTube clusters that this run's sweep, 15 minutes earlier,
+did not surface at all:
+
+- `glowydev-flybrain-geometry-dash` - "Can I get a fly to play Geometry Dash?"
+- `sayers-claude-opus-flywire-body` - "Claude Opus in the FlyWire connectome - full demo,
+  walking and navigation" (+ a second video)
+
+**This is not a query-set difference.** TASK-PROMPT.md sends the launchd run at the same
+COLLECTING.md section 1 queries this run used. The difference is the method: launchd runs
+`tools/yt_search.py`, which parses `ytInitialData` off the public search page, while the
+sandbox cannot reach youtube.com from `device_bash` (egress allowlist) and must use the
+in-page innertube fallback in the browser pane.
+
+The second title settles it. `sayers-claude-opus-flywire-body` has **"FlyWire connectome"
+literally in its title**, and "flywire connectome" is one of the eight runbook queries.
+That query returned 14 results through innertube this run and this video was not among
+them; `yt_search.py` found it 15 minutes later. So the fallback is not an equivalent
+substitute for the primary method - it silently returns a narrower, more
+established-channel-weighted result set.
+
+**Consequence RJ should weigh.** On the three days in the last week when launchd did not
+fire (12-11, 12-15, 12-16) the sandbox run was the only collector, and on 12-13, 12-14,
+12-15 and 12-17 it reported "0 kept" from YouTube. Some of those zeros are now suspect:
+they may have been recall failures rather than genuinely empty days. The index is
+unlikely to have lost anything permanently, because a later launchd run re-searches the
+same queries and the keep window extends to roughly two weeks - but a video that drops
+out of search ranking inside that window could have been missed for good.
+
+Worth trying, cheapest first: pass `sp` sort/filter params (upload date) to the innertube
+call so the fallback is recency-ordered rather than relevance-ordered, which is the most
+likely cause of the gap and would also better match the "last two weeks" keep rule. Until
+that is tested, treat a sandbox-only YouTube result of "0 kept" as weak evidence, and do
+not let it stand in for a launchd run.
+
+### 2026-12-19 - the 12-18 innertube fix does NOT work, and three candidates excluded
+
+Cowork sandbox run, all three platforms collected, **0 new clusters and 0 new platform copies**, so
+`data/items.json` was not touched (byte-identical to HEAD `ca8246d`, 295 clusters / 375 posts). Third
+no-op day after 12-15 and 12-18. Collection finished ~15:09Z, before the launchd window, so nothing
+was stranded and there was no race.
+
+**The 12-18 addendum's suggested fix was tested and it does not work.** That note proposed passing
+upload-date sort/filter `sp` params to the innertube call so the sandbox fallback is recency-ordered.
+Implemented as `params: "CAI="` (sort-by-upload-date) on `/youtubei/v1/search`, run as a second pass
+over the same eight runbook queries. **The sort did not take effect.** The date pass returned
+`IKXDyKWXBhk` (3y), `2Ni13dnAbSA` (2y) and `bVLwYa46Cf0` (2y) among its hits and overlapped almost
+entirely with the relevance pass - if the sort had applied, the oldest results could not outrank
+9-day-old uploads. Both passes together: 245 hits (vs ~65 for relevance alone), 19 unseen, 0 kept.
+So the recall gap the 12-18 addendum found is still open, and `params:"CAI="` is not the answer. The
+next thing to try is the full filter protobuf rather than the bare sort field, or the `sp` value
+copied from a real `/results?search_query=...&sp=CAI%253D` page load; until one of them is verified
+to reorder results, a sandbox-only "0 kept" from YouTube remains weak evidence per 12-18.
+
+**Three candidates checked and excluded.**
+
+- **@copcopopt** (`x:2134151509952823721`, 2026-12-18T23:20Z) - "I PORTED THE FLY BRAIN SIMULATION INTO
+  FORSAKEN". Excluded: it is a bare text **reply** inside @Caramelic0's Roblox thread with no media of
+  its own, 1 like / 45 views. The search listing made it look like a standalone build post; only
+  opening the status page showed article[0] was the parent and the reply itself carries no video.
+  Worth re-checking - if this person posts an actual clip, a fly brain sim driving a Forsaken (Roblox)
+  character is a viral-track item.
+- **@frontpostglobal** (`x:2134211917665411217`, 2026-12-19T08:59Z, video, 1 like / 77 views) -
+  "FrontPost 19/12 | Can one frozen fly brain pilot four robots? Researchers kept the 138,584-neuron
+  connectome fixed and trained only its sensory and motor interfaces. Robot results are simulations."
+  Excluded as a dated daily-digest aggregator repackaging someone else's work, per the
+  DailyAIObserver / rishabhxAi / CheckThisOut precedents: hashtag-stuffed, no outbound link, and it
+  credits no researcher. **But it is a pointer worth keeping.** The work it describes resembles the
+  already-indexed `thakur-malecns-car-pong-odour` (wiring frozen, only the readout trained, four
+  tasks) except for the neuron count: 138,584 is FlyWire-sized (138,639), not Thakur's MaleCNS
+  167,106. It may be a distinct paper this index does not have. It could not be resolved from here
+  because the post links nothing; if RJ wants it chased, the search term is the 138,584 figure.
+- **Hibi Verse** (`VmOqWW_pc2I`, 11d, 563 views, 7:52) - "Scientists Recreated a Fly's Brain in a
+  Computer. Then It Walked." **This one nearly got through on the stated rule and is worth recording
+  as a method note.** The slop test in COLLECTING.md section 1 is "generic titles, sub-500 views, no
+  specific claim, channel posts nothing else on the topic". It has 563 views (over the threshold) and
+  its description makes a specific, checkable claim - it says it tests three claims about brain
+  uploading and gives each a verdict, and it cites The Register. What settled it was the channel
+  check: **7 subscribers**, and its only other video is "The Week Money Disappeared: Beans, Barter and
+  the First Bank Run" (21 views) - a generic AI-narrated explainer channel working through unrelated
+  topics. So the view threshold is the weakest of the four slop signals and the channel check is the
+  strongest; a future run should check the channel before trusting a view count.
+
+**LinkedIn returned fewer posts than usual**: 3 per query over the two runbook queries, against 8-9
+on 12-16/12-17/12-18. All were already indexed or standing exclusions (Akash Thakur
+`thakur-malecns-car-pong-odour`, Maciej Dabkowicz `dabkowicz-malecns-f1-braking`; Yervand Azatian's
+dense-core-vesicle preprint video-less; Dipanjan Roy off topic), so nothing was lost, and
+Copy-link-to-post was not needed. Whether the drop is LinkedIn thinning the past-week window or the
+feed under-rendering is not established from one day - worth watching rather than acting on.
+
+**`f=top` with `min_faves:` yielded nothing for the third consecutive day.** `min_faves:20
+since:2026-12-12` returned 6 results: @ymatias, @Google and @NewsFromGoogle year-in-review posts, an
+ad with no status id, @sciam's images-of-the-year listicle (no video) and @flydotai's trading-bot
+post. The 12-16, 12-17 and 12-18 notes all said this pass is spent; this is the fourth day of the
+same result. Everything checked today came from `f=live`. The stored prompt's "Rank by engagement
+using min_faves:, not by recency" has now cost a call a day for four days and returned nothing.
+
+Gadila Sai prashanth reddy's negative result did not resurface in either LinkedIn query today, for
+the first time in five runs. The video-rule question from the 12-15 note is unchanged and still RJ's
+to settle.

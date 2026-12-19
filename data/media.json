@@ -2909,6 +2909,11 @@
   ],
   "fetched": "2026-12-13"
  },
+ "x:2130171580739436707": {
+  "status": "error",
+  "error": "HTTP Error 403: Forbidden",
+  "fetched": "2026-12-19"
+ },
  "x:2130491367507849491": {
   "status": "ok",
   "poster": "https://pbs.twimg.com/media/HZEGlFbXAAAGtxm.jpg",
