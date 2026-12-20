@@ -496,3 +496,111 @@ using min_faves:, not by recency" has now cost a call a day for four days and re
 Gadila Sai prashanth reddy's negative result did not resurface in either LinkedIn query today, for
 the first time in five runs. The video-rule question from the 12-15 note is unchanged and still RJ's
 to settle.
+
+#### 2026-12-19 addendum - the YouTube recall gap is total, not partial
+
+launchd fired at 15:27:01Z, committed `7517439` "Publish 2026-12-19: 303 entries", pushed,
+local==origin, tree clean, no new `.git/*.lock`, 0 duplicate cluster ids and 0 duplicate urls. It
+picked up both this run's PIPELINE-BLOCKED.md note and yesterday's stranded addendum in the same
+commit. 295 -> 303 clusters / 375 -> 386 posts.
+
+**All 8 clusters it added are YouTube, and this run's innertube sweep surfaced none of them** 18
+minutes earlier, over the same eight runbook queries, across both the relevance and the
+(ineffective) date-sorted pass - 245 hits, 19 unseen, and not one of these among them:
+
+| video | cluster |
+|---|---|
+| `h2nOmP4I4D4` | xtreme-fly-gilla-vr |
+| `2kTMdPg79rY` | senzu-rocket-league-two-flies |
+| `HXPpYLzMrXc` | rnk-roblox-parallel-parking |
+| `OMQAehqpz5s` | alfayadh-fly-traffic-lights |
+| `VnJKoAjawX8` | chimera-flyvis-virtual-drone |
+| `6JXJZtlZva4` | mel-geometry-dash-stream |
+| `gEP7sjEcFp8` | waish-minecraft-fly-persian |
+| `7514RLiOkxg` | memory-connectome-decoding-meetup-2026 |
+
+The 12-18 addendum inferred the gap from 2 missed videos and called the fallback "narrower" and
+"established-channel-weighted". Today's number is 8 of 8. That is not a weighting difference, it is
+a different corpus: the in-page innertube call and `yt_search.py`'s parse of `ytInitialData` on the
+public search page are returning substantially disjoint result sets for identical queries, and the
+sandbox's set appears to contain almost no fresh uploads - every one of this run's 19 unseen hits
+was either months old or an off-topic/slop match.
+
+**Consequence.** The sandbox YouTube pass should now be treated as non-functional for new material,
+not merely low-recall. Its "0 kept" on 12-13, 12-14, 12-15, 12-17, 12-18 and today carries no
+information about whether anything was there. On the three days launchd did not fire (12-11, 12-15,
+12-16) the sandbox was the only collector, so those days may have lost YouTube items permanently if
+anything dropped out of the keep window before the next launchd run. The sandbox run's real value is
+X and LinkedIn, which launchd does not cover (per 12-12) - and that is now the honest description of
+the division of labour.
+
+Worth trying next, in order: copy the `sp` value out of a real
+`/results?search_query=...&sp=CAI%253D` page load and pass that exact string (the bare `CAI=` tried
+today did not reorder anything); or drop innertube entirely and have the pane fetch
+`https://www.youtube.com/results?search_query=...` and parse `ytInitialData` out of the HTML, which
+is what `yt_search.py` does and is the only method known to work - the pane can reach youtube.com
+even though `device_bash` cannot.
+
+
+### 2026-12-20 - the 12-19 ytInitialData fix was tested: it works, and it does NOT close the recall gap
+
+Cowork sandbox run, all three platforms collected, **0 new clusters and 0 new platform copies**, so
+`data/items.json` was not touched. Collection finished ~15:18Z. Nothing was at risk from the launchd
+window because there was nothing to merge.
+
+**The 12-19 note's recommended next step was implemented and it is not the answer.** That note said
+to "drop innertube entirely and have the pane fetch `https://www.youtube.com/results?search_query=...`
+and parse `ytInitialData` out of the HTML, which is what `yt_search.py` does and is the only method
+known to work". The pane *can* reach youtube.com and the parse *does* work: 8 runbook queries, 19/14/17/19/10/11/15/15
+hits, **64 unique videos**, 15 unseen, 0 kept.
+
+But the diagnostic is unambiguous. Of the **8 YouTube clusters launchd added yesterday**, this method
+surfaced **0 of 8** - the same score the innertube fallback got on 12-19:
+
+    launchd 12-19 ids present in index:        8/8
+    launchd 12-19 ids surfaced by this sweep:  0/8
+
+**This rules out the hypothesis the 12-18 and 12-19 notes were built on.** Those notes assumed the gap
+was innertube-vs-`ytInitialData` - two different APIs returning disjoint corpora. It is not: the sandbox
+now uses `yt_search.py`'s exact method, against the same host, from the same Mac, logged out, and still
+returns essentially no fresh uploads. All 15 unseen hits were months-old or the standing skip profile
+(Ave Coders, Primetime Unscripted, Clear Tech, Science Unbound, BioniChaos, g Fun Facts, the Bad Apple
+originals, CheckThisOut's re-upload compilation, World Science Festival, Sabine Hossenfelder, Compound
+Gains, ExoSci, Gabriel Torch, SubSpace 10d/19 views).
+
+**What is left as the difference.** Method, host, machine and login state are now controlled for. The
+remaining variable is session state: the pane is a *persistent* browser profile carrying YouTube
+visitor cookies and consent state accumulated across sessions, whereas `yt_search.py` is a cold,
+cookieless HTTP GET every time. A warmed visitor profile being served a more popular/older result set
+is the only hypothesis still standing, and it is consistent with every observation since 12-18.
+
+**Recommendation: stop trying to fix the sandbox YouTube pass.** Three methods have now been tried and
+failed (innertube relevance, innertube `params:"CAI="`, pane `ytInitialData`). The division of labour
+from the 12-19 addendum should be treated as settled rather than provisional: **launchd owns YouTube,
+the sandbox run owns X and LinkedIn.** A sandbox-only "0 kept" from YouTube continues to carry no
+information, and today's is reported on that basis.
+
+**X and LinkedIn, which is what this run is actually for.** Both signed in via Chrome, both worked.
+
+- X `f=live filter:videos`: 5 posts, 0 kept - @JUNKERKlNG (Overwatch rant using "fruit fly brain scans"
+  as an insult), @it_belkin's OpenElegans (a *C. elegans* simulator with an editable connectome - a real
+  build, but the wrong organism for this index), @frontpostglobal (the aggregator already excluded
+  12-19), @Ibnishaq108 (human MGH-UCLA Connectome Scanner image), @OxMatrix27 FLY COIN (crypto rule).
+- X second `f=live` query: 6 posts, **none with video**, 0 kept - @Zhoushu9763 list post, @ykamit
+  commentary ("videos like 'a fly plays a game' were a hot topic a while back", 33 likes, no artifact),
+  @devon72495 x2 (Grok-bot game-animal self-promo), @black_goo_who reply, @SlopCash commentary.
+- X `f=top min_faves:20 since:2026-12-13`: 5 results, 0 usable - **fifth consecutive day**. Google
+  year-in-review, an off-topic print-books post, @onvex_eth's on-chain fruitfly_world (crypto rule),
+  @ykamit again, and @Eric_Betzig's personal tribute to Harald Hess. The stored prompt's "rank by
+  engagement using min_faves:" has now cost a call a day for five days and returned nothing; the
+  12-16/17/18/19 notes all said the same. This should be dropped from the prompt.
+- LinkedIn, both runbook queries via Chrome: 6 posts each, 0 kept, so Copy-link-to-post was not needed.
+  Already indexed: Akash Thakur, Maciej Dabkowicz. Video-less standing exclusions: Yervand Azatian's
+  dense-core-vesicle preprint, **Gadila Sai prashanth reddy's negative result (resurfaced, 5d)**, and
+  Science Magazine's article share. Off topic: Dipanjan Roy, Anusha Vennapusa, Deanna Greene, Elaine L.
+  LinkedIn returned 6 per query, up from 12-19's 3 and back in the 12-16/17/18 range of 8-9 - so the
+  12-19 drop was a blip, not LinkedIn thinning the past-week window.
+
+The 12-15 video-rule question is unchanged and still RJ's to settle; Gadila's negative result has now
+been excluded on that rule in six of the last seven runs while Dabkowicz's negative result sits in the
+index because his came with a video.

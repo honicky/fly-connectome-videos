@@ -881,6 +881,11 @@
   ],
   "fetched": "2026-11-22"
  },
+ "x:2097296324039459208": {
+  "status": "error",
+  "error": "HTTP Error 403: Forbidden",
+  "fetched": "2026-12-20"
+ },
  "x:2097349578572112280": {
   "status": "ok",
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2097349329489145856/img/BcWiEhyBpGR7Q2zh.jpg",
@@ -904,6 +909,11 @@
    9
   ],
   "fetched": "2026-11-22"
+ },
+ "x:2097407882400538947": {
+  "status": "error",
+  "error": "HTTP Error 403: Forbidden",
+  "fetched": "2026-12-20"
  },
  "x:2097527368919470162": {
   "status": "ok",
@@ -953,6 +963,11 @@
   ],
   "fetched": "2026-11-22"
  },
+ "x:2097672923477881228": {
+  "status": "error",
+  "error": "HTTP Error 403: Forbidden",
+  "fetched": "2026-12-20"
+ },
  "x:2097711063135383642": {
   "status": "ok",
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2097711005941817344/img/G90WiorzYBTsGL0N.jpg",
@@ -1000,6 +1015,11 @@
    9
   ],
   "fetched": "2026-11-22"
+ },
+ "x:2097975267855884323": {
+  "status": "error",
+  "error": "HTTP Error 403: Forbidden",
+  "fetched": "2026-12-20"
  },
  "x:2098012107652391357": {
   "status": "ok",
@@ -1144,6 +1164,11 @@
    9
   ],
   "fetched": "2026-11-22"
+ },
+ "x:2098447930105753723": {
+  "status": "error",
+  "error": "HTTP Error 403: Forbidden",
+  "fetched": "2026-12-20"
  },
  "x:2098465568269680794": {
   "status": "ok",
@@ -1437,6 +1462,11 @@
   "status": "novideo",
   "fetched": "2026-11-22"
  },
+ "x:2099779677099553248": {
+  "status": "error",
+  "error": "HTTP Error 403: Forbidden",
+  "fetched": "2026-12-20"
+ },
  "x:2099820536947749162": {
   "status": "ok",
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2099771499754237952/img/l8XBdSZkcEJ9zM_F.jpg",
@@ -1484,6 +1514,11 @@
    16
   ],
   "fetched": "2026-11-22"
+ },
+ "x:2099834478655135911": {
+  "status": "error",
+  "error": "HTTP Error 403: Forbidden",
+  "fetched": "2026-12-20"
  },
  "x:2099959576212988254": {
   "status": "ok",
@@ -1581,6 +1616,11 @@
   ],
   "fetched": "2026-12-02"
  },
+ "x:2100716203203580357": {
+  "status": "error",
+  "error": "HTTP Error 403: Forbidden",
+  "fetched": "2026-12-20"
+ },
  "x:2100922642286960663": {
   "status": "ok",
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2100920930629275648/img/QIYaG03XTRa57_XR.jpg",
@@ -1604,6 +1644,11 @@
    53
   ],
   "fetched": "2026-11-22"
+ },
+ "x:2101286587590144179": {
+  "status": "error",
+  "error": "HTTP Error 403: Forbidden",
+  "fetched": "2026-12-20"
  },
  "x:2101496126620758117": {
   "status": "ok",
@@ -2912,7 +2957,7 @@
  "x:2130171580739436707": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-20"
  },
  "x:2130491367507849491": {
   "status": "ok",
@@ -3169,5 +3214,10 @@
    135
   ],
   "fetched": "2026-12-17"
+ },
+ "x:2134640422819693048": {
+  "status": "error",
+  "error": "HTTP Error 403: Forbidden",
+  "fetched": "2026-12-20"
  }
 }

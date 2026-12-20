@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:26:55+00:00",
+  "updated": "2026-12-20T15:30:26+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -5560,6 +5560,94 @@
           "published": "2026-12-10",
           "views": "1,067 views",
           "duration": "18:13"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=XdyF-hvgWSU",
+          "video_id": "XdyF-hvgWSU",
+          "title": "Ahora internet está torturando el cerebro de una mosca...",
+          "author": "The Infographics Show - Spanish",
+          "author_url": "https://www.youtube.com/@TheInfographicsShow-ES",
+          "published": "2026-12-10",
+          "views": "3,186 views",
+          "duration": "18:13"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=nT68SUwQBpY",
+          "video_id": "nT68SUwQBpY",
+          "title": "A internet agora está torturando o cérebro de uma mosca...",
+          "author": "Show De Informações - Infographics Show Português",
+          "author_url": "https://www.youtube.com/@showdeinformacoes-infographics",
+          "published": "2026-12-10",
+          "views": "69,673 views",
+          "duration": "18:13"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=1Jc8Dcw3k7s",
+          "video_id": "1Jc8Dcw3k7s",
+          "title": "이제 인터넷이 파리의 뇌까지 고문하고 있다...",
+          "author": "인포그래픽 쇼",
+          "author_url": "https://www.youtube.com/@TheInfographicsShow_ko",
+          "published": "2026-12-10",
+          "views": "498 views",
+          "duration": "18:13"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=pURN3HVahII",
+          "video_id": "pURN3HVahII",
+          "title": "今、ネットがハエの脳を拷問してる…",
+          "author": "インフォグラフィックス・ショー",
+          "author_url": "https://www.youtube.com/@TheInfographicsShow_ja",
+          "published": "2026-12-10",
+          "views": "1,105 views",
+          "duration": "18:13"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=746sf8ncf6I",
+          "video_id": "746sf8ncf6I",
+          "title": "Интернет теперь мучает мозг мухи...",
+          "author": "Шоу Инфографики",
+          "author_url": "https://www.youtube.com/@TheInfographicsShow_ru",
+          "published": "2026-12-10",
+          "views": "135 views",
+          "duration": "18:13"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=qTPrUaeQCV4",
+          "video_id": "qTPrUaeQCV4",
+          "title": "Ora Internet sta torturando il cervello di una mosca...",
+          "author": "Lo Spettacolo di Infografiche",
+          "author_url": "https://www.youtube.com/@LoSpettacolodiInfografiche",
+          "published": "2026-12-10",
+          "views": "109 views",
+          "duration": "18:13"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=EZ5gO7rqhH8",
+          "video_id": "EZ5gO7rqhH8",
+          "title": "Internet torture maintenant le cerveau d’une mouche…",
+          "author": "Le Spectacle Infographie",
+          "author_url": "https://www.youtube.com/@LeSpectacleInfographie",
+          "published": "2026-12-11",
+          "views": "164 views",
+          "duration": "19:46"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=lKp73Qubmog",
+          "video_id": "lKp73Qubmog",
+          "title": "Das Internet quält jetzt ein Fliegenhirn …",
+          "author": "Die Infografik-Show",
+          "author_url": "https://www.youtube.com/@DieInfografikShow",
+          "published": "2026-12-11",
+          "views": "3,481 views",
+          "duration": "19:46"
         }
       ]
     },
@@ -6313,6 +6401,17 @@
           "published": "2026-10-16",
           "views": "370 views",
           "duration": "11:55:00"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3PaJZss77-M",
+          "video_id": "3PaJZss77-M",
+          "title": "Lab Run 1 · Fruit Fly Plays Pokemon 24/7 - chat controls it live on Twitch",
+          "author": "leetzerzz",
+          "author_url": "https://www.youtube.com/@leetzerzz",
+          "published": "2026-12-18",
+          "views": "5 views",
+          "duration": "1:02"
         }
       ]
     },
@@ -6561,6 +6660,533 @@
           "published": "2026-11-22",
           "views": "245 views",
           "duration": "1:24:41"
+        }
+      ]
+    },
+    {
+      "id": "strangersolemn-fly-brain-techno",
+      "track": "viral",
+      "title": "A fly brain answering a kick drum",
+      "commentary": "A four-minute techno piece by the artist Solemn, who says they fed a kick drum into a model of 139,255 neurons and 4 million synapses and that the track is what came back. The post does not say how the drum was turned into input or the activity into sound, so it is best taken as a sonification, not as music the wiring composed.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/strangersolemn/status/2134640422819693048",
+          "author": "@strangersolemn",
+          "text": "Ever wondered what kind of techno a fly's brain would make? 139,255 neurons. 4 million synapses. I fed it a kick drum. This is what came back.",
+          "published": "2026-12-20",
+          "likes": "15 likes"
+        }
+      ]
+    },
+    {
+      "id": "tasarimci-dayi-flywire-vector",
+      "track": "viral",
+      "title": "A FlyWire model driving an Anki Vector robot, in Turkish",
+      "commentary": "Turkish creator Tasarımcı Dayı has an AI coding agent connect FlyWire data (given as 138,000 neurons and 15 million connections) to an old Anki Vector desk robot, with its camera and distance sensor as input and its wheels as output. The robot backs away from a waved hand and heads for bright light; the on-screen panel showed 45,669 neurons active at one point. The video is sponsored by MiniMax, whose tool built the bridge, and has no control that separates the wiring from the code around it.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=T7yEKN2eIHI",
+          "video_id": "T7yEKN2eIHI",
+          "title": "SİNEK BEYNİNİ ROBOTA YÜKLEDİM! \"Ne Tepki Verdi?\"",
+          "author": "Tasarımcı Dayı",
+          "author_url": "https://www.youtube.com/@tasarimcidayi",
+          "published": "2026-12-20",
+          "views": "166 views",
+          "duration": "7:55"
+        }
+      ]
+    },
+    {
+      "id": "osakana-fly-car-robot",
+      "track": "viral",
+      "title": "Fly-Car: a two-wheeled robot that approaches red and dodges blue",
+      "commentary": "An Arduino-based robot whose steering comes from a small circuit cut out of the male fly connectome: red in the camera stands in for an attractive smell, and an expanding blue shape drives the looming cells that trigger escape. The published code says it reacts to blue only while the shape is growing, and that driving on the floor had not yet been measured. The December video is the maker's Arduino AI Challenge 2026 presentation.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=30UnHq7dWzU",
+          "video_id": "30UnHq7dWzU",
+          "title": "A Robot Using Fly Brain Cells to Approach and Dodge",
+          "author": "osakana zabuun",
+          "author_url": "https://www.youtube.com/@osakanazabuun5068",
+          "published": "2026-11-08",
+          "views": "220 views",
+          "duration": "1:39"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wZCg2D7mZbg",
+          "video_id": "wZCg2D7mZbg",
+          "title": "ハエの脳細胞で接近・回避するロボット Arduino AI Challenge 2026 1st Stage Presentation",
+          "author": "osakana zabuun",
+          "author_url": "https://www.youtube.com/@osakanazabuun5068",
+          "published": "2026-12-12",
+          "views": "9 views",
+          "duration": "2:56"
+        }
+      ]
+    },
+    {
+      "id": "moshca-flywire-vs-llm-pacman",
+      "track": "viral",
+      "title": "Moshca: fly circuits against a language model at Pac-Man",
+      "commentary": "A student project from the Universidad Nacional de La Rioja in Argentina that puts FlyWire circuits (155 compass neurons and 2,489 Kenyon cells) in the same Pac-Man game as OpenJev, an AI that decides from text. The authors say only 19 settings are evolved and the wiring is never changed, and that with memory on, the fly's poison intake falls from 61% to 52% over a game, against a rise from 53% to 84% with it off. They say the aim is to see how each one decides, not who wins, and list what is still uneven.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=JYEhj4pbWaY",
+          "video_id": "JYEhj4pbWaY",
+          "title": "Cap. 1: Cerebro de mosca vs. LLM | Seminario de Actualización II – UNLaR (Parte 1 de 5)",
+          "author": "Seminario de actualización Tecnológica II - UNLaR",
+          "author_url": "https://www.youtube.com/@seminariodeactualizacionte9925",
+          "published": "2026-11-27",
+          "views": "16 views",
+          "duration": "29:49"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wBMTz8GNWZo",
+          "video_id": "wBMTz8GNWZo",
+          "title": "Cap. 5: MOSHCA-DEMO | Seminario de Actualización II – UNLaR (Parte 5 de 5)",
+          "author": "Seminario de actualización Tecnológica II - UNLaR",
+          "author_url": "https://www.youtube.com/@seminariodeactualizacionte9925",
+          "published": "2026-11-27",
+          "views": "11 views",
+          "duration": "16:45"
+        }
+      ]
+    },
+    {
+      "id": "donoso-giant-fiber-vs-perceptron",
+      "track": "science",
+      "title": "A student tests the fly's escape circuit against a trained network",
+      "commentary": "Osvaldo Donoso's neural-networks course project (in Spanish) stimulates 210 looming-detector cells in a FlyWire simulation and records about 272 Hz in the giant fiber, against 2.8 Hz for 210 random neurons. The project then compares a hand-built circuit inspired by those cells, with one adjustable threshold, to a perceptron with 184,000 weights; each wins in some conditions. Donoso says outright that the first result is largely anatomy, that the firing rates are unrealistic and that the simulator was not validated against the original.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=moBnkoMw3v4",
+          "video_id": "moBnkoMw3v4",
+          "title": "Investigación del conectoma de la mosca de la fruta",
+          "author": "Osvaldo Donoso",
+          "author_url": "https://www.youtube.com/@odonoso-USM",
+          "published": "2026-11-23",
+          "views": "13 views",
+          "duration": "11:01"
+        }
+      ]
+    },
+    {
+      "id": "winnubst-scaling-connectomics-dtw",
+      "track": "science",
+      "title": "Why a mammal's brain is so much harder to map than a fly's",
+      "commentary": "Johan Winnubst of E11 Bio uses the fly connectome as the starting point for a ten-minute talk on what stops the same approach from scaling to mammals: the cost of tracing and proofreading, and errors where tissue sections are missing. He then presents PRISM, E11's own method using protein barcodes and optical microscopy. Recorded in June 2026; most of the talk is about mammalian brains.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=w3XKXFoMDy0",
+          "video_id": "w3XKXFoMDy0",
+          "title": "Scaling Whole-Brain Connectomics | Johan Winnubst, E11 Bio | DTW SF 2026",
+          "author": "Deep Tech Week",
+          "author_url": "https://www.youtube.com/@deeptechweek",
+          "published": "2026-12-17",
+          "views": "86 views",
+          "duration": "10:20"
+        }
+      ]
+    },
+    {
+      "id": "bhernaa-fly-vs-deltarune-bosses",
+      "track": "viral",
+      "title": "A fly circuit trained to beat Deltarune and Undertale bosses",
+      "commentary": "Argentine streamer Bhernaa's series trains a FlyWire-derived circuit (given as 218,695 real connections, with only their strengths learned) to dodge in boss fights, from the Roaring Knight to a no-hit run against Sans. It leans on a 'teacher' program that looks ahead and places rewards where the fly should go, and Bhernaa says a night of training without those rewards never won. For the Jevil fight the description says the fly memorised a route the teacher found and would probably lose to attacks it had not seen.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=yyTXcaDeNEo",
+          "video_id": "yyTXcaDeNEo",
+          "title": "HICE que UNA MOSCA le GANARA al ROARING KNIGHT en DELTARUNE!?",
+          "author": "Bhernaa",
+          "author_url": "https://www.youtube.com/@Bhernaaa",
+          "published": "2026-09-28",
+          "views": "24,591 views",
+          "duration": "10:44"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=tmB39VR0RJw",
+          "video_id": "tmB39VR0RJw",
+          "title": "HICE que UNA MOSCA le GANARA al KAIZO KNIGHT EN DELTARUNE!?",
+          "author": "Bhernaa",
+          "author_url": "https://www.youtube.com/@Bhernaaa",
+          "published": "2026-10-10",
+          "views": "17,061 views",
+          "duration": "6:09"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=VjX4w7XhFAQ",
+          "video_id": "VjX4w7XhFAQ",
+          "title": "ENTRENÉ a una MOSCA contra el MOD MÁS DIFICIL DE DELTARUNE | Violet Knight",
+          "author": "Bhernaa",
+          "author_url": "https://www.youtube.com/@Bhernaaa",
+          "published": "2026-10-24",
+          "views": "25,550 views",
+          "duration": "10:04"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=-wwQECpvIX4",
+          "video_id": "-wwQECpvIX4",
+          "title": "PUEDE una MOSCA PELEAR contra 3 CABALLEROS!? | Especial 5000 subs",
+          "author": "Bhernaa",
+          "author_url": "https://www.youtube.com/@Bhernaaa",
+          "published": "2026-11-04",
+          "views": "10,715 views",
+          "duration": "10:33"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=V6onEOF0Cic",
+          "video_id": "V6onEOF0Cic",
+          "title": "HICE que una MOSCA le ganara a JEVIL sin RECIBIR DAÑO!?",
+          "author": "Bhernaa",
+          "author_url": "https://www.youtube.com/@Bhernaaa",
+          "published": "2026-11-09",
+          "views": "4,555 views",
+          "duration": "8:02"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=z--G_JooQCk",
+          "video_id": "z--G_JooQCk",
+          "title": "MOSCA VS SANS: el NO HIT más ABSURDO de la HISTORIA",
+          "author": "Bhernaa",
+          "author_url": "https://www.youtube.com/@Bhernaaa",
+          "published": "2026-11-22",
+          "views": "3,150 views",
+          "duration": "8:01"
+        }
+      ]
+    },
+    {
+      "id": "taniai-fly-meijin-shogi",
+      "track": "viral",
+      "title": "Fly Meijin: a MaleCNS spiking model that plays shogi",
+      "commentary": "Hiroki Taniai's open-source shogi player runs a spiking model on MaleCNS wiring and adjusts existing connections in the mushroom body to match the moves of a strong conventional engine, DL Suisho. The repository offers two versions, one fitted by a standard optimiser and one by a dopamine-like local rule. The moves are learned from that engine, so this shows the wiring can be fitted to shogi, not that it knows the game.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/HirokiTaniai/status/2099834478655135911",
+          "author": "@HirokiTaniai",
+          "text": "居飛車党のハエ https://github.com/nyoki-mtl/fly-shogi",
+          "published": "2026-09-15",
+          "likes": "176 likes"
+        }
+      ]
+    },
+    {
+      "id": "sora-plays-fly-shogi",
+      "track": "viral",
+      "title": "A shogi YouTuber beats the fly, then a beginner bot does too",
+      "commentary": "Shogi streamer Sora plays the open-source Fly Meijin engine, indexed here separately, checkmates it, and then pits it against level 1 of the app Piyo Shogi, which also wins. It is a play-through, useful as a check on strength: the fly opens sensibly, then gives pieces away.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=L8vjxkFNg0U",
+          "video_id": "L8vjxkFNg0U",
+          "title": "【前代未聞】AI研究者「ハエの脳で将棋AI作りました」",
+          "author": "将棋実況 そら",
+          "author_url": "https://www.youtube.com/@sora-kakukoukan",
+          "published": "2026-12-02",
+          "views": "29,553 views",
+          "duration": "12:39"
+        }
+      ]
+    },
+    {
+      "id": "gothamchess-martin-vs-fly",
+      "track": "viral",
+      "title": "GothamChess pits the fly against Martin, chess.com's beginner bot",
+      "commentary": "Levy Rozman's follow-up to an earlier game against the fly: two games between a browser chess fly and Martin, a famously weak chess.com bot. Martin wins one and the other is drawn. It is comedy commentary on weak play, and it does not examine how the fly's wiring is turned into moves.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LQHVKbJtNuY",
+          "video_id": "LQHVKbJtNuY",
+          "title": "Martin vs A Literal Fly. Who Wins?",
+          "author": "GothamChess",
+          "author_url": "https://www.youtube.com/@GothamChess",
+          "published": "2026-09-14",
+          "views": "4,920,183 views",
+          "duration": "20:51"
+        }
+      ]
+    },
+    {
+      "id": "fruitflylabs-chess-shorts",
+      "track": "viral",
+      "title": "Fruit Fly Labs: a browser chess fly with its own short films",
+      "commentary": "A trailer for animated shorts about a chess-playing fly, made to promote a free browser game. The site says it simulates 139,255 FlyWire neurons live, turns each candidate move into an odour and lets the mushroom body choose, learning from wins and losses. The trailer is animation and does not show or test that claim.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=jGY3EQdmMHM",
+          "video_id": "jGY3EQdmMHM",
+          "title": "Fruit Fly Labs | Short films about a fruit fly with a real brain",
+          "author": "FruitFlyLabs",
+          "author_url": "https://www.youtube.com/@FruitFlyLabs",
+          "published": "2026-11-19",
+          "views": "27 views",
+          "duration": "0:46"
+        }
+      ]
+    },
+    {
+      "id": "windows-seis-fly-capitalism",
+      "track": "viral",
+      "title": "A simulated fly gets a flat, a job and a gambling habit",
+      "commentary": "Brazilian channel Windows Seis puts a fly (drawn as a bee, because that is what the 3D model generator produced) in a PlayStation-style flat and adds hunger, a crank that pays wages, a slot machine and a gamblers' helpline. The creator says the addiction mechanics were programmed in, so its 'recovery' shows the game's rules at work, not something the connectome does.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=gIuPSTAr5yg",
+          "video_id": "gIuPSTAr5yg",
+          "title": "Simulei um Cérebro de Mosca... e Ela Venceu o Capitalismo",
+          "author": "Windows Seis",
+          "author_url": "https://www.youtube.com/@windowsseis",
+          "published": "2026-11-26",
+          "views": "20 views",
+          "duration": "7:41"
+        }
+      ]
+    },
+    {
+      "id": "notvel-roblox-fly-brain",
+      "track": "viral",
+      "title": "A fly model wired into an empty Roblox world",
+      "commentary": "A one-minute clip of a fly moving around a bare Roblox map, with an on-screen readout of active neurons out of about 138,600. The creator says only that they put Google's published fly brain into Roblox; nothing explains how neural activity becomes movement.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=DQ9_Yzuuui4",
+          "video_id": "DQ9_Yzuuui4",
+          "title": "El cerebro de una mosca en roblox",
+          "author": "Notvel",
+          "author_url": "https://www.youtube.com/@Notvel123",
+          "published": "2026-11-29",
+          "views": "52 views",
+          "duration": "1:08"
+        }
+      ]
+    },
+    {
+      "id": "buggy-music-sugar-circuit",
+      "track": "viral",
+      "title": "Sugar Circuit: a pop track with a rhythm taken from a fly simulation",
+      "commentary": "A short hyperpop video whose rhythm and key, according to the creator, come from a simulation on the MaleCNS connectome, with the glowing dots marking neurons that fired. The credits give the melody and chords to Claude and the performance to the YuE2 music model, so the fly data sets the beat and little else.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=pBvmqaP89rE",
+          "video_id": "pBvmqaP89rE",
+          "title": "【ハエの脳が指揮】Sugar Circuit",
+          "author": "Buggy Music",
+          "author_url": "https://www.youtube.com/@BuggyMusic-m2l",
+          "published": "2026-11-22",
+          "views": "156 views",
+          "duration": "1:42"
+        }
+      ]
+    },
+    {
+      "id": "nestor-canales-fly-consciousness",
+      "track": "science",
+      "title": "Is the Minecraft fly conscious? A check against Bostrom and Sandberg's scale",
+      "commentary": "A 24-minute Spanish video essay that places the viral fly simulations on the levels of brain emulation in Sandberg and Bostrom's 2008 roadmap and concludes they fall short of the level where sentience would be plausible, because the neurons' real parameters are unknown. It also takes apart Ro0oney's Minecraft build, arguing that the code does much of the sensing before any signal reaches the brain model.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=omBW4QtXVjc",
+          "video_id": "omBW4QtXVjc",
+          "title": "¿De VERDAD hemos virtualizado la CONCIENCIA de una mosca?",
+          "author": "Néstor Canales",
+          "author_url": "https://www.youtube.com/@Nestor.Canales",
+          "published": "2026-11-22",
+          "views": "37 views",
+          "duration": "23:57"
+        }
+      ]
+    },
+    {
+      "id": "foton-mosca-acordou-simulacao",
+      "track": "viral",
+      "title": "A Portuguese-language explainer on the simulated fly",
+      "commentary": "Brazilian channel Fóton covers the March 2026 simulated fly, how 21 million images became a map of 139,255 neurons, and then the idea that our own reality is simulated. Its description attributes the copied-brain claim to the company and says the video ends by separating fact from theory. The simulation argument is philosophy and gets no support from the fly work.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=8P662E0v0gU",
+          "video_id": "8P662E0v0gU",
+          "title": "Uma mosca ACORDOU dentro de uma simulação",
+          "author": "Fóton",
+          "author_url": "https://www.youtube.com/@fotonciencia",
+          "published": "2026-11-25",
+          "views": "89,716 views",
+          "duration": "12:55"
+        }
+      ]
+    },
+    {
+      "id": "lukarizzi-steers-fly-in-doom",
+      "track": "viral",
+      "title": "Steering a fly through Doom with darkness and bad smells",
+      "commentary": "Game developer Luka shows Doom beside the fly's simulated eyes and says they darken its view so it thinks it is about to crash and turns where they want, then give it a smell to make it shoot. That makes it a person playing Doom by way of a fly's reflexes, as the post says openly, not a fly that learned the game.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/lukarizzi/status/2097407882400538947",
+          "author": "@lukarizzi",
+          "text": "I made a fly play Doom! I show it darkness in its eyes so it thinks it's going to crash and turns wherever I want, and I make it feel \"shit smell\" when I want to make it shoot. I can't believe I have a fly's brain on my computer (translated from Spanish)",
+          "published": "2026-09-08",
+          "likes": "10,969 likes"
+        }
+      ]
+    },
+    {
+      "id": "zigengezidasu-fly-brain-karate-club",
+      "track": "viral",
+      "title": "A Japanese meme video played across a fly's brain",
+      "commentary": "A Bad Apple-style clip that plays a Japanese internet meme video as lit neurons on a fly brain, next to a twitching fly. The poster says it was made by swapping the video in a site called 'fly lab' and that they do not really know how to use it. The brain is serving as a display here.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/zigengezidasu/status/2098447930105753723",
+          "author": "@zigengezidasu",
+          "text": "ハエの脳に流れる空手部",
+          "published": "2026-09-11",
+          "likes": "5,727 likes"
+        }
+      ]
+    },
+    {
+      "id": "4noha-fly-motion-to-neurons",
+      "track": "viral",
+      "title": "Burning a choreographed motion into a fly's motor neurons",
+      "commentary": "DIY VTuber Shinonome Hatsuri animates a virtual fly by hand, finds which motor neurons are active during the motion, and then replays it by stimulating those neurons one by one. In follow-ups they say they later stored the whole motion in the network so that a single starting signal sets it off, and note that this is not natural learning.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/4noha_/status/2097672923477881228",
+          "author": "@4noha_",
+          "text": "Sorry, but when I was told I could let a fly's brain learn freely, I just had to try this no matter what. (translated from Japanese)",
+          "published": "2026-09-09",
+          "likes": "3,838 likes"
+        }
+      ]
+    },
+    {
+      "id": "ishiki-emo-three-flies-rice-vote",
+      "track": "viral",
+      "title": "Three fly brains vote on whether a photo contains rice",
+      "commentary": "A joke decision system modelled on Evangelion's MAGI: three fly-brain models, trained to different tastes, vote on food photos. The creator says the image recognition is done by CLIP and the scents come from the FlavorDB and FooDB databases before anything reaches the flies, so the flies contribute preferences, not vision.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ishiki_emo/status/2099779677099553248",
+          "author": "@ishiki_emo",
+          "text": "I trained three fly brain models, each with different preferences, and made something like a MAGI that decides whether there's rice or not when shown food photos by the three of them. Photo discrimination is from CLIP. Scents are from FlavorDB and FooDB. (translated from Japanese)",
+          "published": "2026-09-15",
+          "likes": "2,084 likes"
+        }
+      ]
+    },
+    {
+      "id": "sausage-legend-fly-bot",
+      "track": "viral",
+      "title": "Sausage Legend's fly-brain opponent",
+      "commentary": "The developers of the sausage-fighting game Sausage Legend tried a fly brain as a computer opponent and report that it attacks from above and below and is surprisingly strong. A fly-circuit enemy called Belzelo was later advertised in the demo of Sausage Legend Arena. The post does not say how the model controls the sausage or what it was compared with.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/SausageLegend/status/2101286587590144179",
+          "author": "@SausageLegend",
+          "text": "I tried implementing a bot using a fly's brain. Unexpectedly, it attacks from above and below, and it's surprisingly strong. (translated from Japanese)",
+          "published": "2026-09-19",
+          "likes": "1,412 likes"
+        }
+      ]
+    },
+    {
+      "id": "s0s0x00-digital-fly-sandbox",
+      "track": "viral",
+      "title": "A sandbox for provoking a digital fly",
+      "commentary": "Qi's simulator, built on MaleCNS data with GPT-6's help, lets you drop food, predators or companions near a fly, watch the neural response and see it move. The creator reports that it dodges predators, heads for food, and can be trained to stop fearing spiders; the post gives no tests or controls for these.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/s0s0x00/status/2097975267855884323",
+          "author": "@s0s0x00",
+          "text": "I've always been fascinated by \"simulated life.\" Last week, Google released a complete connectome of a fruit fly's central nervous system (MaleCNS), including 160,000 neurons and 125 million synaptic connections. I downloaded the dataset and, with the help of GPT-6, built a simulator where you can introduce food, enemies, companions, and so on (translated from Chinese)",
+          "published": "2026-09-10",
+          "likes": "428 likes"
+        }
+      ]
+    },
+    {
+      "id": "mazzo-music-on-the-fly",
+      "track": "viral",
+      "title": "Music on the Fly: a fly brain as an endless instrument",
+      "commentary": "Koya Matsuo's instrument generates continuous music from what they describe as more than 100,000 simulated fly neurons, with a write-up on Techno-Edge. The post does not explain how firing is mapped to notes, and in pieces like this that mapping does much of the composing.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/mazzo/status/2100716203203580357",
+          "author": "@mazzo",
+          "text": "I turned a fly's brain into a musical instrument. I created \"Music on the Fly,\" which plays infinite music with over 100,000 neurons (CloseBox) (translated from Japanese)",
+          "published": "2026-09-17",
+          "likes": "134 likes"
+        }
+      ]
+    },
+    {
+      "id": "kurogedelic-flymusic",
+      "track": "viral",
+      "title": "FlyMusic: a browser toy that makes music from a fly brain",
+      "commentary": "An early entry in the fly-music wave, posted within days of the September 2026 data release and playable in the browser. The creator says only that it makes music with a fly brain; the post does not describe the model or how its activity becomes sound.",
+      "first_seen": "2026-12-20",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/kurogedelic/status/2097296324039459208",
+          "author": "@kurogedelic",
+          "text": "Since fly brains and AI music are trending, I made something that creates music with a fly brain. (translated from Japanese)",
+          "published": "2026-09-08",
+          "likes": "44 likes"
         }
       ]
     }
