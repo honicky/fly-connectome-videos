@@ -604,3 +604,151 @@ information, and today's is reported on that basis.
 The 12-15 video-rule question is unchanged and still RJ's to settle; Gadila's negative result has now
 been excluded on that rule in six of the last seven runs while Dabkowicz's negative result sits in the
 index because his came with a video.
+
+#### 2026-12-20 addendum - CORRECTION to this run's own note, and to the 12-19 "division of labour"
+
+launchd fired 15:30:46Z (its latest start yet; the 12-17/18/19 runs began 15:23-15:27), committed
+`5777f2d` "Publish 2026-12-20: 327 entries", pushed, local==origin, tree clean, no new `.git/*.lock`,
+0 duplicate urls and 0 duplicate cluster ids. It picked up this run's note above in the same commit.
+303 -> 327 clusters / 386 -> 426 posts. Live site verified from the pane: "327 entries 426 posts 3
+platforms", with `strangersolemn-fly-brain-techno` and the shogi entries rendered.
+
+**The note above is wrong where it says "launchd owns YouTube, the sandbox owns X and LinkedIn", and
+so is the 12-19 addendum that first claimed launchd "does not cover" X.** Of the 24 clusters launchd
+added today, **14 are YouTube and 10 are X**. My sweep surfaced 0 of those 10.
+
+**But the X number does not mean what the YouTube number means, and the two should not be reported
+the same way.** Decoding the snowflakes:
+
+| posted | handle | in my sweep's reach? |
+|---|---|---|
+| 2026-09-08 .. 2026-09-19 (9 posts) | kurogedelic, lukarizzi, 4noha_, s0s0x00, zigengezidasu, ishiki_emo, HirokiTaniai, mazzo, SausageLegend | **No - structurally** |
+| 2026-12-20 13:21Z (1 post) | strangersolemn | **Yes - genuine miss** |
+
+Nine of the ten are **September back-fill** of the original viral wave, not new material. A `f=live`
+pass returns ~5 recent posts and my `f=top` pass was bounded `since:2026-12-13`, so neither could
+ever have returned a September post. That is a coverage difference, not a recall failure, and it is
+worth knowing that launchd periodically back-fills: several are Japanese-language posts (shogi, karate
+club, rice vote), which suggests the old wave still has untouched non-English material.
+
+Only **@strangersolemn** is a true miss: posted 13:21Z, about **1h45m before** my 15:06Z `f=live
+filter:videos` pass, which returned 5 posts topping out at 07:10Z that morning and should have had it
+first. So X in the sandbox has *a* recall gap, but a far narrower one than YouTube's 0-of-8 twice over
+- and it may simply be that the post does not match the two runbook query strings, which was not
+checked. Worth one cheap test next run: re-run the same `f=live` query and see whether
+`2134640422819693048` appears now that it is older.
+
+**Revised division of labour, stated honestly:** launchd covers all three platforms and is the only
+reliable YouTube collector; the sandbox run adds LinkedIn (which launchd has not contributed to in any
+recent run) and same-day X, with a known miss rate above zero. The sandbox's YouTube pass remains
+non-functional for new material after three attempted fixes.
+
+
+---
+
+## 2026-12-21 (Cowork sandbox run) - YouTube recall gap: CAUSE FOUND, and the X gap re-diagnosed
+
+Nothing new was collected today (0 new clusters, 0 new platform copies, `data/items.json` untouched),
+but two of the open questions in this file now have answers.
+
+### 1. The YouTube recall gap is a FILTER problem, not a parser problem
+
+Four fixes have been tried: innertube API (12-18), innertube with `params:"CAI="` (12-19), pane fetches
+`youtube.com/results` + ytInitialData parse (12-20), and today the rendered search DOM in RJ's
+signed-in Chrome. The first three all failed the same way. Today's run found why, in two parts.
+
+**(a) The `sp` parameter never survives `navigate`.** Navigating to `...&sp=CAI%3D` or `...&sp=CAI=`
+lands on a URL whose query reads `sp=CAI%253D` - the `=` gets percent-encoded a second time, so
+YouTube receives the literal string `CAI%3D`, not `CAI=`, and silently ignores it. Both the 12-19 and
+12-20 attempts set the sort this way, so **neither of them was ever actually sorting by upload date.**
+The conclusion those runs drew ("the date sort does not reorder results") was measuring a URL-encoding
+bug, not YouTube's behaviour.
+
+**(b) Clicking YouTube's own "Recently uploaded" chip works, and closes the gap.** `find` for
+"Recently uploaded chip", then `computer`/`left_click` on it. Query `fly brain simulation`, 13 organic
+results, ages 6h / 19h / 1d / 2d / 5d / 7d / 8d / 10d - i.e. actual fresh uploads, which no previous
+sandbox method returned at all.
+
+The proof it closes the gap: the chip run surfaced four videos that **are already in the index, all
+added by launchd, none ever surfaced by a sandbox pass** -
+
+| id | cluster | first_seen |
+|---|---|---|
+| `iVV3K4Kckdc` | infographics-show-fly-brain-torment | 2026-12-11 |
+| `ULJIZ5brCSs` | freyasfallacy-flysim-qwen-embodiment | 2026-12-13 |
+| `Jv_PLVPWOSQ` | overcomputed-seven-fly-experiments | 2026-12-17 |
+| `EKd-JVjf1Ng` | ammar-malik-flywire-flapping-game | 2026-12-17 |
+
+**Honest caveat:** this test changed two variables at once - the chip AND the browser (RJ's signed-in
+Chrome, where the failing attempts used the logged-out pane). The URL double-encoding in (a) is
+separately verified and is enough on its own to explain why the URL route failed, but whether the chip
+alone is sufficient *in the pane* has not been tested. Next run should try the chip in the pane to
+isolate it.
+
+**Suggested runbook change (section 1):** replace the sandbox fallback with - navigate to
+`youtube.com/results?search_query=<q>`, `find` the "Recently uploaded" chip, click it, then read the
+rendered DOM. Do not try to set `sp` in the URL from this harness.
+
+### 2. The 12-20 X "genuine miss" was a query-coverage gap, not a recall failure
+
+The 12-20 note asked for one cheap test: re-run the runbook `f=live` query and see whether
+@strangersolemn `2134640422819693048` shows up once it is older. **Tested today: it does not.** It is
+absent from both runbook queries a full day later.
+
+The reason is visible in its own text - "Ever wondered what kind of techno a **fly's brain** would
+make? 139,255 neurons. 4 million synapses. I fed it a kick drum." There is no `connectome`, no
+`MaleCNS`, and `"fly brain"` is a quoted *exact phrase* that **"fly's brain" does not match.** So the
+sandbox could never have found this post with the current queries, at any hour. That removes the one
+piece of evidence for an X recall gap: X coverage is a query-string problem, and the fix is additive -
+add `"fly's brain"` and `"fruit fly brain"` as query terms.
+
+### 3. Today's candidates, all excluded
+
+X query 1 returned one unseen post, @stocktrader `2134743327366947302` (12-20, video, 13 likes): a
+long essay-style description of a clip it does not credit, quoting neurons 139,255 / synapses
+4,155,883 / tempo 125. Those are @strangersolemn's figures - it is an **uncredited re-upload of the
+already-indexed `strangersolemn-fly-brain-techno`**, so it was skipped per the
+DailyAIObserver/frontpostglobal/CheckThisOut precedent rather than added as a platform copy.
+
+The five unseen YouTube ids from the chip pass were all skipped under the section 1 slop rule
+(sub-500 views, generic title, no specific claim):
+
+- `CBHApKl9tGc` (0 views, 6h, DaVarietyFilms) - title is a verbatim copy of the 1.5M-view
+  `KOwsVDogscY`; recap re-upload.
+- `QEli6pzdDO8` (2 views, 19h, "The Infographics Information") - channel name imitates The
+  Infographics Show, whose real video is already indexed; recap of other people's clips.
+- `sB9QwXAt3aU` (44 views, 1d, RootKash) - explainer/recap of the whole phenomenon. Closest to
+  legitimate of the five; re-check if the channel grows.
+- `oTLfIHb49jI` (22 views, 7d, The Middle of Everywhere) - **excluded on its own description, not the
+  view count**: "Made it into an animation so that it's easier to comprehend what's going on, but it
+  is based on real data!" An animation of a fly brain playing Clicker Heroes is not a fly brain
+  playing Clicker Heroes, and section 5 forbids asserting a simulation shows what it does not.
+- `L6cNKKnteg4` (322 views, 6d, AstroEdSpace) - "Scientists Put a Living Brain Inside a Computer",
+  framed as human mind-uploading; sensationalised, no specific claim.
+
+LinkedIn: 6 posts per query over both runbook queries, 0 kept, Copy-link-to-post not needed - Thakur
+and Dabkowicz already indexed; Azatian and Gadila video-less (the 12-15 video-rule question is
+unchanged and still RJ's call); Roy, Greene, Kononelos, Elaine L. and Le Binh Duong off topic.
+
+### 4. Addendum - the chip method over a second query, and a false positive worth remembering
+
+The chip pass was also run on `flywire connectome` (13 organic results, fresh ages again). It
+surfaced `Jv_PLVPWOSQ`, `EKd-JVjf1Ng` and `3PaJZss77-M`, all already indexed - further confirmation
+the method reaches launchd's material. Six unseen ids, all excluded: `Obp2f5TJ14Q` (AVERO, 13 views,
+mind-uploading explainer), `QzsD1i6G8xs` (Curiosity, 8 views, 20-watt-brain explainer),
+`wWh6W-bEUXQ`, `7SbuPqNLXhI`, `FZA5Rhf_Iz8` (all human mind-upload / memory explainers, single-digit
+to double-digit views, off topic).
+
+**The one that nearly got through:** `PTrYfzuL5as` "I Built A Fruit Fly That Makes Music" (Dora
+Strelko, **34K views, 21h old**) - it clears the view threshold by a wide margin, the title reads as
+a build, it is fresh, and it sits in the middle of this index's established fly-music family
+(`buggy-music-sugar-circuit`, `mazzo-music-on-the-fly`, `kurogedelic-flymusic`,
+`strangersolemn-fly-brain-techno`). Opening the video shows it is a **physical maker project** - a
+3D-printed fly built for the Kids Invent Stuff "Maker Secret Santa", with a Formlabs printer
+affiliate section and collabs with LOOKMUMNOCOMPUTER and alispagnola. No connectome, no simulation;
+it matched `flywire connectome` only incidentally.
+
+Worth keeping as a standing caution: **the view-count and title heuristics point the wrong way here.**
+Every other filter in section 1 is tuned to catch low-view slop, and this is the opposite failure - a
+high-view, well-made video on an adjacent topic. The check that caught it was opening the description,
+which is cheap and should be done before writing commentary for any new cluster, not after.

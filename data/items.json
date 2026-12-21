@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:30:26+00:00",
+  "updated": "2026-12-21T15:21:37+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -3804,6 +3804,14 @@
           "published": "2026-12-09",
           "views": "181 views",
           "duration": "1:58"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/visionbyangelic/status/2130246615600336951",
+          "author": "@visionbyangelic",
+          "text": "I rebuilt a fruit fly's brain from its wiring map, 127,400 neurons, and switched it on inside a computer. I wanted to know: how much of what a fly does comes from its wiring alone",
+          "published": "2026-12-08",
+          "likes": "102 likes"
         }
       ]
     },
@@ -4871,6 +4879,14 @@
           "published": "2026-12-10",
           "views": "188 views",
           "likes": "1 like"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/LatentSpace/status/2127505335799910801",
+          "author": "@LatentSpace",
+          "text": "People gave coding agents the wiring diagram of a fruit fly. Then came Minecraft, Beat Saber, and Bitcoin demos. The map itself took about a decade to build. New Latent Space AI for Science with Viren Jain, who leads connectomics at Google Research.",
+          "published": "2026-11-30",
+          "likes": "17 likes"
         }
       ]
     },
@@ -7187,6 +7203,43 @@
           "text": "Since fly brains and AI music are trending, I made something that creates music with a fly brain. (translated from Japanese)",
           "published": "2026-09-08",
           "likes": "44 likes"
+        }
+      ]
+    },
+    {
+      "id": "payne-e11-prism-dtw",
+      "track": "science",
+      "title": "From the fly wiring diagram to mapping a mouse: E11 Bio's PRISM",
+      "commentary": "Andrew Payne, co-founder and CEO of E11 Bio, opens an eight-minute talk with the adult fruit fly wiring diagram and asks what it would take to map a mouse brain the same way, including why one missing tissue slice can break a reconstruction. He then explains E11's PRISM approach, protein barcodes that colour-code individual neurons combined with expansion microscopy and automated reconstruction, shown on a hippocampal sample. Recorded at Night of Neurotech in June 2025 and uploaded now; most of it is about mammalian brains, not the fly.",
+      "first_seen": "2026-12-21",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=u3xp6-3_k9Q",
+          "video_id": "u3xp6-3_k9Q",
+          "title": "How to Map the Brain, One Synapse at a Time | Andrew Payne, E11 Bio | DTW SF 2025",
+          "author": "Deep Tech Week",
+          "author_url": "https://www.youtube.com/@deeptechweek",
+          "published": "2026-12-21",
+          "views": "8 views",
+          "duration": "8:16"
+        }
+      ]
+    },
+    {
+      "id": "mittal-mushroom-body-robot-dog",
+      "track": "viral",
+      "title": "A robot dog driven by the fly's mushroom-body wiring",
+      "commentary": "Aniket Mittal posts a robot dog that they say runs on the mushroom-body wiring taken from the FlyWire v783 connectome, where neurons that predict reward feed back into dopamine neurons. By their account it was given one lesson and then left alone, and 96% of its dopamine afterwards came from its own circuit rather than an external reward; the posts do not show how the circuit is connected to the robot's sensors and motors, so that figure is the author's claim, not something the video demonstrates.",
+      "first_seen": "2026-12-21",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/ampm2624/status/2129980580771053578",
+          "author": "@ampm2624",
+          "text": "a fruit fly's brain is driving this robot dog. we gave it one lesson, then stopped teaching. 96% of its dopamine came from itself. ai needs a human to reward it. this dog doesn't.",
+          "published": "2026-12-07",
+          "likes": "8 likes"
         }
       ]
     }
