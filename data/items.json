@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T15:21:37+00:00",
+  "updated": "2026-12-22T15:20:36+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -7240,6 +7240,86 @@
           "text": "a fruit fly's brain is driving this robot dog. we gave it one lesson, then stopped teaching. 96% of its dopamine came from itself. ai needs a human to reward it. this dog doesn't.",
           "published": "2026-12-07",
           "likes": "8 likes"
+        }
+      ]
+    },
+    {
+      "id": "obi-webinar-fly-brain-modelling-4",
+      "track": "science",
+      "title": "Open Brain Institute webinar on fly brain modelling (#4)",
+      "commentary": "The fourth recorded session in the Open Brain Institute's fly brain modelling webinar series, 67 minutes, posted 18 December 2026. The institute's own platform builds FlyWire-based models of the fly nervous system that users stimulate and simulate in virtual labs, already indexed here from its LinkedIn demo. This video page carries no description and no chapters, so what the session itself covers is not stated.",
+      "first_seen": "2026-12-22",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=hxjiAMfqXcc",
+          "video_id": "hxjiAMfqXcc",
+          "title": "Open Brain Institute Christmas Webinar Fly Brain Modelling #4",
+          "author": "Open Brain Institute",
+          "author_url": "https://www.youtube.com/@openbraininstitute",
+          "published": "4 days ago",
+          "views": "63 views",
+          "duration": "67:18"
+        }
+      ]
+    },
+    {
+      "id": "unmapped-ep3-sugar-dead-fly-brain",
+      "track": "science",
+      "title": "Unmapped, Episode 3: giving a simulated fly brain a taste of sugar",
+      "commentary": "Third episode of a small explainer series that re-runs the Shiu et al. (2024) FlyWire brain model with a sugar input and shows the proboscis motor neuron MN9 switching on, rendered with the creators' own C++ ray tracer over MaleCNS neuron shapes and electron-microscope images. The description separates what is real (neuron shapes, wiring, EM imagery, lab footage of live flies) from what is theirs (colours, slow motion, and a simplified simulation that is not a living brain); the narration is AI-generated.",
+      "first_seen": "2026-12-22",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=u-KtWR_TfTE",
+          "video_id": "u-KtWR_TfTE",
+          "title": "We Fed Sugar to a Dead Fly's Brain | Unmapped, Episode 3",
+          "author": "UNMAPPED",
+          "author_url": "https://www.youtube.com/@unmappedseries",
+          "published": "14 hours ago",
+          "views": "6 views",
+          "duration": "6:47"
+        }
+      ]
+    },
+    {
+      "id": "quantflow-fly-brain-stock-trading",
+      "track": "viral",
+      "title": "A fruit fly brain model trading S&P 500 and Nasdaq futures",
+      "commentary": "Feeds 15-minute S&P 500 and Nasdaq 100 moves into the Shiu et al. (2024) FlyWire v783 model as sugar (price up) or bitter (price down) input and buys whenever the feeding neuron MN9 fires, backtested over 2015-2026. By the creator's own numbers it lost money before and after costs over 12,684 trades, lost to coin-flip baselines, and 95.5% of its trades matched a one-line 'buy if the price went up a lot' rule, while a shuffled-wiring control never traded. That makes it a demonstration that the wiring acts as a fixed sugar-response threshold here, not a strategy.",
+      "first_seen": "2026-12-22",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=eCqG-IilcTk",
+          "video_id": "eCqG-IilcTk",
+          "title": "I Let a Fruit Fly Brain Trade the Stock Market (Here's What Happened)",
+          "author": "QuantFlow",
+          "author_url": "https://www.youtube.com/@The-QuantFlow",
+          "published": "18 hours ago",
+          "views": "3 views",
+          "duration": "12:11"
+        }
+      ]
+    },
+    {
+      "id": "rabdullah-flywire-flygym-body",
+      "track": "viral",
+      "title": "FlyWire brain model wired to a FlyGym body, tested against a rewired fake brain",
+      "commentary": "Runs the Shiu et al. FlyWire brain model on a Mac, couples it to the NeuroMechFly/FlyGym simulated body, and tests it on finding sugar by smell, escaping a diving predator and cleaning dust off an antenna, each raced against the same neurons rewired at random. The creator reports 5/5, 4/5 and 5/5 for the real wiring versus 0/5, 1/5 and 0/5 for the shuffled one, and says plainly that it is a simplified model with hand-set parameters listed in a public gist, not an uploaded fly.",
+      "first_seen": "2026-12-22",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=nRvt8P-1WyY",
+          "video_id": "nRvt8P-1WyY",
+          "title": "I Downloaded a Fly's Brain to My Computer and Gave It a Body",
+          "author": "R Abdullah",
+          "author_url": "https://www.youtube.com/@rabdullahy",
+          "published": "2 months ago",
+          "views": "115 views",
+          "duration": "11:20"
         }
       ]
     }

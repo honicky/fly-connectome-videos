@@ -752,3 +752,92 @@ Worth keeping as a standing caution: **the view-count and title heuristics point
 Every other filter in section 1 is tuned to catch low-view slop, and this is the opposite failure - a
 high-view, well-made video on an adjacent topic. The check that caught it was opening the description,
 which is cheap and should be done before writing commentary for any new cluster, not after.
+
+## 2026-12-22 (Cowork sandbox run) - chip method holds, X query fix validated, and a correction to 12-21
+
+Merged 1 new cluster (`obi-webinar-fly-brain-modelling-4`) before the launchd window. 329 -> 330
+clusters / 430 -> 431 posts, unit tests 14/14 OK, build.py 0 dup warnings, `os.replace` atomic write.
+
+### 1. The YouTube "Recently uploaded" chip still works from the sandbox - second confirmation
+
+Two queries (`fly brain simulation`, `flywire connectome`), chip clicked via `find` -> `left_click`,
+rendered DOM read with a narrow per-`ytd-video-renderer` extractor. Ages returned: 4h / 1d / 1d / 2d /
+3d / 4d / 6d - fresh uploads again, not the months-old set every pre-12-21 method returned. This is
+now verified on two consecutive days, so the 12-21 "suggested runbook change" to section 1 should be
+made: **drop the innertube fallback, use the chip.** Do not set `sp` in the URL (12-21 part (a)).
+
+Caveat from 12-21 is still open: both runs used RJ's signed-in Chrome, so chip-in-the-pane is still
+untested. Not worth a call until someone needs the pane specifically.
+
+### 2. CORRECTION to the 12-21 note on `PTrYfzuL5as` (Dora Strelko)
+
+The 12-21 entry recorded this as "No connectome, no simulation; it matched `flywire connectome` only
+incidentally." **That is partly wrong, and the video has since been retitled.**
+
+- Title 12-21: "I Built A Fruit Fly That Makes Music" (34K views). Title today: **"I Turned The Fruit
+  Fly Conntecome Into A MIDI Keyboard"** [sic, misspelled] (50K views, 1d).
+- Its description *does* carry connectome material: a Google Research article, the Nature paper, and
+  "FlyWire AI virtual brain map visualization tool", plus a chapter **"2:03 - fly connectome
+  explanation"** and a SENSE / THINK / ACT three-part structure.
+- What has not changed, and is why it stays excluded: the artifact is a **physical 3D-printed fly-
+  shaped MIDI controller** (Hidalgo Lab print files, an Arduino MIDI board, built as a Kids Invent
+  Stuff "Maker Secret Santa" gift). FlyWire is cited as something he looked at, not something he ran.
+  No neuron count, no synapse count, no simulation anywhere in the description.
+
+**EXCLUDED again, on the corrected basis.** Flagged for RJ because the 12-21 reasoning understated it:
+this index already contains pure explainers with no build at all (`infographics-show-fly-brain-
+torment`), so "has a connectome-explanation chapter but the build isn't connectome-driven" is a nearer
+call than 12-21 made it sound. An unattended run should not widen the inclusion rule, so it stays out
+until RJ says otherwise. Note also the standing 12-21 caution held up in reverse: **a description can
+change under a stable video id**, so a prior run's exclusion is not permanently safe to trust.
+
+### 3. The 12-21 X query fix is implemented and VALIDATED
+
+Added as a third pass: `("fly's brain" OR "fruit fly brain") filter:videos` with `f=live`. It returned
+**@strangersolemn `2134640422819693048`** - precisely the post the 12-21 note proved the two runbook
+queries can never reach, because its text says "fly's brain" and the runbook query uses `"fly brain"`
+as a quoted exact phrase. The post is already indexed (`strangersolemn-fly-brain-techno`, added by
+launchd), so it produced no new material, but it is direct proof the additive fix reaches posts the
+current queries structurally cannot. **Recommend adding both terms to COLLECTING.md section 2.**
+
+0 new X items today. Query 1 (5 posts): @stocktrader, @it_belkin OpenElegans (C. elegans, not fly),
+@frontpostglobal aggregator and the MGH-UCLA human scanner image are all standing exclusions; the one
+unseen id, @Ronald_vanLoon `2135152360468926767`, is a **second** re-share of already-indexed ZentrixHQ
+material by an account already present on `zentrix-robot-cat`, so it was skipped rather than added as a
+platform copy. Query 3 also surfaced @Xan63Yuno's TapeFly on-chain NAND post (crypto-mint rule).
+
+### 4. `f=top` + `min_faves:` - sixth consecutive dead day
+
+`("fly brain" OR "fruit fly brain" OR connectome OR MaleCNS) min_faves:20 since:2026-12-15`, `f=top`:
+5 results, 0 usable - @Ronald_vanLoon (dup), @getflyk (ad), @ymatias (Google year-in-review),
+@useqbrain ("qbrain is a living connectome: 512 neurons", a product promo, not fly), @MedinYasser
+(human, no video). The stored Cowork prompt still instructs ranking by engagement with `min_faves:`;
+on this topic that pass has produced nothing for six straight days and should be dropped from the
+prompt.
+
+### 5. LinkedIn - both runbook queries are now mostly off-topic noise
+
+`fly connectome` + past-week returned 6 posts of which **4 were false matches on "fly"/"connect"**:
+flydubai cargo (Rashed Al Ansari), Venn Telecom vessel connectivity (Satyanarayan Killekar), async-FIFO
+VLSI timing (Diksha Malhotra), Joby eVTOL air taxi (Giuliano Di Paola). The remaining two were the
+standing Gadila exclusion and Marija Ilic's MaleCNS sexual-dimorphism summary (Berg et al., Cell 2026 -
+text + paper link, no video). `connectome fly brain` returned 6: Gadila again, siavash shirzadeh's
+AI-agents-edit-a-connectome preprint (now 6d, still video-less), Elaine L.'s Project Reminisce (a call
+for collaborators to build a Beat Saber Alzheimer's demo - no artifact yet, no video), Chay Carter's
+Open Loop podcast with Narayanan Kasthuri (neurotech recruitment, fly maps mentioned in passing),
+Shakeel Ahmed (human EEG edge AI) and IRIS (mouse brain, 25,000 neurons). **0 kept**, Copy-link-to-post
+not needed. Consider tightening query 1 to exclude the aviation/telecom senses of "fly".
+
+**DOM note:** the per-post container walk via `.update-components-text` /
+`.feed-shared-update-v2__description` no longer matches - it returned 6 correct author names with empty
+text and `vid:false` for every post. `get_page_text` still works and was used instead. Anything that
+needs per-post video detection (the 12-16 proximity trap) will need a new container selector first.
+
+### 6. Other YouTube candidates checked and excluded
+
+`CBHApKl9tGc` (25 views, 1d), `sB9QwXAt3aU` (44, 2d), `QEli6pzdDO8` (2, 1d) - all three carried over
+from the 12-21 slop exclusions, unchanged. New this run: `k6WxiL3NIqI` (1 view, 4h) and `lLivhdK2SM4`
+(1 view, 3d), both from "Amazing Scientific Paper", a channel posting repeatedly on the topic at 1 view
+per video - the slop profile exactly. `T7yEKN2eIHI` (57K, 2d) and `3PaJZss77-M` looked like big misses
+but are already indexed (`tasarimci-dayi-flywire-vector`, `leetzerzz-pokemon-firered-pi5`).
+Mind-upload explainers `Obp2f5TJ14Q`, `QzsD1i6G8xs`, `7SbuPqNLXhI`, `FZA5Rhf_Iz8` unchanged from 12-21.
