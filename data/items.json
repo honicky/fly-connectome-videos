@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:20:36+00:00",
+  "updated": "2026-12-23T15:22:28+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -7320,6 +7320,122 @@
           "published": "2 months ago",
           "views": "115 views",
           "duration": "11:20"
+        }
+      ]
+    },
+    {
+      "id": "kurtbuhler-opus-fly-anatomy-model",
+      "track": "science",
+      "title": "Anatomically detailed whole-fly model built with Opus 5.6",
+      "commentary": "Kurt Buhler says he built a whole-body fruit fly model in a day from published data using Claude Opus 5.6, covering organ and cell anatomy from FlyBase's anatomy ontology, his figure of 17,867 genes with measured expression (missing ages estimated), simulated hemolymph flow and estimated hormone levels, and stock crosses that change the displayed phenotype. The connectome enters only as one layer: he describes adult neural activity as estimated from connectome data, so this is an anatomy and gene-expression viewer rather than a circuit simulation. He states himself that it would need considerably more time and rigour before it became a proper resource.",
+      "first_seen": "2026-12-23",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/kurtbuhler/status/2135433693887975708",
+          "author": "@kurtbuhler",
+          "text": "Using Opus 5.6 and published data, I built an anatomically detailed model of the fruit fly, down to individual organs and cells, displaying gene expression, estimated cellular activity and more. You can even cross stocks and see the phenotype change.",
+          "published": "22 Dec 2026"
+        }
+      ]
+    },
+    {
+      "id": "pluss-malecns-napari-viewer",
+      "track": "science",
+      "title": "napari viewer for the male fly CNS (2026 retrospective)",
+      "commentary": "A 2026 year-in-review post, with video, from Ramiro Pluss, a physicist and PhD candidate at ITBA working on Drosophila connectomics and motor circuits. The fly-connectome artifact in it is a napari viewer he built at the Sainsbury Wellcome Centre and UCL's Open Software Summer School for exploring the male fly nervous system from neuropils down to electron microscopy, with the code linked from the post. It is a retrospective rather than a demonstration of a running model, and claims no simulation result.",
+      "first_seen": "2026-12-23",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541222877069627394/",
+          "urn": "urn:li:activity:7541222877069627394",
+          "title": "Looking back at 2026",
+          "author": "Ramiro Pluss",
+          "author_url": "https://www.linkedin.com/in/ramiropluss/",
+          "author_title": "Physicist | PhD candidate at ITBA | Computational neuroscience: Drosophila connectomics & motor circuits",
+          "published": "22 Dec 2026",
+          "text": "At the Open Software Summer School at the Sainsbury Wellcome Centre for Neural Circuits and Behaviour and UCL, I built a napari viewer to explore the male fly nervous system, from neuropils down to electron microscopy, and a tool to bring animal-tracking data into movement."
+        }
+      ]
+    },
+    {
+      "id": "thought-slime-fly-minecraft-commentary",
+      "track": "viral",
+      "title": "Thought Slime on teaching fruit flies to play Minecraft",
+      "commentary": "A 24-minute commentary video from the Thought Slime channel about Rooney's fly-brain Minecraft mod (indexed separately as fly-brain-minecraft), which it links in the description. It contains no build of its own; it is included because it carried the Minecraft fly to a large general audience, about 49,000 views within a day of upload.",
+      "first_seen": "2026-12-23",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=oN5MFJb8I_0",
+          "video_id": "oN5MFJb8I_0",
+          "title": "Should we be teaching fruit flies to play Minecraft?",
+          "author": "Thought Slime",
+          "author_url": "https://www.youtube.com/@ThoughtSlime",
+          "published": "22 hours ago",
+          "views": "49,481 views",
+          "duration": "24:11"
+        }
+      ]
+    },
+    {
+      "id": "core-memory-andregg-eon-interview",
+      "track": "science",
+      "title": "Core Memory podcast: Michael Andregg of Eon Systems on mind uploading",
+      "commentary": "A 2-hour Core Memory interview by Ashlee Vance with Eon Systems' Michael Andregg, whose March embodied-fly video is indexed as eon-embodied-fly. Per the episode description, Andregg argues human uploading could be a few years away and wants a mouse maze test next; the description itself notes that his claim to have uploaded a fruit fly was poorly received by neuroscientists and links the Carboncopies Foundation critique alongside the FlyWire and Shiu et al. papers.",
+      "first_seen": "2026-12-23",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=erX-7wXPHj4",
+          "video_id": "erX-7wXPHj4",
+          "title": "The Race To Build The First Digital Human - Michael Andregg From Eon Systems",
+          "author": "Core Memory Podcast",
+          "author_url": "https://www.youtube.com/@CoreMemoryPodcast",
+          "published": "1 hour ago",
+          "views": "53 views",
+          "duration": "2:11:04"
+        }
+      ]
+    },
+    {
+      "id": "tiny-matters-connectome-upload-episode",
+      "track": "science",
+      "title": "Tiny Matters (ACS): could we upload the human mind?",
+      "commentary": "An episode of the American Chemical Society's Tiny Matters science podcast that starts from this year's viral simulated-fly videos and asks whether they amounted to uploading a fly brain and whether a connectome is enough for that. Per its description it traces connectomics from the 302-neuron worm to the roughly 150,000-neuron fly brain and on to the ethics of human uploading; it is a podcast episode posted to YouTube, not a visualization.",
+      "first_seen": "2026-12-23",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=XNdfxpF4UwQ",
+          "video_id": "XNdfxpF4UwQ",
+          "title": "Could we upload the human mind? The science of connectomes",
+          "author": "Tiny Matters",
+          "author_url": "https://www.youtube.com/@TinyMatterspodcast",
+          "published": "9 hours ago",
+          "views": "15 views",
+          "duration": "43:47"
+        }
+      ]
+    },
+    {
+      "id": "ufa-lab-fly-brain-robot-news",
+      "track": "viral",
+      "title": "Ufa university lab's small robot driven by a fly brain model (Russian local news)",
+      "commentary": "A 3-minute Russian local-news segment on student labs in Ufa; about 20 seconds (from 0:58) cover a small robot that, per the segment, has more than 130,000 fly neurons loaded into its memory, uses them to detect a person and move away, and also reacts to a gas sensor. The segment gives no source for the model and shows no data, so the connectome claim is the broadcaster's description only.",
+      "first_seen": "2026-12-23",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=46jw8U7_RVU",
+          "video_id": "46jw8U7_RVU",
+          "title": "Робот с нейронами мухи и умные протезы: что разрабатывают уфимские ученые",
+          "author": "Вся Уфа",
+          "author_url": "https://www.youtube.com/@allufa_ru",
+          "published": "2026-12-17",
+          "views": "97 views",
+          "duration": "3:09"
         }
       ]
     }

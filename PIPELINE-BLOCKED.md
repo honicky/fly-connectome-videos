@@ -841,3 +841,33 @@ from the 12-21 slop exclusions, unchanged. New this run: `k6WxiL3NIqI` (1 view, 
 per video - the slop profile exactly. `T7yEKN2eIHI` (57K, 2d) and `3PaJZss77-M` looked like big misses
 but are already indexed (`tasarimci-dayi-flywire-vector`, `leetzerzz-pokemon-firered-pi5`).
 Mind-upload explainers `Obp2f5TJ14Q`, `QzsD1i6G8xs`, `7SbuPqNLXhI`, `FZA5Rhf_Iz8` unchanged from 12-21.
+
+### 7. Addendum - launchd published at 15:20:54Z, and the two YouTube passes were complementary
+
+launchd fired 15:20:54Z, committed `a974fca` "Publish 2026-12-22: 333 entries", pushed; local ==
+origin/main == `a974fca`, working tree clean, no new `.git/*.lock`, 0 duplicate cluster ids and 0
+duplicate urls. It picked up this run's cluster and its own section 1-6 note in the same commit. Live
+site verified from Chrome: "333 entries / 434 posts / 3 platforms / updated 22 Dec 2026, 15:20 UTC"
+with `obi-webinar-fly-brain-modelling-4` rendered and linked. 330 -> 333 clusters / 431 -> 434 posts.
+
+The four new clusters split cleanly between the two runs, in both directions:
+
+| cluster | video | age | found by |
+|---|---|---|---|
+| obi-webinar-fly-brain-modelling-4 | `hxjiAMfqXcc` | 4d | sandbox chip pass only |
+| unmapped-ep3-sugar-dead-fly-brain | `u-KtWR_TfTE` | 14h | launchd only |
+| quantflow-fly-brain-stock-trading | `eCqG-IilcTk` | 18h | launchd only |
+| rabdullah-flywire-flygym-body | `nRvt8P-1WyY` | 2mo | launchd only |
+
+**Do not read this as a method gap.** The honest caveat is that this run executed only **2 of the 8
+runbook queries** (`fly brain simulation`, `flywire connectome`) because the launchd window was close,
+while `yt_search.py` runs all eight. The three launchd-only titles ("We Fed Sugar to a Dead Fly's
+Brain", "I Let a Fruit Fly Brain Trade the Stock Market", "I Downloaded a Fly's Brain to My Computer")
+are all plausible misses for those two query strings - and note that two of them use **"fly's brain"**
+again, the same possessive that section 3 above shows breaking the X queries. The next run should
+try the chip across all eight queries before drawing any conclusion about recall, and should consider
+adding `"fly's brain"` to the YouTube query list as well as the X one.
+
+What this run does establish is narrower and still useful: **the chip pass found a real cluster that
+launchd's own sweep missed**, so the sandbox YouTube pass is no longer the dead weight the 12-19 and
+12-20 notes concluded it was. It earns its place again once section 1's runbook change is made.
