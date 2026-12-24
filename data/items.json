@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T15:22:28+00:00",
+  "updated": "2026-12-24T15:21:03+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -7436,6 +7436,116 @@
           "published": "2026-12-17",
           "views": "97 views",
           "duration": "3:09"
+        }
+      ]
+    },
+    {
+      "id": "cosmoseuropa-flywire-proofreading-explainer",
+      "track": "science",
+      "title": "How the FlyWire map was traced and proofread",
+      "commentary": "An explainer on the 2024 FlyWire whole-brain wiring diagram that focuses on how the map was made rather than on anything built with it, including the division of labour between AI tracing and human proofreading. The figures are as the post states them: 139,255 neurons, more than 50 million connections, and about 33 person-years of proofreading by scientists and volunteer gamers against the team's estimate of nearly 50,000 person-years without the AI. It presents no model or artifact of its own.",
+      "first_seen": "2026-12-24",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/CosmosEuropa/status/2136069384716349681",
+          "author": "@CosmosEuropa",
+          "text": "A team of scientists and volunteer gamers, many with no neuroscience training, mapped an entire brain. In 2024, the FlyWire project published the first complete wiring diagram of an adult fruit fly's brain: 139,255 neurons and more than 50 million connections between them.",
+          "published": "24 Dec 2026",
+          "engagement": "4 likes / 374 views"
+        }
+      ]
+    },
+    {
+      "id": "britto-fly-brain-app-opus-audio",
+      "track": "viral",
+      "title": "Fly brain app upgraded with Opus 5.6, set to music",
+      "commentary": "Shawn Britto says he upgraded an earlier fly-connectome app of his own using Claude Opus 5.6 and had it respond to a Kanye West track, framing the whole thing as how he prefers to test new models rather than as a neuroscience result. He gives no neuron count, no data source and no claim about what the wiring computes, so what the connectome contributes to the output is not established here.",
+      "first_seen": "2026-12-24",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/S777CFB/status/2135814642936995935",
+          "author": "@S777CFB",
+          "text": "Benchmarks are boring. I test new models by making them upgrade my Fly Connectome and make it listen to Kanye. Here's my old fly brain app with an Opus 5.6 upgrade",
+          "published": "23 Dec 2026",
+          "engagement": "13 views"
+        }
+      ]
+    },
+    {
+      "id": "codingwalaxd-cpp-fly-swatter",
+      "track": "viral",
+      "title": "A MaleCNS fly brain in C++, tested against a fly swatter",
+      "commentary": "CodingWalaXD says he wrote his own neuron model and eyes in C++ and ran them on the published male fly wiring - his figure is 166,700 neurons, credited to Janelia, Cambridge and Google - then swung a simulated swatter at it to see which swings it escapes. The escape results are his own experiment rather than a published finding, and the video presents no validation against real fly behaviour. It sits in the same build-it-yourself family as the Minecraft and Doom ports, which he cites himself.",
+      "first_seen": "2026-12-24",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=f9WxXJ2Bw5A",
+          "video_id": "f9WxXJ2Bw5A",
+          "title": "I Simulated a Fly Brain in C++ and Tried to Swat It",
+          "author": "CodingWalaXD",
+          "published": "24 Dec 2026",
+          "views": "16 views at discovery"
+        }
+      ]
+    },
+    {
+      "id": "drosophila-io-singularity-short-film",
+      "track": "viral",
+      "title": "\"The singularity, seen by a fly\" - 4K short film on MaleCNS geometry",
+      "commentary": "A short art film narrated from the fly's point of view, moving from its own brain to the copy people made of it to a third thing it calls the singularity. The author states plainly which parts are data and which are not: the brain and nerve cord shapes come from MaleCNS v1.0, the map of one male fly, while the sea, the spark and the third light are drawn. Nothing is simulated or run here - it is a rendering of real geometry, in the same category as the FlyWire visual-worlds piece already indexed.",
+      "first_seen": "2026-12-24",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=TXF-fCxirAU",
+          "video_id": "TXF-fCxirAU",
+          "title": "The singularity, seen by a fly | 4K short film #drosophila",
+          "author": "Drosophila (drosophila.io)",
+          "published": "23 Dec 2026",
+          "views": "155 views"
+        }
+      ]
+    },
+    {
+      "id": "vezina-fly-minecraft-pvp-judelow",
+      "track": "viral",
+      "title": "Judelow vs A Literal Fly: a fly-brain Minecraft PvP bot",
+      "commentary": "Minecraft YouTuber Vezina, with collaborator Vineally, joins a fly brain they found on GitHub to a Minecraft player, adds a memory and selects the best of thousands of fights over generations, then pits it against PvP creator Judelow over six rounds. By the video's own account their swing checker ended up giving the fly perfect-reach hits, and Vezina says about 10 percent of its decisions come from AI and the rest from the fly brain; that split is his claim, and no code or method is shown.",
+      "first_seen": "2026-12-24",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=k9JQT8mnwdM",
+          "video_id": "k9JQT8mnwdM",
+          "title": "Judelow vs A Literal Fly",
+          "author": "Vezina",
+          "author_url": "https://www.youtube.com/@Vezina0",
+          "published": "2026-12-23",
+          "views": "4,168 views",
+          "duration": "14:31"
+        }
+      ]
+    },
+    {
+      "id": "writher-flyvis-drone-reflex-report",
+      "track": "science",
+      "title": "Giving a slow AI planner a fly-visual-system reflex (FlyVis drone corridors)",
+      "commentary": "A narrated technical report in which a simulated drone steered by a slow vision or language model gets a fast collision reflex built on FlyVis, the 45,669-neuron connectome-constrained model of the fly visual system (Lappalainen et al. 2024). Per the author, collisions fell from about 3.9 to 1.3 per 30-second run and shuffling the wiring made them worse, but a 1956 Hassenstein-Reichardt motion detector did about as well, so the fly wiring is not shown to be needed. Unusually candid about failures and limits; it links a non-peer-reviewed Zenodo report, the simulator and data, and says the neural activity shown is computed while the 3D layout is illustration.",
+      "first_seen": "2026-12-24",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=nUWf6Tj-rx8",
+          "video_id": "nUWf6Tj-rx8",
+          "title": "We Gave a Slow AI the Reflexes of a Fly",
+          "author": "WritHer",
+          "author_url": "https://www.youtube.com/@WritHerAI",
+          "published": "2026-12-24",
+          "views": "1 view at discovery",
+          "duration": "3:24"
         }
       ]
     }

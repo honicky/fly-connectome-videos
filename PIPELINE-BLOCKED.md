@@ -871,3 +871,222 @@ adding `"fly's brain"` to the YouTube query list as well as the X one.
 What this run does establish is narrower and still useful: **the chip pass found a real cluster that
 launchd's own sweep missed**, so the sandbox YouTube pass is no longer the dead weight the 12-19 and
 12-20 notes concluded it was. It earns its place again once section 1's runbook change is made.
+
+## 2026-12-23 (Cowork sandbox run) - three harness facts corrected, and a LinkedIn video-detection fix
+
+### 1. `javascript_tool` now DOES support top-level `await`
+
+COLLECTING.md section 2's first gotcha ("`javascript_tool` cannot return a promise. No `async`
+wrapper") is **out of date**. The loaded tool description now states REPL semantics with top-level
+`await`, and this run used `await new Promise(r=>setTimeout(r,4000))` followed by a synchronous
+extractor in a single call, repeatedly, on both X and YouTube. It works. This collapses the old
+navigate / wait / extract three-call pattern into two calls per query.
+
+Unchanged and re-confirmed: page variables still do not survive a `navigate`, and the content filter
+still fires. Returning an object containing `location.search` produced
+`[BLOCKED: Cookie/query string data]` and discarded the result - exactly the documented trap. Select
+specific DOM facts; never include the URL in the returned payload.
+
+### 2. The `sp` double-encoding is NOT the navigate tool's fault alone
+
+12-21 found that `navigate` double-encodes `sp=CAI%3D` into `sp=CAI%253D`. The obvious fix - bypass
+the tool and set `location.href` from page JS - was tested this run and **also fails**: the chip cloud
+still reported `All` selected afterwards. So the sp route cannot be rescued from this harness by
+either path, and 12-21's recommendation stands unconditionally: **never set `sp` in the URL; click the
+chip**.
+
+### 3. The chip needs a REAL click, not `element.click()`
+
+New detail for the 12-21 chip method. Calling `.click()` on the `yt-chip-cloud-chip-renderer` from JS
+reports success and does nothing - the chip cloud stayed on `All` and the results stayed
+relevance-ordered (1y / 3y / 7mo ages). Only `find` -> `computer`/`left_click` on the chip ref
+actually applies it, after which `selected` moves to `Recently uploaded` and ages drop to 9h / 22h /
+1d / 2d. YouTube's custom element evidently ignores synthetic clicks. Anyone re-testing the chip must
+use the real click or they will wrongly conclude the chip has stopped working.
+
+### 4. LinkedIn video detection - walk UP from the video, not down from the post
+
+The 12-22 DOM note (per-post container walk via `.update-components-text` /
+`.feed-shared-update-v2__description` no longer matches) is confirmed: scoping by
+`button[aria-label^="Open control menu for post by"]` and walking up returned `found:false` for all
+three posts on query 1, i.e. no container at all, which would have been read as "no video" for every
+post. A page-wide count disproved that - 2 `<video>` elements across 3 posts.
+
+**Working method:** for each `video` / `.video-js` element, walk UP until the first ancestor whose
+subtree contains **exactly one** `button[aria-label^="Open control menu for post by"]`, and attribute
+the video to that author. It resolved at depth 4-5 with no ambiguity on both queries, and it is what
+caught Ramiro Pluss's post having video (the thing that made it includable). This is the inverse of
+the 12-16 proximity trap: walking up from *text* hits the neighbouring post, walking up from *media*
+to a uniqueness test does not.
+
+### 5. Merge-before-the-window worked again (third time)
+
+Merged 15:21Z, launchd fired 15:22:45Z and committed `d1f3583 "Publish 2026-12-23: 339 entries"`,
+which contains both of this run's clusters. Tree clean afterwards, 0 dup warnings, local==origin.
+A tighter margin than 12-13/12-22 (~90 s) because the stale prompt path cost the first command again.
+
+### 6. Inclusion-bar divergence between the two runs, for RJ
+
+launchd added `tiny-matters-connectome-upload-episode` (`XNdfxpF4UwQ`, Tiny Matters, 9h old, 15
+views, "Could we upload the human mind? The science of connectomes"). This run surfaced the same
+video in the same minute and **excluded** it under the standing "human mind-upload explainer" skip
+profile that 12-15 through 12-21 applied to Sabine Hossenfelder, World Science Festival, AVERO and
+Curiosity items. One of the two bars is wrong and only RJ can say which. Note the asymmetry is not
+about quality: Tiny Matters is a reputable podcast, but so is World Science Festival, which the
+standing profile excludes.
+
+### 7. Candidates excluded this run
+
+- **Kaspersky / Securelist "How I taught a fly to detect vishing emails"** - a Drosophila
+  connectome-based reservoir model classifying vishing emails, pushed on 12-22 by @ghostrodeo0,
+  @TweetThreatNews and @TheCyberSecHub. **All three posts are video-less**, and the underlying
+  artifact is a blog post plus an algorithm, so it is excluded per the standing video rule and the
+  "index of videos, not of posts about videos" rule. Flagged because it is the most novel *applied*
+  use of the fly connectome to appear so far, and it lands on exactly the question the 12-15 Gadila
+  note still has open. If RJ settles that question yes, this is the first thing to add.
+- `PTrYfzuL5as` (Dora Strelko) **retitled a second time**, now "I Turned The Fruit Fly Connectome Into
+  A Musical Instrument", 58K views (was "...Conntecome Into A MIDI Keyboard" at 50K on 12-22, and
+  "I Built A Fruit Fly That Makes Music" at 34K on 12-21). Still excluded on the 12-22 corrected
+  basis: the artifact is a physical 3D-printed MIDI controller, not a connectome model. Three titles
+  in three days under one video id - the 12-22 lesson about descriptions changing applies to titles
+  too.
+- Slop profile, all sub-500 views with generic hype titles: `CBHApKl9tGc` (179, a verbatim retitle of
+  the 1.5M `KOwsVDogscY`), `lLivhdK2SM4` (2), `k6WxiL3NIqI` (1), `QEli6pzdDO8` (2),
+  `N4EJXePoRcA` (BioniChaos, 5mo), `_2A7ZoULoqM` (Nobel Discoveries, 184, 1mo). `sB9QwXAt3aU`
+  (RootKash) is now 59 views, up from 44 on 12-21 - still the closest to legitimate, still under the
+  threshold, recheck if it grows.
+- Off-topic false matches worth naming so they are not re-checked: `v1rUD596X_Q` (Northernlion VOD),
+  `1GpMd1LOIqw` (Amazon Books author interview about a novel titled *Fruit Fly*), `ae_G36bu4KM`
+  (Deltarune story video), and on X the @FNF_Developers / @fortnitexancake Friday Night Funkin thread,
+  which matches on the insult "fly brain ass fans" and carries 43K likes, so it will keep topping any
+  engagement-ranked pass.
+- Standing exclusions re-confirmed: @Ronald_vanLoon (aggregator re-share), @stocktrader (uncredited
+  re-upload of the indexed strangersolemn techno post), @it_belkin (OpenElegans - C. elegans, not
+  fly), @Xan63Yuno (TapeFly on-chain NAND, crypto rule), Elaine L. (Project Reminisce - still a call
+  for collaborators with no artifact; her post credits Lyra Bubbles and the Fly Saber demos, both
+  already indexed), Chay Carter (Open Loop podcast).
+
+### 8. `f=top` + `min_faves:` - seventh day, but not quite dead
+
+`("fly brain" OR "fruit fly brain" OR connectome OR MaleCNS) min_faves:20 since:2026-12-16`, `f=top`:
+4 results, **0 new** - but unlike 12-16 through 12-22 it was not useless: it independently surfaced
+@kurtbuhler, this run's one X find, which the `f=live filter:videos` pass had already caught. So the
+honest statement is "corroborates, never originates". The recommendation to drop it from the stored
+prompt stands, but on the grounds that it is redundant with `f=live`, not that it returns nothing.
+
+### 9. Stored prompt - twelfth consecutive run, and it cost the first command again
+
+`$HOME/mnt/personal/fly-connectome-videos` still does not exist (the mount is
+`$HOME/mnt/fly-connectome-videos`), and `publish.sh pull|push` plus the `$HOME/fly-work` clone are
+still obsolete per COLLECTING.md section 6. Following step 2/5 as written would have pushed from a
+second clone and put origin ahead of the Mac's clone, which `publish-local.sh` refuses - converting
+one day into a blocked pipeline. This run again ignored them and followed the runbook.
+
+### 10. Suggested COLLECTING.md edits, accumulated and still unapplied
+
+1. Section 1: replace the innertube fallback with the chip method, and state that the chip needs a
+   real click and that `sp` must never be set in the URL (12-21, 12-22, and 3 above).
+2. Section 2: delete the "cannot return a promise" gotcha (1 above); add `"fly's brain"` and
+   `"fruit fly brain"` as search terms (12-21, 12-22); note that `f=top`/`min_faves` only
+   corroborates (8 above).
+3. Section 3: add the walk-up-from-video method for video detection (4 above).
+
+## 2026-12-24 (Cowork sandbox run) - chip method earns its keep, and an inclusion-bar question answered from the data
+
+### 1. The YouTube chip method found material launchd's own sweep had not
+
+Four of the eight runbook queries were run with the 12-21 "Recently uploaded" chip method
+(`fly connectome`, `fruit fly brain simulation`, `flywire connectome`, `MaleCNS fly brain`), plus
+`fruit fly brain video game`. Third confirmation that the chip works: ages ranged from **8 minutes**
+to 22 hours, where every pre-12-21 sandbox method returned only months-old material. Both of this
+run's YouTube finds came from it, and `f9WxXJ2Bw5A` was 8 minutes old when first seen - the freshest
+item this index has ever caught. The chip still needs a REAL click (`find` -> `computer.left_click`
+on the `tab "Recently uploaded"` ref); `sp` must still never be set in a URL. **COLLECTING.md
+section 1 should finally be updated to the chip method** - this is the fourth run recommending it.
+
+### 2. The explainer inclusion bar: settled from the index's own contents, not by a new rule
+
+The 12-23 note left open which of two bars is right, after launchd included
+`tiny-matters-connectome-upload-episode` while the sandbox run excluded the same video under the
+standing human-mind-upload-explainer profile. This run checked the index itself rather than guessing:
+**24 science-track clusters are explainer-type**, and they include
+`first-animal-brain-uploaded-explainer` (which "asks whether a human brain could be treated the same
+way") and `theresanaiforthat-first-brain-uploaded`. The index's actual bar is therefore the inclusive
+one, and the sandbox runs' standing exclusion profile has been the stricter outlier since 12-15.
+Acted on accordingly: @CosmosEuropa was INCLUDED as a science explainer. Note this resolves the
+*fly-specific* explainer case only - items excluded for being about the **human or mouse** connectome
+(Sabine Hossenfelder, World Science Festival, AVERO, Curiosity, and today's `AP2qYz8aXoo`,
+Daniel A. Gutierrez and Bill Carrington) were excluded as OFF TOPIC, which is a different and still
+correct reason. RJ may still want to overrule this.
+
+### 3. New this run (4 clusters)
+
+- `cosmoseuropa-flywire-proofreading-explainer` (science, `x:2136069384716349681`, today, 4 likes /
+  374 views) - explainer on how the FlyWire map was traced and proofread. His figures: 139,255
+  neurons, 50M+ connections, ~33 person-years of proofreading against an estimated ~50,000 without
+  the AI tracing. Included per 2 above.
+- `britto-fly-brain-app-opus-audio` (viral, `x:2135814642936995935`, 23 Dec, 13 views) - Shawn
+  Britto's own fly brain app upgraded with Opus 5.6 and set to a Kanye track. Very low engagement,
+  but it is HIS OWN artifact and a continuing project ("my old fly brain app"), which is what
+  separates it from the aggregator/re-upload exclusions; the slop profile's view threshold has never
+  been a standalone bar. He states no neuron count or data source, and the commentary says so.
+- `codingwalaxd-cpp-fly-swatter` (viral, `youtube f9WxXJ2Bw5A`, today, 9.13K-subscriber channel) -
+  own C++ implementation of neurons and eyes over the published male wiring (his figure: 166,700
+  neurons, credited to Janelia/Cambridge/Google), then swatter swings to find which it escapes. The
+  escape result is his own experiment, not a published finding; commentary states that.
+- `drosophila-io-singularity-short-film` (viral, `youtube TXF-fCxirAU`, 23 Dec, 155 views) - 4K art
+  short film from the fly's point of view. Included on the `mindseed-flywire-visual-worlds`
+  precedent: real geometry, honestly labelled. The author states exactly which parts are MaleCNS
+  v1.0 data and which are drawn, which is better disclosure than most entries in the index.
+
+### 4. FOR RJ - three judgement calls
+
+- **`TAeX9j0r8As`** "I PLAYED CHESS AGAINST A FRUIT FLY, AGAIN!" (The vita_saiyan, 159 subs, 19 Dec,
+  912 views) - EXCLUDED, but not on the slop profile: it clears the view threshold and the channel
+  has a prior video on the topic. It was excluded because **the description is empty** - no engine
+  named, no data source, no connectome reference anywhere - so there is no verifiable basis on which
+  to write commentary, and asserting a connectome link would be inventing one. It may well be the
+  already-indexed Fruit Fly Labs browser chess fly, in which case it belongs as a reaction cluster
+  alongside `gothamchess-plays-the-fly`. Worth 30 seconds of RJ's time to check.
+- **Kaspersky vishing detector - the author has now posted it himself.** Roman Dedenok (Spam Analysis
+  Expert at Kaspersky Lab) posted "How I taught a fly to detect vishing emails" to LinkedIn 15h ago.
+  The 12-23 note flagged this when it was only being pushed by three third-party X accounts; it is
+  now first-party. **Still video-less**, so still excluded under the standing video rule. This is the
+  third consecutive run flagging it and it remains the strongest case for the 12-15 Gadila question.
+- **`CBHApKl9tGc` (DaVarietyFilms) is now 812 views**, up from 179 on 12-23, so it has crossed the
+  sub-500 slop threshold. It stays excluded because the actual reason was always that it is a
+  **verbatim retitled re-upload** of the 1.5M `KOwsVDogscY`, not its view count. Recording this so a
+  future run does not let it through on the numbers alone.
+
+### 5. Platform notes
+
+- **X via Chrome OK** (logged in). Query 1 (`"fly brain" OR connectome filter:videos`, `f=live`): 5
+  posts, 2 kept. Query 2 (`"fly connectome" OR MaleCNS`, `f=live`): 7 posts, only ONE with video
+  (Britto, already caught by query 1); the rest were the Kaspersky cluster, @BryceWeiner's
+  video-less crypto-trading claim and two one-line comments. Query 3 (the 12-21 additive
+  `"fly's brain" OR "fruit fly brain"` fix): 5 posts, all standing exclusions. `f=top`/`min_faves`
+  was NOT run this time - eight days of "corroborates, never originates" is enough, and query 1
+  found both X items on its own.
+- **EXCLUDED on X**: @ThasanTaha (20 views, emoji summary of the AI-agents-edit-a-connectome preprint,
+  credits nobody - DailyAIObserver/frontpostglobal precedent). Worth knowing that **the underlying
+  work keeps resurfacing across platforms** (siavash shirzadeh's preprint, 12-18 LinkedIn, video-less;
+  now this X summary, video present but not the author's). If the author ever posts it with video it
+  is a clear include.
+- **LinkedIn via Chrome OK.** Query 1: 6 posts, 2 videos, both Ramiro Plüss (indexed yesterday).
+  Query 2: 6 posts, 8 video elements across 4 authors - Gutierrez (human diffusion MRI, 1,065
+  subjects, off topic), Elaine L. (still a call for collaborators; her video is the already-indexed
+  Fly Saber demo), Chay Carter (Open Loop podcast, standing exclusion), Plüss. 0 kept.
+  The 12-23 walk-up-from-video method worked first time on both queries.
+- **`fetch_media.py` NOT run** (x.com/youtube.com off the egress allowlist here); media.json left
+  untouched so the launchd run resolves the 2 new X posts properly instead of caching failures.
+- **No git write commands in the mount** - deletion is still blocked (`rm` -> Operation not
+  permitted), so a commit would leave undeletable `.git/*.lock` files and break launchd. Read-only
+  git only.
+
+### 6. Stored prompt - thirteenth consecutive run
+
+`$HOME/mnt/personal/fly-connectome-videos` still does not exist and cost the first command again;
+`publish.sh pull|push` and the `$HOME/fly-work` clone are still obsolete per COLLECTING.md section 6.
+Following step 2/5 as written would push from a second clone, put origin ahead of the Mac's clone and
+make `publish-local.sh` refuse to publish. The prompt also still names the browser pane for X and
+LinkedIn (both need Chrome) and still instructs ranking by `min_faves:` (dead for eight days).
