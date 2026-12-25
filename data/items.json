@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:21:03+00:00",
+  "updated": "2026-12-25T15:24:27+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -3187,6 +3187,14 @@
           "published": "2026-09-11",
           "views": "15,350 views",
           "likes": "131 likes"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/slvDev/status/2098664783763411113",
+          "author": "@slvDev",
+          "text": "What were you doing yesterday? I'm teaching Fly to play ping-pong. How crazy is that? lol",
+          "published": "2026-09-12",
+          "likes": "21 likes"
         }
       ]
     },
@@ -5500,6 +5508,28 @@
           "author_title": "ML Research @ MIT Critical Data",
           "published": "10 Dec 2026",
           "text": "What if you rebuilt a brain model on another fly's wiring, and it stopped working? In our preprint we took the fly's internal compass, the circuit that tells it which way it's facing, and swapped its wiring between reconstructions."
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=-9kOOkTFG2M",
+          "video_id": "-9kOOkTFG2M",
+          "title": "Predictable Drift  The Map, The Territory, and NeuroOS Part 1",
+          "author": "MD Ali Ashraf Yad",
+          "author_url": "https://www.youtube.com/@MDAliAshrafYad-o6x",
+          "published": "2026-12-18",
+          "views": "3 views at discovery",
+          "duration": "5:55"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=AiOk5tTnWr4",
+          "video_id": "AiOk5tTnWr4",
+          "title": "NeuroOS  Testing the Limits of Connectome Models Part 3",
+          "author": "MD Ali Ashraf Yad",
+          "author_url": "https://www.youtube.com/@MDAliAshrafYad-o6x",
+          "published": "2026-12-18",
+          "views": "6 views at discovery",
+          "duration": "5:11"
         }
       ]
     },
@@ -7546,6 +7576,59 @@
           "published": "2026-12-24",
           "views": "1 view at discovery",
           "duration": "3:24"
+        }
+      ]
+    },
+    {
+      "id": "slvdev-esp32-connectome-spider",
+      "track": "viral",
+      "title": "Part of the fly connectome running untrained on an ESP32-S3",
+      "commentary": "Slava S. (@slvDev) loads part of the MaleCNS connectome onto an ESP32-S3 microcontroller with no training at all; by his count 48,311 neurons and 9.46 million connections fit and run fully on the chip, and the clip pits it against a spider. This is the escape subgraph from his open-source esp32-ai project that Fit & Predict later reused for a virtual-body build (fit-predict-esp32-escape). The post gives sizes, not measured response times or escape rates.",
+      "first_seen": "2026-12-25",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/slvDev/status/2102393534498177193",
+          "author": "@slvDev",
+          "text": "everyone is training fruit flies to do some crazy stuff, but what if we don't train one at all and put part of its connectome on an ESP32-S3... lets try here is what I was able to fit on it: - 48,311 neurons - 9.46M connections no training, and it runs fully on the chip",
+          "published": "2026-09-22",
+          "likes": "38 likes"
+        }
+      ]
+    },
+    {
+      "id": "slvdev-fly-atlas-3d",
+      "track": "science",
+      "title": "FLY ATLAS: a 3D browser view of the MaleCNS neurons",
+      "commentary": "A browser viewer Slava S. built to look inside the MaleCNS data before running his own fly-brain experiments: by his description 139,662 neurons drawn at their real cell-body positions, where clicking a neuron shows its strongest incoming connections and brain regions can be switched on and off. It is an exploration tool for the wiring, not a simulation of it.",
+      "first_seen": "2026-12-25",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/slvDev/status/2098506303064674742",
+          "author": "@slvDev",
+          "text": "everyone is training fly brains to do different things. i wanted to look inside before starting my own experiments, so here is FLY ATLAS: 139,662 neurons in 3D from the MaleCNS dataset. click a neuron to see its strongest incoming connections, switch regions on/off, zoom in, look around. dots are actual cell-body positions, lines show connections",
+          "published": "2026-09-11",
+          "views": "19,784 views",
+          "likes": "115 likes"
+        }
+      ]
+    },
+    {
+      "id": "slvdev-fly-labyrinth-learning",
+      "track": "viral",
+      "title": "A fly model learning a tilting ball-labyrinth",
+      "commentary": "Slava S. shows the learning episodes rather than just the finished behaviour: a fly model holds a joystick and tilts a tabletop labyrinth to roll a ball into the hole. He describes it as 166,700 neurons, the MaleCNS count, feeding a trained joystick controller, so as in his ping-pong clip what improves across episodes is the trained controller on top of fixed wiring, not the connectome itself.",
+      "first_seen": "2026-12-25",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/slvDev/status/2098739865508626644",
+          "author": "@slvDev",
+          "text": "fly brain results are cool but how did it learn? I tried to show learning episodes in this simple game: a fly holds a joystick and tilts a platform to roll a ball into the hole. like those old tabletop labyrinth toys. 166,700 neurons feeding a trained joystick controller.",
+          "published": "2026-09-12",
+          "views": "2,803 views",
+          "likes": "32 likes"
         }
       ]
     }

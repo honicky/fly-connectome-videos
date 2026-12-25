@@ -1090,3 +1090,116 @@ correct reason. RJ may still want to overrule this.
 Following step 2/5 as written would push from a second clone, put origin ahead of the Mac's clone and
 make `publish-local.sh` refuse to publish. The prompt also still names the browser pane for X and
 LinkedIn (both need Chrome) and still instructs ranking by `min_faves:` (dead for eight days).
+
+---
+
+## 2026-12-25 (Cowork sandbox run)
+
+Nothing new on any platform: 0 new clusters, 0 new platform copies. `data/items.json` untouched,
+tree byte-identical to HEAD `e05214a`, 345 clusters / 446 posts. Collection finished 15:10Z, well
+before the launchd window, so no race and nothing stranded.
+
+### 1. A real artifact this index is missing - ESP32-S3 fly brain
+
+`ziyouzhixu` x:2136328331759140951 (today 05:09, video, Chinese) describes an **ESP32-S3
+microcontroller (~¥30-40, no GPU, offline) running part of the MaleCNS connectome to dodge spiders**,
+and the same board separately running a 28.9M-parameter LLM at ~9.9 tok/s after 4-bit quantization
+(14.9 MB) using Gemma-3n-style layered lookup across flash/PSRAM/SRAM.
+
+EXCLUDED as a post: the text says "the author pulled off a particularly sneaky three-tier staggered
+scheduling trick" and quotes a README, so this is a third-party explainer, not the builder - the
+DailyAIObserver / frontpostglobal / ThasanTaha precedent.
+
+**But the underlying build is squarely in scope and is not in the index.** The post links
+`github.com/slvDev/esp32-ai...` (truncated in the DOM, two t.co links:
+`https://t.co/NEtVrJFRDP`, `https://t.co/7cwK4oFNmF`). Same shape as the 12-19 frontpostglobal note:
+an aggregator pointing at work worth chasing. **Suggested for RJ or a future run: resolve the slvDev
+repo and look for the author's own video.** Connectome-on-a-microcontroller would be a first for
+this index.
+
+### 2. Highest-engagement exclusion so far - useful precedent datapoint
+
+`Kaos_Vs_Control` x:2136251662100787663 (today 00:04, video, **1,294 likes**) - "An AI drew every
+cell in a fly's brain. Then people fixed its mistakes 3 million times", linking codex.flywire.ai.
+190 characters, credits nobody, no artifact of its own, and it retells the same FlyWire proofreading
+story already indexed as `cosmoseuropa-flywire-proofreading-explainer` (12-24). The account is a
+general political-humour account ("Devin Nunes' Cattle Dog").
+
+EXCLUDED per the aggregator rule. Worth recording because **it is roughly 25x the engagement of
+anything the index has accepted recently** and the rule held anyway - consistent with 12-16 excluding
+@codewithimanshu at 45 likes. Engagement is not evidence of an artifact.
+
+### 3. Possible lead - research behind an indexed film
+
+`pokingneurons` x:2136396631151100321 (today 09:40, **no video**) - "The work in the film. Fly wiring
+`richardjeevash.com/research-fly-whole-brain-nulls.html`". Video-less so excluded by the standing
+rule, but "the film" plausibly refers to `drosophila-io-singularity-short-film` (indexed 12-24) and
+a whole-brain-nulls page would be the methods behind it. **Worth 60 seconds of RJ's time** - if it is
+the same project it is a same-artifact platform copy under section 4, not a new cluster.
+
+### 4. The slop stream has thickened - four channels in three days
+
+New this run, all excluded on the standing profile, all with sensational titles and no specific
+verifiable claim:
+
+- `QEli6pzdDO8` "They Made a Fly's Brain Play DOOM - But It Isn't Alive" (The Infographics
+  **Information** - a channel imitating The Infographics Show, whose real `iVV3K4Kckdc` is indexed),
+  2 views, 4d
+- `k6WxiL3NIqI` "We Mapped a Fly's Brain. Can We Predict What It Does?" (Amazing Scientific Papers),
+  1 view, 3d
+- `5OzEPIOb3jk` "Scientists Copied a Fly's Brain. It Walked. Is Your World Next?" (Scientifically
+  Suspicious), 9 views, 3h
+- `sB9QwXAt3aU` (RootKash) rechecked per the 12-21 note's "recheck if the channel grows": 44 -> 60
+  views in four days is not growth. Stays excluded.
+
+Note the imitation pattern specifically: a slop channel named to be mistaken for an indexed
+legitimate one. A future run matching on channel name alone could be fooled.
+
+### 5. Two standing exclusions moved again
+
+- **`PTrYfzuL5as` (Dora Strelko) retitled a THIRD time** - now "I Turned The Fruit Fly Connectome
+  Into A Musical Instrument", 66K views (was 58K on 12-23, 50K on 12-22). Stays excluded on the
+  12-22 corrected basis: the artifact is a physical 3D-printed MIDI controller, not a connectome
+  simulation. Three titles under one id in four days.
+- **`CBHApKl9tGc` (DaVarietyFilms) now 839 views** (812 on 12-24, 179 on 12-23). Stays excluded -
+  the reason was always that it is a verbatim retitled re-upload of the 1.5M `KOwsVDogscY`, never
+  its view count.
+
+### 6. Method notes
+
+- **YouTube "Recently uploaded" chip: third consecutive confirmation.** Three queries
+  (`fly connectome`, `fruit fly brain simulation`, `fruit fly brain video game`) returned ages
+  3h/1d/2d/3d/4d/5d/6d/7d. The chip needs a real `computer` click on the `tab "Recently uploaded"`
+  ref from `find`; `sp` must never be set in the URL (navigate double-encodes it). HONEST LIMIT:
+  only 3 of the 8 runbook queries were run, so no recall conclusion should be drawn from this run.
+- **`javascript_tool` top-level await confirmed working again** (12-23 finding); the wait+extract
+  pattern is one call. COLLECTING.md section 2's "cannot return a promise" gotcha is still out of
+  date and should be removed.
+- **X string cap:** returning post text at 400 chars/field hits the harness's 1,000-char-per-string
+  truncation and discards the tail. Slice text to ~80-105 chars for listing passes and fetch full
+  text only for the one or two candidates worth it.
+- X: query 1 (`"fly brain" OR connectome filter:videos`, f=live) 5 posts; query 2
+  (`"fly connectome" OR MaleCNS`, f=live) 8 posts, only ONE with video; query 3 (the 12-21 additive
+  `"fly's brain" OR "fruit fly brain"` fix) 5 posts. `f=top`/`min_faves` NOT run - nine days of
+  "corroborates, never originates".
+- LinkedIn: 6 posts per query over both runbook queries. Only Ramiro Plüss had video (indexed
+  12-23); the 12-23 walk-up-from-video method worked first time. Query 2 was entirely human/mouse
+  imaging (Bill Carrington mouse BICCN, Gutierrez human dMRI, Colleen Cardiet myelin, Jaedong Hwang
+  EEG-to-fMRI) plus Chay Carter's podcast - **query 2 returned no fly artifact at all this run.**
+- `fetch_media.py` NOT run (no new posts). **No git write commands in the mount** - deletion is
+  still blocked (`rm` -> Operation not permitted), so a commit would leave undeletable
+  `.git/*.lock` files and break launchd. Read-only git only.
+
+### 7. Stored prompt - fourteenth consecutive run
+
+`$HOME/mnt/personal/fly-connectome-videos` still does not exist and cost the first command again
+(the mount is `$HOME/mnt/fly-connectome-videos`). `publish.sh pull|push` and the `$HOME/fly-work`
+clone are still obsolete per COLLECTING.md section 6; following step 2/5 as written would push from
+a second clone, put origin ahead of the Mac's clone and make `publish-local.sh` refuse to publish.
+The prompt also still names the browser pane for YouTube (the pane is low-recall; Chrome + the chip
+is the working route) and still instructs ranking by `min_faves:`.
+
+**Not redundant any more.** The 12-07..12-10 "recommend deleting this task" advice is superseded:
+since 12-11 this run has contributed clusters launchd never surfaced on 12-11, 12-12, 12-13, 12-16,
+12-17, 12-22 and 12-23, and launchd's yt_search.py covers YouTube while this run covers X and
+LinkedIn. Today it contributed nothing because there was nothing to contribute.
