@@ -1203,3 +1203,118 @@ is the working route) and still instructs ranking by `min_faves:`.
 since 12-11 this run has contributed clusters launchd never surfaced on 12-11, 12-12, 12-13, 12-16,
 12-17, 12-22 and 12-23, and launchd's yt_search.py covers YouTube while this run covers X and
 LinkedIn. Today it contributed nothing because there was nothing to contribute.
+
+### 2026-12-25 addendum - section 1 lead RESOLVED the same day by launchd
+
+launchd fired 15:24:47Z, committed `e575cb5` "Publish 2026-12-25: 348 entries", pushed,
+local==origin==`e575cb5`, tree clean, 0 duplicate ids/urls, no new `.git/*.lock`. It picked up this
+run's note in the same commit. 345 -> 348 clusters / 446 -> 452 posts.
+
+**All three clusters it added are @slvDev - the builder this run's section 1 said to go and find.**
+
+- `slvdev-esp32-connectome-spider` (x:2102393534498177193) - "Part of the fly connectome running
+  untrained on an ESP32-S3", his count 48,311 neurons / 9.46M connections, the escape subgraph from
+  his open-source `esp32-ai` project. **This is the exact artifact the `ziyouzhixu` explainer was
+  describing**, so the lead is closed - a future run should NOT spend calls resolving the slvDev repo.
+- `slvdev-fly-atlas-3d` (x:2098506303064674742) - FLY ATLAS browser viewer, 139,662 neurons.
+- `slvdev-fly-labyrinth-learning` (x:2098739865508626644) - fly model tilting a ball labyrinth.
+
+Note these are May/June-2026 status ids, i.e. **back-fill of an author's older work**, not
+same-window posts - the same pattern as the 12-20 September X back-fill. A `f=live` pass with a
+recency bound structurally cannot reach them, which is why this run's three X queries did not.
+
+**`ziyouzhixu` x:2136328331759140951 stays EXCLUDED** and should not be revisited as a platform copy
+now that the first-party post is indexed: it is an uncredited third-party explainer of
+`slvdev-esp32-connectome-spider`, which is the 12-21 `stocktrader` disposition exactly (skip, do not
+add as a platform copy). Recording the disposition so a later run does not relitigate it.
+
+The index already contained `fit-predict-esp32-escape`, a virtual-body build reusing slvDev's escape
+subgraph, so the ESP32 family was partly indexed before today - this run's section 1 claim that
+"connectome-on-a-microcontroller would be a first for this index" was **wrong on that point**; what
+was genuinely missing was slvDev's own first-party post, and that is what launchd added.
+
+## 2026-12-26 (Cowork sandbox run)
+
+Collected all three platforms before the launchd window and merged **2 new clusters + 1
+platform copy** (348 -> 350 clusters, 452 -> 455 posts); unit tests 14/14 OK, build.py 0 dup
+warnings, 0 duplicate cluster ids / urls, `os.replace` atomic writes.
+
+**New:** `webxos-drosophila-navier-strokes` (viral, x:2136722384841527315, today, 324 views) -
+an itch.io "dual-panel instrument" the author says lets "a living fruit-fly connectome conduct
+a real-time Navier-Stokes field". First-party ("I made this"), but the post names no neuron
+count, no connectome release and no code, so commentary states the connectome's role is his
+characterisation rather than anything the piece demonstrates.
+`vita-saiyan-chess-vs-fly-again` - see the judgement call below.
+
+**New platform copy:** `core-memory-andregg-eon-interview` += x:2136832074438824172
+(@ashleevance, today, 3,154 views). Verified rather than assumed to be the same artifact: the
+post's own timestamp list contains "00:22:34 Mapping a Fruit Fly's Brain" and "00:46:46 Did Eon
+Upload a Fly?", matching the indexed YouTube episode erX-7wXPHj4. first_seen and commentary
+untouched.
+
+**JUDGEMENT CALL FOR RJ (a) - vita_saiyan, included on a thin basis.** `TAeX9j0r8As` "I PLAYED
+CHESS AGAINST A FRUIT FLY, AGAIN!" (The vita_saiyan, 159 subs, 913 views, 12 likes, 19 Dec,
+2:21). It clears every numeric filter (>500 views) and the channel has a prior video on the same
+topic, so it is not the slop profile. But the video page has NO description at all - only
+YouTube's auto-generated Ask/Quizzes/Music scaffolding - so the opponent engine is never
+identified and nothing about a connectome is asserted by the creator. It was INCLUDED because
+this index already carries playthroughs of someone else's fly chess bot as their own clusters
+(gothamchess-plays-the-fly, gothamchess-martin-vs-fly) and section 4 keeps distinct creators
+separate, and the commentary says plainly that the connectome link rests on the title and the
+timing rather than on anything stated. If RJ's bar is "the creator must identify the artifact",
+this one should come out.
+
+**JUDGEMENT CALL FOR RJ (b) - TensorTantrum, excluded on a thin basis.** `x:2136672774617976919`
+(@TensorTantrum / AstralTrash, today, video, 17 views): "Fruit fly brain simulation +
+chromatophor simulation + 3 video signals =". First-party and not slop, crypto or an aggregator
+repost - it looks like a genuine small visual experiment, part of a series (the preceding status
+2136672505116921866 is also video). EXCLUDED because the post establishes no connectome basis at
+all: "fruit fly brain simulation" names no substrate, no neuron count, no source and no code, and
+17 views gives nothing to corroborate it with. Note the asymmetry with (a): vita_saiyan is in on
+genre precedent while this is out on substrate, and both turn on what the creator failed to say.
+
+**Standing exclusions re-confirmed this run.** X: Ronald_vanLoon 2136827140830085596 (third
+ZentrixHQ re-share, aggregator rule), Kaos_Vs_Control 2136251662100787663 and CosmosEuropa
+2136069384716349681 (already dispositioned 12-25), EMPEROR158519 TapeOut (crypto rule). Query 2
+("fly connectome" OR MaleCNS) has turned almost entirely crypto: 3 of its 4 posts were the
+BryceWeiner-led "fruit fly brain wired into a market-making system" token push (chadpatrick,
+HappyNappyCakes, plus Larpcheckbot's narrative-check bot replying to it), all video-less.
+YouTube: CBHApKl9tGc (DaVarietyFilms re-upload of KOwsVDogscY) now 843 views, still excluded on
+substance not views; QEli6pzdDO8 (The Infographics Information, the channel imitating the
+indexed-legitimate The Infographics Show) 3 views; sB9QwXAt3aU (RootKash) rechecked per the
+12-21 note for a third time - 44 -> 60 -> 59 views, so still no growth; PTrYfzuL5as (Dora
+Strelko) now 68K, unchanged title this time, stays excluded on the 12-22 corrected basis.
+
+**Method: nothing newly broken.** The "Recently uploaded" chip worked on all three queries run
+(fourth consecutive run) and returned 1d-8d uploads. The 12-21 rules still hold: never set `sp`
+in the URL, and the chip needs a REAL click (`find` -> `computer` left_click). `javascript_tool`
+top-level await confirmed again. One new harness nit: `#info-container`/`h1` can be undefined
+early on a watch page, so a naive `e.innerText.replace()` helper throws - guard with
+`e && (e.innerText || e.textContent)`. LinkedIn's per-post container walk works when scoped to
+`button[aria-label^="Open control menu for post by"]`, and the 12-23 walk-up-from-video method
+again resolved owners cleanly at depth 4. Copy-link-to-post was not needed: 0 LinkedIn items kept.
+
+**LinkedIn: 0 kept.** 6 posts per query over both runbook queries. Query 1 had exactly ONE video
+on the whole page and it was Ramiro Pluss (indexed 12-23); the rest were false matches on
+"fly"/"connections" (Benedikt Kubatzki aviation, Rizel Scarlett voice-AI Diner Dash) or the
+video-less Marija Ilic MaleCNS summary. Query 2 had 2 videos: Pluss again and Daniel A.
+Gutierrez, whose post is human prefrontal-cortex diffusion MRI averaged over 1,065 people - off
+topic, same disposition as 12-25. Bill Carrington (mouse), Colleen Cardiet (myelin), Hamid
+Karimi-Rouzbahani and Calvin Howard were video-less and/or off topic.
+
+**HONEST LIMIT:** only 3 of the 8 runbook YouTube queries were run (fly connectome, fruit fly
+brain simulation, fruit fly brain video game), so no recall conclusion should be drawn from this
+run's YouTube numbers. `f=top`/`min_faves` was not run at all - tenth day of "corroborates, never
+originates".
+
+**Stored Cowork prompt still stale, fifteenth consecutive run.** `$HOME/mnt/personal/fly-connectome-videos`
+does not exist (the mount is `$HOME/mnt/fly-connectome-videos`), so the prompt's step-1 `cat` of
+the runbook failed as this run's first command again; `publish.sh pull|push` and the
+`$HOME/fly-work` clone remain obsolete per COLLECTING.md section 6 and were not used - following
+step 2/5 as written would push from a second clone and put origin ahead of the Mac's clone, which
+publish-local.sh refuses. Did NOT run `tools/fetch_media.py` (x.com off the egress allowlist here;
+leaving media.json untouched lets launchd's own publish-local.sh resolve the new X post). Did NOT
+run git write commands in the mount: file deletion is still blocked (`rm` -> Operation not
+permitted), so a commit would leave undeletable `.git/*.lock` files and break launchd; read-only
+git only. Pre-existing stale `.git/objects/maintenance.lock` dated 2026-11-22 still there, still
+harmless, only RJ can remove it.

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T15:24:27+00:00",
+  "updated": "2026-12-26T15:23:01+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -5694,6 +5694,17 @@
           "published": "2026-12-11",
           "views": "3,481 views",
           "duration": "19:46"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=FbTbJ0u1RbA",
+          "video_id": "FbTbJ0u1RbA",
+          "title": "Тепер інтернет мучить мозок мухи...",
+          "author": "Інфографічне шоу",
+          "author_url": "https://www.youtube.com/@TheInfographicsShow_uk",
+          "published": "2026-12-10",
+          "views": "768 views",
+          "duration": "18:13"
         }
       ]
     },
@@ -7426,6 +7437,13 @@
           "published": "1 hour ago",
           "views": "53 views",
           "duration": "2:11:04"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/ashleevance/status/2136832074438824172",
+          "author": "@ashleevance",
+          "text": "Will we soon upload human minds? Should we soon upload minds? @michaelandregg has no doubts. his startup @eonsys is chasing after mind uploading as fast as it can. Michael came on the @corememory podcast for a two-hour chat that gets weird and then weirder. Enjoy! Timestamps ... 00:22:34 Mapping a Fruit Fly's Brain ... 00:46:46 Did Eon Upload a Fly?",
+          "published": "26 Dec 2026"
         }
       ]
     },
@@ -7629,6 +7647,82 @@
           "published": "2026-09-12",
           "views": "2,803 views",
           "likes": "32 likes"
+        }
+      ]
+    },
+    {
+      "id": "webxos-drosophila-navier-strokes",
+      "track": "viral",
+      "title": "Drosophila does Navier-Strokes: a fly connectome panel driving a fluid field",
+      "commentary": "An interactive itch.io piece by webXOS pairing a fly-connectome panel with a real-time Navier-Stokes fluid field, which he describes as letting “a living fruit-fly connectome conduct” the field. The post names no neuron count, no connectome release and no code, so the connectome's role here is his characterisation rather than something the piece demonstrates; he says he built it some months ago during the fruit-fly wave.",
+      "first_seen": "2026-12-26",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/webxos/status/2136722384841527315",
+          "author": "@webxos",
+          "text": "Drosophila does Navier-Strokes: a dual-panel instrument that lets a living fruit-fly connectome conduct a real-time Navier-Stokes field. webxos.itch.io/drosophila-navier-strokes (I made this a few months back during the \"fruit fly\" wave to prove that anthropic wasn't that slick)",
+          "published": "26 Dec 2026"
+        }
+      ]
+    },
+    {
+      "id": "vita-saiyan-chess-vs-fly-again",
+      "track": "viral",
+      "title": "The vita_saiyan plays chess against the fruit fly, again",
+      "commentary": "A second short video of this creator playing a game of chess against “a fruit fly”, following an earlier video on the same channel. The video page carries no description, so which engine or connectome-derived bot he is playing is not identified and no neuron count or method is claimed; the link to the fly-connectome chess work indexed here rests on the title and the timing rather than on anything the creator states.",
+      "first_seen": "2026-12-26",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=TAeX9j0r8As",
+          "video_id": "TAeX9j0r8As",
+          "title": "I PLAYED CHESS AGAINST A FRUIT FLY, AGAIN!",
+          "author": "The vita_saiyan",
+          "author_url": "https://www.youtube.com/@vita_saiyan",
+          "published": "19 Dec 2026",
+          "views": "913 views",
+          "duration": "2:21"
+        }
+      ]
+    },
+    {
+      "id": "rafdy-fpv-manc-haltere-drone",
+      "track": "viral",
+      "title": "Flying a virtual drone on fruit-fly haltere-to-wing wiring from the MANC connectome",
+      "commentary": "A Korean FPV channel cuts 1,419 neurons and about 34,000 connections, from haltere sensory neurons to wing-steering motor neurons, out of the male nerve cord connectome (MANC) and drops them into a simulated drone's attitude controller, retraining only 33 gain parameters and leaving the wiring as mapped. On 12 harder held-out scenarios the creator reports mean wobble of 8.5° for the fly wiring against 5.9° for PID and 6.4° for an RL controller, with no crashes; by the creator's own numbers PID still wins and the fly circuit is pushed around more by gusts.",
+      "first_seen": "2026-12-26",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=RVd9Zen9EtM",
+          "video_id": "RVd9Zen9EtM",
+          "title": "진화가 짠 초파리 배선으로 드론을 날려 봤습니다 | 랍디의 FPV 주말 실험실",
+          "author": "Rafdy FPV",
+          "author_url": "https://www.youtube.com/@RafdyFPV",
+          "published": "2026-12-26",
+          "views": "155 views",
+          "duration": "9:23"
+        }
+      ]
+    },
+    {
+      "id": "desarmando-la-maquina-mosca-copiada",
+      "track": "science",
+      "title": "Desarmando la Máquina: what the copied fly brain does and does not do",
+      "commentary": "An 18-minute Spanish-language explainer that separates what the male fruit fly connectome contributes to the viral fly builds (DOOM, Bitcoin trading, parking a car) from what their programmers wrote. Its central example is that, according to the video, the DOOM builder himself reported the fly played better with the screen blanked; it concludes that nothing published shows the copy feels anything.",
+      "first_seen": "2026-12-26",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=YCkK8YrU0V0",
+          "video_id": "YCkK8YrU0V0",
+          "title": "Le Copiaron el CEREBRO a una MOSCA y Ahora NO la Dejan en PAZ",
+          "author": "Desarmando la Máquina",
+          "author_url": "https://www.youtube.com/@DesarmandoLaMaquinaYT",
+          "published": "2026-12-23",
+          "views": "4,756 views",
+          "duration": "18:13"
         }
       ]
     }
