@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T15:23:01+00:00",
+  "updated": "2026-12-27T15:59:23+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -7723,6 +7723,224 @@
           "published": "2026-12-23",
           "views": "4,756 views",
           "duration": "18:13"
+        }
+      ]
+    },
+    {
+      "id": "rafdy-fpv-wiring-vs-random-drone",
+      "track": "viral",
+      "title": "Real fly haltere wiring vs shuffled and random networks: which learns drone flight faster?",
+      "commentary": "A follow-up to the channel's haltere-drone video that races four controllers with matched neuron counts, connection counts and 33 trainable gains: the real MANC haltere-to-wing wiring (1,419 neurons, 33,949 connections), the same wiring shuffled, a random network and a layered feed-forward net, five fresh runs each. By the creator's account the real, shuffled and random wiring all finish near 6° of wobble and only the layered net lags; the real wiring cleared the pre-set 'faster' bar in just two of eight settings, and most of its roughly two-fold edge came from a better starting point rather than faster learning.",
+      "first_seen": "2026-12-27",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QI7vO-xP4cA",
+          "video_id": "QI7vO-xP4cA",
+          "title": "수억 년 진화한 초파리 신경, 무작위 신경망과 드론 학습 대결하면? | 랍디의 FPV 주말 실험실",
+          "author": "Rafdy FPV",
+          "author_url": "https://www.youtube.com/@RafdyFPV",
+          "published": "2026-12-27",
+          "views": "61 views",
+          "duration": "7:02"
+        }
+      ]
+    },
+    {
+      "id": "brainy-fly-eurusd",
+      "track": "viral",
+      "title": "brainy-fly: two published fly brain models in a browser 3D fly, then on a EURUSD chart",
+      "commentary": "Ciprian Mandache wires two published models, flyvis for the eye and the Shiu et al. whole-brain simulation on FlyWire's 139,000-cell wiring, to a 3D fly body that runs in the browser, then sets it against 100 coin-flip traders on a EURUSD chart. He says he cut four groups of connections to stop the simulated brain seizing up, and states that the trading result is chance on a one-month, pretend-money backtest; the code is on GitHub.",
+      "first_seen": "2026-12-27",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=0KGDwQEwtXE",
+          "video_id": "0KGDwQEwtXE",
+          "title": "I plugged two fruit fly brain models into a 3D fly, then let it trade EURUSD | brainy-fly",
+          "author": "Ciprian Mandache",
+          "author_url": "https://www.youtube.com/@psyb0t0010",
+          "published": "2026-12-26",
+          "views": "5 views",
+          "duration": "8:20"
+        }
+      ]
+    },
+    {
+      "id": "moss-booted-dead-brain",
+      "track": "science",
+      "title": "Moss: 'Scientists Booted a Dead Brain' and the teletransporter paradox",
+      "commentary": "A 15-minute philosophy-of-mind explainer that retells Eon Systems' March 2026 'we've uploaded a fruit fly' demo, the FlyWire connectome driving a physics-simulated body, and uses it to pose Parfit's teletransporter problem for whole-brain emulation. It restates Eon's own description of the demo rather than testing it; it drew about 95,000 views in two days on a channel with roughly 700 subscribers.",
+      "first_seen": "2026-12-27",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=X5uCyn5decc",
+          "video_id": "X5uCyn5decc",
+          "title": "And so It Begins: Scientists Booted a Dead Brain",
+          "author": "Moss",
+          "author_url": "https://www.youtube.com/@Moss.tv-ltd",
+          "published": "2026-12-24",
+          "views": "94,897 views",
+          "duration": "15:34"
+        }
+      ]
+    },
+    {
+      "id": "sacat-minecraft-fly-explainer",
+      "track": "science",
+      "title": "佐貓: from the FlyWire map to the Minecraft fly, and who is really deciding",
+      "commentary": "A Mandarin-language explainer that walks from the FlyWire reconstruction (7,000+ sections, a wiring diagram of nearly 140,000 neurons) through the leaky-integrator brain model and virtual body to a creator's Minecraft fly that dodges zombies and eats cake. Its closing chapters ask how much of that behaviour the connectome decides and how much the code wiring it to the game does.",
+      "first_seen": "2026-12-27",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xtZS7HqRoRY",
+          "video_id": "xtZS7HqRoRY",
+          "title": "Minecraft 科學家把一隻真的果蠅大腦抄進電腦，有人把它丟進了麥塊",
+          "author": "佐貓",
+          "author_url": "https://www.youtube.com/@sacat",
+          "published": "2026-12-01",
+          "views": "143,719 views",
+          "duration": "9:15"
+        }
+      ]
+    },
+    {
+      "id": "feb30-viren-jain-not-a-simulation",
+      "track": "science",
+      "title": "2월 30일: the man who mapped the fly says it is not a brain simulation",
+      "commentary": "A Korean explainer built around subtitled clips from Google researcher Viren Jain's Latent Space interview, which is indexed separately. It uses Jain's own account to argue that the male fly nervous-system map (166,700 neurons and 125 million connections, per the video) is a wiring diagram rather than an uploaded brain, and that a human connectome lies about a million times beyond it.",
+      "first_seen": "2026-12-27",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Qnpg4alntNg",
+          "video_id": "Qnpg4alntNg",
+          "title": "구글이 초파리 뇌를 통째로 복사했더니 생긴 일 | 내 뇌를 복사하면 그것도 나일까",
+          "author": "2월 30일",
+          "author_url": "https://www.youtube.com/@%EC%9D%B4%EC%9B%94%EC%82%BC%EC%8B%AD%EC%9D%BC",
+          "published": "2026-12-12",
+          "views": "1,273 views",
+          "duration": "11:46"
+        }
+      ]
+    },
+    {
+      "id": "carlos-leung-arma3-drone-malecns",
+      "track": "viral",
+      "title": "ARMA 3: an RC-40 drone flown by a MaleCNS fly brain model",
+      "commentary": "A 107-second ARMA 3 test in which, per the creator, a fly brain model built on the MaleCNS v1.0 connectome flies the game's RC-40 drone. The description names the dataset but not how neural activity is mapped to drone controls, so the clip shows the integration running rather than what the connectome contributes.",
+      "first_seen": "2026-12-27",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=JH0eKoJlOak",
+          "video_id": "JH0eKoJlOak",
+          "title": "RC-40 HE Drone Controls by  Fly Brain Model - ARMA 3 Testing",
+          "author": "Carlos Ka Ho Leung",
+          "author_url": "https://www.youtube.com/@carloskaholeung1562",
+          "published": "2026-12-26",
+          "views": "14 views",
+          "duration": "1:47"
+        }
+      ]
+    },
+    {
+      "id": "interface-illusion-two-lines-of-code",
+      "track": "science",
+      "title": "Why 2 lines of code matched a 138,000-neuron fly brain: the 'Interface Illusion'",
+      "commentary": "An argument that in fly-in-a-virtual-body demos the human-written adapter between connectome and body can do most of the work, illustrated by a generic two-line rule that, by the video's account, matches the 138,000-neuron model's task success. Jihoon Jeong, sharing it on LinkedIn as the 'Interface Illusion', cites parameter changes on fixed wiring moving one motor neuron from 0 to 68 Hz and a worm nervous system walking a fly body, calls for programmatic baselines and shuffled-wiring nulls, and says the connectome's edge appears only off-benchmark, such as keeping over 40% success with vision removed.",
+      "first_seen": "2026-12-27",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=kfw-yj9hbvA",
+          "video_id": "kfw-yj9hbvA",
+          "title": "Why 2 Lines of Code Matched a 138,000-Neuron Fly Brain",
+          "author": "Information and Intelligence",
+          "author_url": "https://www.youtube.com/@InformationandIntelligence",
+          "published": "2026-12-26",
+          "views": "55 views",
+          "duration": "7:23"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542857499712995329/",
+          "urn": "urn:li:activity:7542857499712995329",
+          "title": "Why 2 Lines of Code Matched a 138,000-Neuron Fly Brain",
+          "author": "Jihoon Jeong",
+          "author_url": "https://www.linkedin.com/in/jihoonjeong/",
+          "author_title": "General Partner / Asia2G Capital, CVO / ModuLabs, Affiliate Professor / DGIST",
+          "published": "2026-12-27",
+          "text": "A 2-line software rule matched the task success rate of a 138,000-neuron fruit fly connectome. ... That impression is what I call the Interface Illusion."
+        }
+      ]
+    },
+    {
+      "id": "connectomx-passive-cable-compartments",
+      "track": "science",
+      "title": "ConnectomX: how often is a fly neuron really a single point? (Matsliah & Borst preprint)",
+      "commentary": "A narrated summary of a bioRxiv preprint by Arie Matsliah and Alexander Borst that turns FlyWire v783 neuron skeletons into passive cable models to test how often the usual point-neuron shortcut holds. The post reports a main sample of 1,017 cells and two measures, compartmentalisation (κ) and mixing length; the findings are the preprint's and not yet peer reviewed.",
+      "first_seen": "2026-12-27",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/connectomx3d/status/2137192478079889715",
+          "author": "@connectomx3d",
+          "text": "Most circuit models built from a connectome treat every neuron as a single point. It adds up its inputs and sends one signal to all of its targets. A new bioRxiv preprint from Arie Matsliah at Princeton and Alexander Borst asks how often that shortcut holds.",
+          "published": "27 Dec 2026"
+        }
+      ]
+    },
+    {
+      "id": "provorov-methanol-receptor-spread",
+      "track": "science",
+      "title": "Attraction vs avoidance receptors: how activity spreads through the whole-brain fly model",
+      "commentary": "Aleksei Provorov stimulates 33 receptor neurons in the Shiu et al. whole-brain spiking model on FlyWire (139,248 neurons), contrasting the attraction-associated Or42b/Or59b inputs with the avoidance-associated Or42a from a 2025 methanol study by Keesey et al. By his numbers activity reached 2,222 vs 139 neurons by 30 ms but 5,136 vs 4,911 by 100 ms; he notes the model predicts neural activity, not behaviour, and that the behavioural values shown were read off the published figure.",
+      "first_seen": "2026-12-27",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542935277984645120/",
+          "urn": "urn:li:activity:7542935277984645120",
+          "title": "Methanol attraction vs avoidance in the FlyWire whole-brain spiking model",
+          "author": "Aleksei Provorov",
+          "author_url": "https://www.linkedin.com/in/aleksei-provorov-ai-engineering-buiseness-solutions/",
+          "author_title": "AI Systems team-lead Engineer | Agentic & Multi-Agent Systems",
+          "published": "2026-12-27",
+          "text": "My mother is a biologist and used to breed fruit flies in our kitchen. ... the same molecule, methanol, attracts fruit flies at 3% and repels them at 15%. I wanted to explore what happens inside the brain."
+        }
+      ]
+    },
+    {
+      "id": "harliv-singh-theseus-fly",
+      "track": "viral",
+      "title": "Ship of Theseus: replacing a simulated fly's neurons with AI, one at a time",
+      "commentary": "Harliv Singh swaps neurons in the Shiu et al. FlyWire brain model for AI replacements one at a time. By his account the model's feeding, drinking and grooming outputs barely change while its responses to perturbation shift slightly, and removing one of about 127,000 neurons stops grooming, a neuron he says was already known from living flies. He notes the neurons are simplified, with no learning and no body, so the result says nothing about consciousness.",
+      "first_seen": "2026-12-27",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=4Tfcf6VP-i4",
+          "video_id": "4Tfcf6VP-i4",
+          "title": "I Replaced a Fly's Brain With AI, One Neuron at a Time",
+          "author": "Harliv Singh",
+          "author_url": "https://www.youtube.com/@h-livv",
+          "published": "2026-12-26",
+          "views": "23 views",
+          "duration": "5:03"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542908182600347649/",
+          "urn": "urn:li:activity:7542908182600347649",
+          "title": "I replaced a simulated fruit fly's brain with AI, one neuron at a time.",
+          "author": "Harliv Singh",
+          "author_url": "https://www.linkedin.com/in/h-livv/",
+          "author_title": "Mathematics + ECE @ BITS Goa | Computational Physics",
+          "published": "2026-12-27",
+          "text": "I replaced a simulated fruit fly's brain with AI, one neuron at a time. It still eats, drinks and grooms pretty much like before."
         }
       ]
     }
