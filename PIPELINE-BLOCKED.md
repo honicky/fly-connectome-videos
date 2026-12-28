@@ -1318,3 +1318,316 @@ run git write commands in the mount: file deletion is still blocked (`rm` -> Ope
 permitted), so a commit would leave undeletable `.git/*.lock` files and break launchd; read-only
 git only. Pre-existing stale `.git/objects/maintenance.lock` dated 2026-11-22 still there, still
 harmless, only RJ can remove it.
+
+---
+
+## 2026-12-27 (Cowork sandbox run)
+
+### 1. THE TWO PIPELINES NOW OVERLAP - launchd fired 15:59Z, and this run nearly built on a stale snapshot
+
+launchd did **not** miss today. It fired at **15:59:47Z**, committed `579e32d`
+"Publish 2026-12-27: 362 entries" and pushed - roughly **29 minutes later than the
+15:17-15:30Z window** it has used since 12-17. This run was scheduled for 15:00Z but the
+Cowork scheduler only fired it at **15:54:29Z**, so for the first time the two pipelines
+ran *concurrently* rather than sandbox-then-launchd.
+
+Consequences, both of which future runs must handle:
+
+- **A mid-run "launchd missed today" conclusion is now unsafe.** At 15:55-15:57Z this run
+  checked HEAD, `publish.log`, `FETCH_HEAD`, the reflog and `find -newermt`, and every
+  signal said no run had started (only the `.git` *directory* mtime had moved, at 15:38,
+  with no file inside it newer than 12-26). Four minutes later launchd had published ten
+  clusters. Do not report a miss before ~16:10Z.
+- **The dedup snapshot went stale inside the run.** `seen.json` was built at ~15:58Z from
+  the 12-26 `items.json`; launchd rewrote the file at 15:59Z. A candidate
+  (`x:2137192478079889715`, @connectomx3d) therefore came back UNSEEN when it had in fact
+  just been indexed as `connectomx-passive-cable-compartments`. It was caught only because
+  the author was already known to the index, which prompted a re-read. **Rebuild the seen
+  index immediately before merging, not once at the start.** The merge script itself was
+  safe because it re-reads `items.json` at merge time, but the judgement step was not.
+
+### 2. Agreement datapoint on the contested explainer bar (settles part of the 12-23 question)
+
+This run independently selected two YouTube keepers before discovering launchd had already
+run, and **launchd chose the same two**: `kfw-yj9hbvA` (now
+`interface-illusion-two-lines-of-code`) and `X5uCyn5decc` (now `moss-booted-dead-brain`).
+Two independent judgements converging is the first real evidence on the inclusion bar the
+12-23 entry flagged as unsettled (launchd included Tiny Matters while the sandbox excluded
+it the same minute).
+
+What the agreement implies about the bar: Moss is a 723-subscriber channel with a
+sensationalised title ("Scientists Booted a Dead Brain") and an escalation to the human
+86-billion-neuron framing, and it was still included - so **neither a small channel nor a
+sensational title is disqualifying**. The operative test is closer to *substantial, and it
+credits its sources*: Moss names Eon Systems and the 139,255-neuron / 50M-synapse FlyWire
+release explicitly, which is exactly what the excluded aggregators (DailyAIObserver,
+frontpostglobal, CheckThisOut) do not do. View count is not the bar in either direction -
+Tiny Matters got in at 45 views.
+
+### 3. A cleaner exclusion basis than view count: the 1-of-5 hook
+
+`5OzEPIOb3jk` "Scientists Copied a Fly's Brain. It Walked. Is Your World Next?"
+(Scientifically Suspicious, 11K subs, 515 views, 2d) was EXCLUDED, and not on views or
+channel quality. Its own description lists five subjects - FlyWire, Bostrom's simulation
+argument, superdeterminism, Google's Willow chip, holographic-universe black-hole maths -
+so the fly connectome is a **hook for a simulation-theory video**, not its subject. That is
+a sharper and more defensible line than the view-count and slop-profile tests, and it also
+covers the human mind-upload explainers excluded since 12-15 (`BjkBisxZFsg`, `AP2qYz8aXoo`,
+`H1JOtvN2Sh4`, `aBVcdNKT2Ac` all surfaced again today and all fail it). Recommend adopting
+"is the connectome the subject or the hook?" as the stated test in COLLECTING.md section 5.
+
+### 4. The one new cluster, and where the crypto line actually falls
+
+**NEW:** `klaudar-fly-pump-or-dump-game` (viral, `x:2137154909002752239`, @klaudar_agent,
+today 11:53Z, 37 views, video). A free browser game on `klaudar.trade/brain/` in which the
+player and the model each call pump or dump on replayed historical prices.
+
+It was kept despite 37 views and a trading frame because **the crypto-mint rule does not
+reach it**: no token, no ticker, no contract address, and the post itself says "Real past
+prices, pretend money. Not financial advice" and credits the substrate as "MaleCNS v1.0,
+CC BY 4.0". Contrast the same day's genuine token pushes, all skipped: `@ZecBrain`
+(2136895653775290805, "256 neurons", publishes a `CA:` contract address), `@swatarena`
+(2136870169540464963, 40 likes, "we wired a real fruit fly brain to the market"),
+`@mmape_x`/`@mmbull_x`/`$FMM`. Precedent for keeping a low-view first-party build with a
+named substrate: `quantflow-fly-brain-stock-trading` (17 views) and
+`webxos-drosophila-navier-strokes` (324 views, and it named *no* neuron count, so this post
+is the stronger case). Commentary states plainly that no accuracy figure and no account of
+how the model's call is derived is given.
+
+**NEW PLATFORM COPY:** `brainy-fly-eurusd` += `urn:li:activity:7542828643467554818`
+(Ciprian Mandache / `psyb0t`). VERIFIED, not assumed: his LinkedIn post embeds the YouTube
+video `0KGDwQEwtXE` by title, which is section 4's "one explicitly links to the other"
+signal. `first_seen` and `commentary` untouched. Note the post is video-less in itself -
+the standing video rule governs whether something earns its *own* entry, not whether a
+platform copy may join a cluster whose primary is a video.
+
+`@MemeOSHQ` (2137139249262522375, today, video, "Someone is teaching a fly how to trade
+memecoins") is an uncredited third-party re-share of what is most likely klaudar's game and
+was skipped per the 12-21 stocktrader / 12-25 ziyouzhixu disposition - index the
+first-party post, not the re-share.
+
+### 5. Method notes - four browser findings, one of them a runbook correction
+
+1. **RUNBOOK CORRECTION, section 3.** The documented permalink step "fetch it with
+   `python3` (no login needed)" **cannot be done from either shell**: `lnkd.in` is off the
+   egress allowlist for `device_bash` *and* for the cloud container, where `curl` fails
+   `connect_rejected, HTTP 403`. Resolve the short link by **navigating to it in Chrome**
+   and regexing the activity urn out of the loaded post page instead. That worked first
+   time today.
+2. **The chip guard can silently read empty.** "Recently uploaded" is rendered as
+   `yt-chip-cloud-chip-renderer[selected]` on some result pages and
+   `tp-yt-paper-tab[aria-selected="true"]` on others. A guard testing only one selector
+   returns `""` on a page where the chip *is* applied, which would make a future run
+   wrongly conclude the chip method had died (the same failure shape as 12-23's
+   `element.click()` trap). **Test both selectors.**
+3. **"Recently uploaded" is a loose boost, not a strict sort.** With the chip applied, DOM
+   order on `MaleCNS fly brain` ran 6d, 5d, 3mo, 3mo, 3mo, 3mo, 3d, 2mo, 3mo, 3d, 2d, 1d.
+   Do not stop reading at the first old result.
+4. **`find` refs do not survive a `navigate`** - `ref_75` returned "No element found" on
+   the next query - so one `find` per query is mandatory and cannot be optimised away.
+   Coordinate clicks are *not* a substitute: `computer left_click` with `coordinate` is
+   refused by the auto-mode classifier ("Cannot be checked ... no screenshot of that
+   screen") while a `ref` click from `find` passes, so find->click is both the cheap and
+   the only unblocked path.
+5. **LinkedIn content filter, new surface.** Reading
+   `button[aria-label^="Open control menu for post by"]`'s aria-label now returns
+   `[BLOCKED: Sensitive key]` for every post. The 12-23 walk-up container method still
+   works; just take the author from the container's body text rather than the aria-label.
+6. The short link resolved to the **share** id in the URL
+   (`...-share-7542828642570035200-LBHH`) while the activity urn came from the page JSON at
+   31 occurrences - 214 ms apart, both snowflake-decoding to 2026-12-27T05:48Z against a
+   stated 10h age, so the guard passes. Third consecutive run where the URL id and the
+   activity urn differ.
+7. On a vague query the recency chip **degrades**: `fly brain bad apple` returned James
+   Bond, Smosh, astrology and Star Wars reaction uploads, because YouTube relaxes topical
+   matching to satisfy recency. Keep the chip for specific queries.
+
+### 6. Coverage, and the eleventh dead engagement pass
+
+**First full-coverage sandbox YouTube sweep: all 8 runbook queries were run**, not the 2-3
+of 12-22/12-23/12-25/12-26 - because launchd's window had already been missed-or-passed
+when collection started, so there was no race to beat. 0 kept beyond the two above. The
+standing skip profile accounted for everything else, and `PTrYfzuL5as` (Dora Strelko) has
+now been **retitled a fourth time, back to its original** "I Built A Fruit Fly That Makes
+Music" at 71K; still excluded on the 12-22 corrected basis.
+
+`f=top`/`min_faves:20 since:2026-12-20`: 5 results, 0 usable (two Ronald_vanLoon ZentrixHQ
+re-shares, an injected PolarBrowser ad, and the two token pushes above). **Eleventh
+consecutive dead day** - the stored prompt's `min_faves` instruction should be dropped.
+
+### 7. NOT PUBLISHED - deliberately, and the content is not at risk
+
+The merge (363 clusters / 472 posts, 14/14 unit tests, `build.py` 0 dup warnings) is sitting
+**uncommitted** in the working tree for the next launchd run to pick up, exactly as on
+12-16 -> 12-17.
+
+This was a choice, not a blocker, and the deciding reason is **not** the lock-file problem:
+`tools/publish-local.sh` also runs `tools/fetch_media.py`, and both `x.com` and
+`linkedin.com` are off this sandbox's egress allowlist, so publishing from here would try
+to resolve today's new X post and new LinkedIn post over a network that cannot reach them.
+Letting tomorrow's launchd run publish instead resolves both into playable cards rather
+than caching fetch failures. A one-day delay buys a strictly better artifact, and it is
+self-healing.
+
+File deletion in the mount is **still** blocked (`rm .__deltest_today` ->
+`Operation not permitted`, tested on a pre-existing probe file so this run added no new
+litter), so read-only git only, and no new `.git/*.lock`. The four stale `.__deltest*`
+probe files and `.git/objects/maintenance.lock` are all still there; only RJ can remove
+them. A `device_request_delete_permission` call was considered and **not** made, because
+with publishing deferred for the egress reason above there is nothing it would unblock this
+run, and it would have put a permission prompt in front of RJ for no gain.
+
+### 8. Stored prompt - sixteenth consecutive run
+
+Unchanged on all three points, and the cost is no longer only the wasted first command:
+
+- `$HOME/mnt/personal/fly-connectome-videos` still does not exist (the mount is
+  `$HOME/mnt/fly-connectome-videos`), so step 1's `cat` of the runbook failed as this run's
+  first command for the sixteenth time.
+- `publish.sh pull` / `push` and the `$HOME/fly-work` clone are obsolete per COLLECTING.md
+  section 6. Following step 2/5 as written today would have pushed from a second clone while
+  launchd was mid-publish, putting origin ahead of the Mac's clone - which publish-local.sh
+  then refuses - and that is now a *live* hazard rather than a theoretical one, because the
+  two pipelines overlapped for the first time (section 1).
+- Step 3's YouTube method (browser-pane innertube) is the one the 12-19/12-20 entries proved
+  non-functional for fresh uploads; the working method is the Chrome "Recently uploaded"
+  chip. Step 3's LinkedIn method (`/recent-activity/all/`) has been broken since 12-01.
+- Step 3's `min_faves` ranking instruction is now eleven days dead.
+
+## 2026-12-28 (Cowork sandbox run)
+
+Collected all three platforms and merged **2 new clusters** at 15:14:54Z, before the
+launchd window (363 -> 365 clusters, 472 -> 474 posts; `os.replace` atomic write,
+unit tests 14/14 OK, `build.py` 0 dup warnings, 0 duplicate cluster ids / urls).
+The working tree also still carried yesterday's deliberately-unpublished
+`klaudar-fly-pump-or-dump-game`, so whenever launchd next fires it publishes three
+items at once. As of 15:17:53Z launchd had not yet fired; per the 12-27 note no
+"launchd missed today" conclusion is drawn before ~16:10Z.
+
+**NEW CLUSTERS (both science, both YouTube, both posted 12-26):**
+
+- `explimoo-virtual-embodied-fly-explainer` — `_rBQq0429QY`, Explimoo, 63 subs,
+  817 views, 6:35. Sensationalised title ("Scientists Put a Fly's Brain Inside a
+  Computer") in the same family as `L6cNKKnteg4`, which 12-21 excluded, but it
+  passes the 12-27 operative test decisively: it is substantial AND credits its
+  sources in full — a RESEARCH & SOURCES block naming Dorkenwald et al. 2024,
+  Shiu et al. 2024, Zheng et al. 2018, NeuroMechFly v1/v2 and Eon Systems, plus
+  visual credits for Flybody (DeepMind/Janelia, Apache 2.0) and EPFL footage under
+  CC BY 4.0. Decisively, it labels its own banana-grooming sequence "a visual
+  reconstruction of the Eon Systems experiment" and its closing memory question "a
+  hypothetical scenario", which is exactly what section 5 asks of commentary. The
+  Moss precedent (723 subs, sensational title, included 12-27) governs the channel
+  size.
+- `compass-connectome-prior-embodied-control` — `KKukCSg-_PQ`, AI時代の羅針盤
+  (@compassinai), 14.1K subs, 919 views, 15:32. A walkthrough of **arXiv 2612.27285,
+  "A Drosophila connectome prior enables adaptable embodied control"** (Siyu Yu,
+  Kanglei Zhou, Hongwei Yan, Xinyi Wang, Sen Song, Bo Hong, Liyuan Wang; Tsinghua).
+  **The paper itself was absent from this index** — grep found no 2612.27285, no
+  "connectome prior", none of the authors — so this is new material, not a restatement.
+  Commentary attributes every figure to the paper as relayed by the video (parameter
+  count close to the MLP baseline, higher six-leg obstacle clearance, 44.6% less total
+  change in motor commands when turning, scores above the MLP across bipedal/tripedal/
+  quadrupedal/hexapod bodies, largest gap +0.271 on biped standing time) and carries
+  the video's own caveat that the effect is in simulation and real-machine transfer
+  is unestablished. A third-party explainer, but it credits paper, authors,
+  affiliation and arXiv link, so the aggregator rule does not reach it.
+
+**FOR RJ — THE BIGGEST GAP FOUND SO FAR: YouTube Shorts have never been collected.**
+The `drosophila connectome visualization` query under the chip returned
+`ytd-video-renderer` = 0 and the runbook extractor reported **zero results**, which a
+future run would read as "nothing new". The page in fact held 10+ Shorts, and
+`data/items.json` contains **0 items with a `/shorts/` URL** out of 474 — all ten were
+UNSEEN. So this is a systematic format blind spot, not a day's new material, and the
+extractor fails **silently**, which is worse than failing loudly. Two of the ten are
+authoritative sources that section 1 explicitly says to keep even when older:
+
+| id | channel | views | age |
+|---|---|---|---|
+| `OvpeEDU1EOA` | HHMI's Janelia Research Campus | 3,448 | — |
+| `PT0Q2YkVwzc` | Science Magazine | 3,271 | 1mo |
+| `XhPmZgXh68E` | Drosophila (same channel as indexed `TXF-fCxirAU`) | 924 | 7d |
+| `dFHjV2rJ9Qs` | Science Of AI | 799 | 11d |
+| `iiqeC9liOd4` | Curiosity Unframed | 228 | 2w |
+| `Dz6EFyZflsc` / `Hko92TiR-pU` / `HyJAUCUCpmw` / `D4_TsZDTXxo` / `2N8qw7JHEfk` | mixed, incl. slop profile | 101–1.1K | 2mo |
+
+**NOT ADDED, deliberately — this is RJ's call, two questions:** (a) does this index
+carry Shorts at all? and (b) if so, what `first_seen` do months-old back-fill items
+get, given section 5 makes `first_seen` drive ordering, so importing ten at today's
+date would put Science Magazine's 1-month-old Short at the top of the page? Adding
+even the two authoritative ones would set the precedent unattended and embed this
+run's bar for which Shorts qualify. If RJ says yes, the fix is additive and small:
+`yt_search.py` and the chip extractor both need to accept `a[href*="/shorts/"]`
+alongside `/watch?v=`.
+
+**METHOD NOTES**
+
+- The chip method works for a **sixth** consecutive run (ages 1d–8d where present).
+  Chip selector verified as applied on every query via the two-selector guard.
+- **NEW NIT: sponsored ad slots pollute the extractor.** On `fruit fly brain simulation`
+  three of sixteen "results" were Indeed, Pandora and Genesis ads, which arrive with
+  empty channel/meta and would read as mystery videos. Added
+  `ytd-ad-slot-renderer` / `/Sponsored/i` filtering; recommend folding it into the
+  runbook extractor.
+- **Harness truncation is tighter than 12-25 recorded.** A single returned string stops
+  at 1,000 characters, which cut the very first X extraction mid-record. The reliable
+  pattern is to stash the full result in a page variable and read it back in slices
+  (`window.__x`, `window.__yt`) — slicing fields to ~80-105 chars, as 12-25 advised,
+  is not sufficient on an 11-post listing.
+- `javascript_tool` top-level `await` confirmed working again (12-23 finding), and
+  same-origin `fetch('/watch?v=...')` from a YouTube tab is a cheap way to get channel
+  handle, duration, viewCount and author for several ids in ONE call — better than a
+  navigate per video.
+- LinkedIn: Copy-link-to-post worked first time (`lnkd.in/p/g9VZqPN8`), and resolving it
+  by navigating in Chrome worked, per the 12-27 runbook correction. Contra the 12-27
+  note, `find` still resolves "Open control menu for post by <author>" by name even
+  though reading that aria-label from page JS returns `[BLOCKED: Sensitive key]` — so
+  use `find`, not JS, for that button.
+
+**X — 3 queries, 0 kept.** Query 1 (`"fly brain" OR connectome filter:videos`, f=live)
+11 posts: five accounts of one Solana market-making token family (`mmwhale_x` $WMM,
+`mmape_x`, `mmbull_x`, `mmgirl_x`, plus `EMPEROR158519` TapeOut) per the crypto rule;
+`slash_acc` is a human mind-upload explainer where the fly is background, i.e. the
+12-27 "hook, not subject" test; `Ronald_vanLoon` a fourth ZentrixHQ re-share per the
+aggregator rule; the rest already indexed. Query 2 (`"fly connectome" OR MaleCNS`)
+10 posts, only 2 with video and both indexed — **the 12-26 observation holds and has
+worsened: this query is now mostly the BryceWeiner token push** (`Larpcheckbot` x4,
+`chadpatrick`, `HappyNappyCakes`, and third-party promo `MemeOSHQ`), all video-less.
+Query 3 (the 12-21 additive fix) 9 posts, all standing exclusions. `f=top`/`min_faves`
+not run at all — twelfth day of "corroborates, never originates".
+
+**ONE UNVERIFIED CROSS-PLATFORM LEAD, left out on purpose.** X `@hiconcep`
+(`x:2137139...`, video-less) carries Jihoon Jeong's "Interface Illusion" argument
+nearly verbatim ("Put a 138,000-neuron fruit fly connectome inside a simulated insect…
+Then a generic 2-line software rule matches its task success rate"). If `@hiconcep`
+IS Jihoon Jeong it is a first-party platform copy of
+`interface-illusion-two-lines-of-code`; if not, it is an uncredited restatement and
+excluded per the 12-21 `stocktrader` disposition. The post links no video and I could
+not verify identity, so per the 12-26 "verify, never assume" rule nothing was added —
+but it is 30 seconds of RJ's time to settle.
+
+**LinkedIn — 2 queries, 0 kept, and a near-miss avoided by checking.** Jihoon Jeong's
+post looked like a clean new platform copy (it links `kfw-yj9hbvA` outright, satisfying
+section 4's "one explicitly links to the other") — but `interface-illusion-two-lines-of-code`
+**already carried the identical urn** `7542857499712995329`, added by launchd yesterday.
+Resolving the permalink before checking the index cost four calls; future runs should
+check the index first and resolve the permalink only for genuine candidates. Ciprian
+Mandache's `brainy-fly` post is likewise already indexed as a 12-27 platform copy. The
+other four were off-topic human neuroscience (Gutierrez prefrontal dMRI over 1,065
+people, Karimi-Rouzbahani seizure propagation, Calvin Howard memory network,
+Kubatzki aviation) plus the standing video-less exclusions (Marija Ilic's MaleCNS
+dimorphism summary, imbros.ai's Synapse Dispatch).
+
+**HOUSEKEEPING.** Did not run `tools/fetch_media.py` (both new items are YouTube, so
+nothing to resolve; x.com/linkedin.com remain off this sandbox's egress allowlist) and
+ran no git write commands in the mount — deletion is still blocked here, so a commit
+would leave undeletable `.git/*.lock` files and break launchd. Read-only git only; no
+new `.git/*.lock`.
+
+**STORED PROMPT STALE FOR THE SEVENTEENTH CONSECUTIVE RUN**, and its first command
+failed again: the mount is `$HOME/mnt/fly-connectome-videos`, not
+`$HOME/mnt/personal/fly-connectome-videos`. Its step 2/5 (`publish.sh pull|push` into
+`$HOME/fly-work`) remains obsolete per COLLECTING.md section 6 and remains a live
+hazard, not merely a wasted call. It also still instructs ranking X by `min_faves:`,
+dead for twelve days, and still sends YouTube to the browser pane and LinkedIn
+permalinks to the activity-page extractor, both superseded. Three of its six steps are
+now wrong.

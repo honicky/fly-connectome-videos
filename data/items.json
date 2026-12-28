@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T15:59:23+00:00",
+  "updated": "2026-12-28T15:14:54+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -7763,6 +7763,17 @@
           "published": "2026-12-26",
           "views": "5 views",
           "duration": "8:20"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542828643467554818/",
+          "urn": "urn:li:activity:7542828643467554818",
+          "title": "I plugged two fruit fly brain models into a 3D fly, then let it trade EURUSD | brainy-fly",
+          "author": "Ciprian Mandache",
+          "author_url": "https://www.linkedin.com/in/psyb0t/",
+          "author_title": "Backend & AI Engineer | Remote B2B",
+          "published": "2026-12-27",
+          "text": "Scientists mapped every cell in a fruit fly's brain, about 139,000 of them. I wanted to know if that brain can actually do anything. So I plugged two published models, the Shiu et al. whole-brain simulation and the flyvis eye, into a 3D fly in a meadow. It finds food and eats. I had to cut four groups of connections to stop the whole brain lighting up at once, and my GPU port had bugs that made the fly look smarter than it was. Then I put it on a month of old EURUSD candles against 100 random traders. It beat 65 of them, which for one month is chance, and I say so."
         }
       ]
     },
@@ -7941,6 +7952,63 @@
           "author_title": "Mathematics + ECE @ BITS Goa | Computational Physics",
           "published": "2026-12-27",
           "text": "I replaced a simulated fruit fly's brain with AI, one neuron at a time. It still eats, drinks and grooms pretty much like before."
+        }
+      ]
+    },
+    {
+      "id": "klaudar-fly-pump-or-dump-game",
+      "track": "viral",
+      "title": "Can you beat a fly at trading? A pump-or-dump game on the MaleCNS wiring",
+      "commentary": "Klaudar put the MaleCNS v1.0 wiring, which the post credits under CC BY 4.0, behind a free browser game in which the player and the model each call pump or dump on replayed historical prices. The post states plainly that it runs on real past prices with pretend money, and it gives no accuracy figure and no account of how the model's call is derived, so this is a guessing game built on a connectome rather than a result about one.",
+      "first_seen": "2026-12-27",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/klaudar_agent/status/2137154909002752239",
+          "author": "@klaudar_agent",
+          "text": "Can you beat a fly at trading? I built a game on a mapped fruit fly brain. You call pump or dump, then the brain picks. I lost round 1. Play free: klaudar.trade/brain/ Who wins, you or the fly? Real past prices, pretend money. Not financial advice. Brain map: MaleCNS v1.0, CC BY 4.0",
+          "published": "27 Dec 2026",
+          "views": "37 views"
+        }
+      ]
+    },
+    {
+      "id": "explimoo-virtual-embodied-fly-explainer",
+      "track": "science",
+      "title": "How the FlyWire map was wired into a virtual fly body: a sourced explainer",
+      "commentary": "A six-and-a-half-minute explainer on how the FlyWire wiring diagram was traced and then connected to a physically simulated body, assembled from original Blender animation plus CC BY 4.0 material from the papers it credits by name (Dorkenwald et al. 2024, Shiu et al. 2024, Zheng et al. 2018, NeuroMechFly v1 and v2, and Flybody from Google DeepMind and HHMI Janelia). It demonstrates nothing of its own and says so: the description states that the banana-grooming sequence is a visual reconstruction of the Eon Systems experiment and that the closing question of whether a digital copy would remember yesterday's learning is a hypothetical scenario. Its figure of nearly 140,000 mapped neurons is the channel's own rounding of the FlyWire count.",
+      "first_seen": "2026-12-28",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=_rBQq0429QY",
+          "video_id": "_rBQq0429QY",
+          "title": "Scientists Put a Fly’s Brain Inside a Computer",
+          "author": "Explimoo",
+          "author_url": "https://www.youtube.com/@Explimoo",
+          "published": "2026-12-26",
+          "views": "817 views",
+          "duration": "6:35"
+        }
+      ]
+    },
+    {
+      "id": "compass-connectome-prior-embodied-control",
+      "track": "science",
+      "title": "A Drosophila connectome prior for adaptable embodied control: a paper walkthrough",
+      "commentary": "A walkthrough of arXiv preprint 2612.27285, 'A Drosophila connectome prior enables adaptable embodied control' by Siyu Yu and colleagues at Tsinghua University, in which fly connectome wiring and its connection strengths are held fixed during training and only the mappings into and out of the circuit are learned. The figures are the paper's, as relayed by the video: a learnable-parameter count close to the comparison multilayer perceptron, a higher share of obstacles cleared by all six legs, 44.6% less total change in motor commands on a turning task, and average scores above the MLP across bipedal, tripedal, quadrupedal and hexapod bodies, the largest gap being +0.271 on standing time in the biped. The video states that the demonstrated effect is in simulation and that effectiveness on real machines is not established.",
+      "first_seen": "2026-12-28",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=KKukCSg-_PQ",
+          "video_id": "KKukCSg-_PQ",
+          "title": "A Drosophila connectome prior enables adaptable embodied control (2612.27285) [Paper Explanation]",
+          "author": "AI時代の羅針盤",
+          "author_url": "https://www.youtube.com/@compassinai",
+          "published": "2026-12-26",
+          "views": "919 views",
+          "duration": "15:32"
         }
       ]
     }
