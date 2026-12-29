@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T15:14:54+00:00",
+  "updated": "2026-12-29T15:25:27+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -3686,6 +3686,17 @@
           "published": "live",
           "views": "",
           "duration": ""
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=9Tb4lgwTjRk",
+          "video_id": "9Tb4lgwTjRk",
+          "title": "Her Brain Is the Band — Simulated Fruit Fly, 24/7 Live in a Painted World",
+          "author": "Lord of the Flies",
+          "author_url": "https://www.youtube.com/@fly-overlord",
+          "published": "2026-11-29",
+          "views": "live stream",
+          "duration": "45:25"
         }
       ]
     },
@@ -7885,6 +7896,13 @@
           "author_title": "General Partner / Asia2G Capital, CVO / ModuLabs, Affiliate Professor / DGIST",
           "published": "2026-12-27",
           "text": "A 2-line software rule matched the task success rate of a 138,000-neuron fruit fly connectome. ... That impression is what I call the Interface Illusion."
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/hiconcep/status/2137089955608535414",
+          "author": "@hiconcep",
+          "published": "27 Dec 2026",
+          "text": "Put a 138,000-neuron fruit fly connectome inside a simulated insect, and it flies, avoids looming shapes, and lands. It looks like digitized organic cognition. Then a generic 2-line software rule matches its task success rate. …"
         }
       ]
     },
@@ -8009,6 +8027,259 @@
           "published": "2026-12-26",
           "views": "919 views",
           "duration": "15:32"
+        }
+      ]
+    },
+    {
+      "id": "curtmadethis-fly-cartpole",
+      "track": "viral",
+      "title": "5,459 fly-connectome neurons wired to CartPole",
+      "commentary": "Curt Park wired 5,459 neurons taken from a fruit fly connectome to the CartPole balancing task and published a browser demo that lets you throw objects at the pole. He states that only five sensory gains were tuned and that no connection was altered; the post names neither the source dataset nor a success rate, and offers no shuffled-wiring or simple-baseline control, so it is a qualitative demo rather than evidence that the wiring is doing the balancing.",
+      "first_seen": "2026-12-29",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/curtmadethis/status/2137927394967404572",
+          "author": "@curtmadethis",
+          "published": "29 Dec 2026",
+          "text": "I took 5,459 neurons from a fruit fly's connectome and wired them to CartPole. With just five sensory gains tuned and not a single connection touched, it keeps the pole up surprisingly well. You can throw something at it."
+        }
+      ]
+    },
+    {
+      "id": "saha-drosophila-connectome-analysis",
+      "track": "science",
+      "title": "Worm to fly: a sourced comparison of the C. elegans and FlyWire connectomes",
+      "commentary": "A LinkedIn explainer, with video, in which Dr. Rahul Saha sets the 1986 C. elegans reconstruction against FlyWire's adult fly brain, citing Dorkenwald et al. 2024 for 139,255 neurons, roughly 54.5 million chemical synapses and about 2.7 million neuron-to-neuron connections, and Schlegel et al. 2024 for 8,453 annotated cell types. It is a sourced summary of published work rather than a new result, and it states its own limits: chemical synapses only, transmitter identity predicted from electron microscopy rather than measured, about 45% of postsynapses attached to proofread neurons, and one female brain.",
+      "first_seen": "2026-12-29",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542648830039863296/",
+          "urn": "urn:li:activity:7542648830039863296",
+          "author": "Dr. Rahul Saha",
+          "author_title": "Centre incharge at Allen Career Institute; Member of the American Academy of Neurology and the Royal Society of Biology",
+          "author_url": "https://www.linkedin.com/in/dr-rahul-saha-2754298b/",
+          "published": "2026-12-26",
+          "title": "Neural connectome in Drosophila melanogaster",
+          "text": "In 1986, the first connectome covered the 302 neurons of a worm. In 2024, the first complete connectome of an adult fly brain covered 139,255. The 38 years between them are as much a story of computation as of microscopy."
+        }
+      ]
+    },
+    {
+      "id": "gelastinta-talk-three-fly-papers",
+      "track": "science",
+      "title": "GelasTinta Talks 08: every neuron in a fly brain, mapped",
+      "commentary": "A 6-minute talk walking through three papers on the fly connectome: Dorkenwald et al. 2024 for the adult brain wiring diagram, Shiu et al. 2024 for the computational model built from it, and Berg et al. 2026 for the complete male central nervous system and its sexual dimorphism. All three are cited with DOIs and a written version is linked, and the talk frames itself around what a wiring map can and cannot explain; it reports no work of its own.",
+      "first_seen": "2026-12-29",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=UwAZF05dtp8",
+          "author": "GelasTinta",
+          "published": "2026-12-27",
+          "title": "Every Neuron in a Fly Brain, Mapped | GelasTinta Talks 08",
+          "views": 2,
+          "duration": "6:06"
+        }
+      ]
+    },
+    {
+      "id": "be10x-fly-brain-corridor-game",
+      "track": "viral",
+      "title": "A fly-brain model playing a three-lane obstacle corridor",
+      "commentary": "Be10x Labs built a three-lane corridor game drawn in fly-eye geometry and wired it to a model of about 15,000 cell bodies across 511 cell types from the male fly connectome, with an on-screen brain panel tracing the looming pathway (LC4/LPLC2 into the giant fiber escape neuron) and the DNa01/DNa02 steering neurons. The video says plainly that the connectome gives wiring but no synaptic strengths or firing physics, so every weight that makes the model move was chosen and tuned by the creator; the game shows that tuned model behaving, not the wiring alone.",
+      "first_seen": "2026-12-29",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ISnhaY13_9s",
+          "video_id": "ISnhaY13_9s",
+          "title": "I Uploaded Fly Brain on my Laptop and Made it Play Games",
+          "author": "Be10x Labs",
+          "author_url": "https://www.youtube.com/@Be10x_Labs",
+          "published": "2026-09-24",
+          "views": "1,849 views",
+          "duration": "17:22"
+        }
+      ]
+    },
+    {
+      "id": "coding-gopher-open-source-fly-brain",
+      "track": "science",
+      "title": "The Coding Gopher explains the open-source fly brain and the games built on it",
+      "commentary": "A sponsored explainer from a 100K-subscriber programming channel that recaps the Doom, Minecraft, Beat Saber and crypto-trading builds and then walks through how they work: the FlyWire and male CNS connectomes, the leaky integrate-and-fire model from Philip Shiu's repository, and the sensory-in, motor-spikes-out bridge most demos use. It is a recap of other people's work with no new result, and its account of what the Eon body demo showed is the channel's summary rather than a check.",
+      "first_seen": "2026-12-29",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=I0g92NcQv9s",
+          "video_id": "I0g92NcQv9s",
+          "title": "The Internet Is Torturing a Fruit Fly... (open-source brain)",
+          "author": "The Coding Gopher",
+          "author_url": "https://www.youtube.com/@TheCodingGopher",
+          "published": "2026-12-28",
+          "views": "8,552 views",
+          "duration": "7:07"
+        }
+      ]
+    },
+    {
+      "id": "power2idea-whole-fly-brain-3d",
+      "track": "science",
+      "title": "A rendered fly-through of all 139,229 FlyWire neurons",
+      "commentary": "Power2Idea Labs rendered a camera flight through every neuron in FlyWire release 783, then thinned the view to 4,224 neurons to show the antennal lobe, optic lobes and the gullet passing through the brain, with a matching browser explorer. The description is careful about what is real: the neuron shapes are measured, while colours, lighting and camera path are the studio's, and the film shows shape only, not activity or connections. Sources are cited as Dorkenwald, Schlegel and Eckstein et al. 2024.",
+      "first_seen": "2026-12-29",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=oORvN6_fqaA",
+          "video_id": "oORvN6_fqaA",
+          "title": "Whole Fruit Fly Brain in 3D: 139,229 FlyWire Neurons",
+          "author": "Power2Idea Labs",
+          "author_url": "https://www.youtube.com/@power2idealabs",
+          "published": "2026-12-29",
+          "views": "1 view",
+          "duration": "1:13"
+        }
+      ]
+    },
+    {
+      "id": "orbita-ia-mosca-virtual",
+      "track": "viral",
+      "title": "Mosca Virtual #1: a Portuguese-language fly-brain build on a Mac",
+      "commentary": "The first episode of a Portuguese-language series that retells the FlyWire-to-Eon story and then shows the creator's own project, a copied fly brain running on a Mac that, by the creator's account, smells food, turns toward it and eats. The creator cites Dorkenwald and Shiu et al. 2024, NeuroMechFly, Vaxenburg et al. 2025 and the male CNS, and says a version 2 with the full nervous system is next; how the brain is coupled to the body is not stated in the description.",
+      "first_seen": "2026-12-29",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=5QKXjNSsm5s",
+          "video_id": "5QKXjNSsm5s",
+          "title": "Cientistas copiaram o cérebro de uma mosca para o computador e ela ganhou vida | Mosca Virtual #1",
+          "author": "Orbita IA",
+          "author_url": "https://www.youtube.com/@oficialorbitaIA",
+          "published": "2026-12-25",
+          "views": "458 views",
+          "duration": "7:12"
+        }
+      ]
+    },
+    {
+      "id": "xan-moores-dead-fly-brain-walked",
+      "track": "science",
+      "title": "Xan Moores: what was actually copied when a fly brain 'walked'",
+      "commentary": "A narrated explainer on the FlyWire map, the Princeton simulation and Eon Systems' virtual body, built around what a wiring diagram cannot hold: no chemistry, no change, no learning, no memory. It cites 139,255 neurons and 54.5 million connections. Its own credits say the footage is stock, the key sequences were generated with Google Flow and the narration is an AI voice, and that no FlyWire renders or Eon footage were used, so nothing on screen is the actual simulation.",
+      "first_seen": "2026-12-29",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=iGs6x6yFqoc",
+          "video_id": "iGs6x6yFqoc",
+          "title": "They Uploaded a Dead Fly's Brain — and It Walked",
+          "author": "Xan Moores",
+          "author_url": "https://www.youtube.com/@Alexandremoores",
+          "published": "2026-12-27",
+          "views": "340 views",
+          "duration": "7:29"
+        }
+      ]
+    },
+    {
+      "id": "tech-and-stuff-fly-brain-foundation-model",
+      "track": "science",
+      "title": "The fly brain explained like a foundation model, with a how-to",
+      "commentary": "A September explainer that frames the connectome the way a developer would read a model release: it separates the male CNS (166,691 neurons, about 125 million connections, brain plus nerve cord) that the games used from FlyWire's female brain (139,255 neurons) that most of the science used, then covers how to browse, query, simulate and embody it and reads through the open-source Doom demo. It is a guide to other people's work, not a build of its own.",
+      "first_seen": "2026-12-29",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=cq7roSYcBkc",
+          "video_id": "cq7roSYcBkc",
+          "title": "The Internet Is Torturing a Fruit Fly, but HOW??",
+          "author": "Tech & Stuff",
+          "author_url": "https://www.youtube.com/@techandstuffff",
+          "published": "2026-09-18",
+          "views": "1,751 views",
+          "duration": "7:49"
+        }
+      ]
+    },
+    {
+      "id": "brandicine-fly-plays-pursuitcore",
+      "track": "viral",
+      "title": "'The fly can play Pursuitcore' (Brandicine, archived)",
+      "commentary": "A 32-second clip of a fly-brain model playing the aiming game Pursuitcore, re-uploaded with credit by an archive channel from Brandicine's Discord post of 28 November. The quoted claim is Brandicine's: that the MaleCNS v1.0 connectome's 166,700 neurons were trained with YOLOv5 and video pretraining data to aim with attention in a keyboard environment. No code, method or success measure accompanies it, so how much of the play comes from the connectome rather than the YOLO front end is not shown.",
+      "first_seen": "2026-12-29",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=dx1RE4Vos6U",
+          "video_id": "dx1RE4Vos6U",
+          "title": "The fly can play Pursuitcore",
+          "author": "Pursuitcore Archive",
+          "author_url": "https://www.youtube.com/@Pursuitcorearchive",
+          "published": "2026-12-24",
+          "views": "312 views",
+          "duration": "0:32"
+        }
+      ]
+    },
+    {
+      "id": "jeong-f01-scout-fly-korean",
+      "track": "science",
+      "title": "F01, a connectome-driven scout fly in Minecraft, and what its wiring really does",
+      "commentary": "Jihoon Jeong's Korean-language video about F01, the fruit-fly-connectome agent Jeong's team put into a Minecraft-based AI village, which uses it to ask how much of the behaviour the 138,639-neuron wiring actually explains. It covers the hidden parameters a programmer has to set, a two-line rule matching the connectome on the task, flies that still walk with shuffled wiring, and robustness to unexpected changes as the place the wiring may show its value; it is the same argument as his English 'Interface Illusion' video, made through the team's own build. Jeong's X posts on F01 describe it as a nonverbal neighbour whose behaviour could only be predicted, not asked about.",
+      "first_seen": "2026-12-29",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=THlWM2BKAr4",
+          "video_id": "THlWM2BKAr4",
+          "title": "게임 속 파리에 '진짜 초파리 뇌'를 이식했더니 생긴 일… 뇌과학의 거대한 반전",
+          "author": "Information and Intelligence",
+          "author_url": "https://www.youtube.com/@InformationandIntelligence",
+          "published": "2026-12-28",
+          "views": "63 views",
+          "duration": "8:53"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/hiconcep/status/2105902817248788964",
+          "author": "@hiconcep",
+          "published": "2 Oct 2026",
+          "text": "Our newest AI-village neighbor was a little too big. Meet F01, a nonverbal explorer guided by a fruit-fly connectome. One suggestion—“make it smaller”—helped it fit into village life."
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/hiconcep/status/2111055478956650635",
+          "author": "@hiconcep",
+          "published": "16 Oct 2026",
+          "text": "We gave a real fruit-fly brain a body on our AI village's island. Every other resident there is a language model. This one can't talk. So we couldn't ask it anything. We could only predict. …"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/hiconcep/status/2135765389451903437",
+          "author": "@hiconcep",
+          "published": "23 Dec 2026",
+          "text": "A reader asked what would happen if our simulated fly brain could learn from its past. We once paused the fly at step 160, saved everything, restored it, and let it take 12 more steps. A fresh copy flew 172 steps without stopping. The two matched exactly. …"
+        }
+      ]
+    },
+    {
+      "id": "peter-wang-connectome-gazing",
+      "track": "science",
+      "title": "Connectome gazing: AI-assisted observations across fly and mouse connectomes",
+      "commentary": "Peter Wang reports using AI agents for discovery and review across several open connectomes and keeping 9 of roughly 200 surfaced observations after hold-out tests, a personal taste bar and a literature check. The fly ones include alpha/beta Kenyon cell axons sorting into food-biased and social-biased rings across four fly brains, with individual PAM dopamine neurons wiring to one ring or the other. These are unreviewed, data-mining claims, presented as leads for experiments, with a write-up and code linked; the video accompanies the post.",
+      "first_seen": "2026-12-29",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/BrainsAndTennis/status/2137703562981548325",
+          "author": "@BrainsAndTennis",
+          "published": "29 Dec 2026",
+          "text": "“Inspired” by Claude Conjectures, I gazed at some connectomes with Carbon and Astra and made some interesting observations. … In total, maybe ~200 observations were initially surfaced, and all except 9 were rejected because they failed hold-outs, failed my taste bar, or because they were already published.",
+          "engagement": "80 likes, 7 reposts",
+          "views": "6,736 views"
         }
       ]
     }

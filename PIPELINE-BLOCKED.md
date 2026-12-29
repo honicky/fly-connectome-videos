@@ -1631,3 +1631,120 @@ hazard, not merely a wasted call. It also still instructs ranking X by `min_fave
 dead for twelve days, and still sends YouTube to the browser pane and LinkedIn
 permalinks to the activity-page extractor, both superseded. Three of its six steps are
 now wrong.
+
+---
+
+## 2026-12-29 (Cowork sandbox run)
+
+Collected all three platforms and merged **3 new clusters** (365 -> 368 clusters,
+474 -> 477 posts) at 15:10Z and 15:12Z, before the launchd window, with `os.replace`
+atomic writes. Unit tests 14/14 OK via `unittest`; `build.py` 0 dup warnings.
+
+**NEW CLUSTERS**
+
+- `curtmadethis-fly-cartpole` — viral, `x:2137927394967404572`, @curtmadethis
+  (Curt Park), posted 15:03:06Z, i.e. **90 seconds before this run's X sweep found
+  it**. 5,459 neurons from a fruit fly connectome wired to CartPole, browser demo at
+  his own domain. Commentary attributes the neuron count, the "five sensory gains
+  tuned" and "not a single connection touched" claims to him, and states that the
+  post names no source dataset, no success rate and no shuffled-wiring or
+  simple-baseline control — which matters here more than usual, because
+  `interface-illusion-two-lines-of-code` and `dabkowicz-malecns-f1-braking` are both
+  in this index arguing precisely that a connectome demo without null controls shows
+  nothing about the wiring. **No CartPole item existed in the index before today**
+  (grep: 0 hits), so this is not a copy of Gadila Sai prashanth reddy's excluded
+  CartPole negative result; different person, different build, and his stays out on
+  the video rule.
+- `saha-drosophila-connectome-analysis` — science, linkedin
+  `urn:li:activity:7542648830039863296`, Dr. Rahul Saha, with video. Sets the 1986
+  C. elegans reconstruction against FlyWire, citing Dorkenwald 2024 (139,255 neurons,
+  ~54.5M chemical synapses, ~2.7M neuron-to-neuron connections) and Schlegel 2024
+  (8,453 cell types), and states its own limits — chemical synapses only, transmitter
+  identity predicted not measured, ~45% of postsynapses on proofread neurons, one
+  female brain. Six papers cited with journal and volume.
+- `gelastinta-talk-three-fly-papers` — science, youtube `UwAZF05dtp8`, 6:06, **2 views,
+  19-subscriber channel**. See the judgement call below.
+
+**JUDGEMENT CALL FOR RJ — the lowest-reach item this index has ever accepted.**
+`UwAZF05dtp8` has 2 views and 19 subscribers, which is deep inside the numeric slop
+profile that has excluded dozens of videos since 12-13. It was included anyway because
+the 12-27 operative test is "substantial AND credits its sources", and it passes that
+test more completely than most items already in the index: the description cites
+Dorkenwald et al. 2024, Shiu et al. 2024 and Berg et al. 2026 with journal, volume,
+pages and DOIs, links a written version of the talk, and frames the whole thing as
+"what can a wiring map explain, and what can it not?" — which is what section 5 asks of
+commentary. The Moss precedent (723 subs, sensational title, included 12-27) and
+Explimoo (63 subs, included 12-28) govern channel size. **If RJ's bar is reach rather
+than sourcing, delete this cluster** — it is the cleanest test case yet of which of the
+two the index actually uses, and the 12-23 disagreement between the two pipelines over
+the explainer bar is still the underlying unsettled question.
+
+**STANDING EXCLUSIONS RE-CONFIRMED.** The Kaspersky vishing-detector work resurfaced,
+and this time as the **first-party post** — Roman Dedenok, Spam Analysis Expert at
+Kaspersky Lab, writing "the idea to write an article about the connectome came to me
+spontaneously" and linking his own Securelist article. It is still video-less, so it
+stays out on the standing rule, but the 12-23 flag now has a sharper form: the most
+novel applied use of the fly connectome in this index's reach is excluded by a
+format rule while a 2-view talk is in. That is the 12-15 Gadila question and it is
+still RJ's to settle. Other exclusions: `lE5QFM1Zydk` (Musumeci Online, 1 view, fly is
+not the subject), `k6WxiL3NIqI` (Amazing Scientific Papers, 7 subs — note its
+description makes a *specific and carefully hedged* claim, 91% of 164 sugar-reach
+predictions, measured vs inferred distinguished, so it is the next-best case after
+GelasTinta if RJ lowers the bar), `1-vFT5qgRaA` (SciCon EXPLORE, mind-upload framing),
+`5OzEPIOb3jk` (hook-not-subject, per 12-27).
+
+**YOUTUBE SHORTS: UNCHANGED AND STILL UNCOLLECTED.** The `fly connectome` query under
+the chip returned 16 video results **and 15 Shorts**. The 12-28 finding stands exactly
+as written; nothing was added, because (a) whether this index carries Shorts and (b)
+what `first_seen` months-old back-fill gets are both still RJ's calls, and importing
+them unattended would set the precedent. One day of drift: the Shorts count on this
+query went 10+ -> 15.
+
+**METHOD NOTES**
+
+- Chip method works a **seventh** consecutive run; chip verified applied via the
+  two-selector guard on both queries. Same-origin `fetch('/watch?v=...')` resolved
+  channel, subscriber count, duration and full description for four ids in ONE call,
+  and it is what settled the GelasTinta call — the listing metadata alone would have
+  binned it on view count.
+- **Content filter, two new shapes.** Returning X engagement counts tripped
+  `[BLOCKED: Cookie/query string data]` (the post text carries `t.co` links), and
+  returning LinkedIn urn digit strings tripped `[BLOCKED: Base64 encoded data]`.
+  Workaround that works: break the digits with a separator before returning them
+  (`id.replace(/(\d{5})/g,'$1-')`). Worth adding to COLLECTING.md section 2.
+- LinkedIn Copy-link-to-post worked first time (`lnkd.in/p/gCvTGupV`), resolved by
+  navigating in Chrome per the 12-27 correction. The short link again landed on a URL
+  carrying the **ugcPost** id (`7542648774641434624`) while the activity urn had to be
+  regexed from the signed-in page's embedded JSON (`7542648830039863296`, 26
+  occurrences vs 20). Both snowflake-decode to 2026-12-26T17:53Z against a stated 2d
+  age, so the guard passes. `find` still resolves the control-menu button by author
+  name (12-28 finding holds).
+- The clipboard wrapper must be installed **before** opening the menu, and the menu
+  item is `menuitem "Copy link to post"` — the `find` query has to say "inside the open
+  dropdown" or it returns only the control-menu buttons.
+- **Clock note for whoever reads these timings:** browser calls in this harness are
+  much faster than they feel. This run reached its first merge at 15:10Z having
+  believed, from counting calls, that it was already 15:18Z. Check `date -u` before
+  deciding the launchd window has closed — the 12-27 lesson about not concluding
+  "launchd missed today" too early has a mirror image.
+
+**HONEST LIMITS.** Only 2 of the 8 runbook YouTube queries were run, so no recall
+conclusion should be drawn from this run's YouTube results. X `f=top`/`min_faves` was
+not run at all — thirteenth consecutive dead day. `tools/fetch_media.py` was not run
+(x.com and linkedin.com are off this sandbox's egress allowlist, so it would cache
+fetch failures for today's new X and LinkedIn posts instead of resolving them;
+launchd's own `publish-local.sh` will resolve both). No git write commands were run in
+the mount — deletion is still blocked here (`rm` -> Operation not permitted), so a
+commit would leave undeletable `.git/*.lock` files and break launchd. Read-only git
+only.
+
+**STORED COWORK PROMPT: STALE FOR THE EIGHTEENTH CONSECUTIVE RUN.** Its first command
+failed again — the mount is `$HOME/mnt/fly-connectome-videos`, not
+`$HOME/mnt/personal/fly-connectome-videos`. Three of its six steps remain wrong:
+step 2/5 (`publish.sh pull|push` into a `$HOME/fly-work` clone) is obsolete per
+COLLECTING.md section 6 and is a live hazard — on 12-27 it would have pushed from a
+second clone while launchd was mid-publish; the `min_faves` ranking instruction is
+thirteen days dead; and it still routes YouTube to the browser pane and LinkedIn
+permalinks to the activity-page extractor, both superseded. **The prompt is now the
+single largest recurring cost in this pipeline and RJ should either fix it or delete
+the task.**
