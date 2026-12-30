@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T15:25:27+00:00",
+  "updated": "2026-12-30T15:25:25+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -5934,6 +5934,13 @@
           "text": "He has 163,903 neurons, a cigarette and a pick for MIN Vikings @ NE Patriots. He's our analyst for tonight's Thursday Night Football game, and he's a fruit fly. Fade or follow?",
           "published": "10 Dec 2026",
           "views": "112 views"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/JUNGLE_win_/status/2128627842137104503",
+          "author": "@JUNGLE_win_",
+          "published": "3 Dec 2026",
+          "text": "We gave a fruit fly's brain tonight's Chiefs at Rams spread. 163,903 neurons, simulated one by one. Each team goes in as a smell. Whichever one the brain wants to walk toward is the pick. It took the Rams +1.5."
         }
       ]
     },
@@ -8141,6 +8148,14 @@
           "published": "2026-12-29",
           "views": "1 view",
           "duration": "1:13"
+        },
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543831814210117632/",
+          "author": "Krishna S",
+          "published": "29 Dec 2026",
+          "text": "A whole fruit fly brain, neuron by neuron. 139,229 neurons. … The colours, lighting and camera journey are our choices. The experience shows neuron anatomy, rather than neural activity or synaptic connections.",
+          "urn": "urn:li:activity:7543831814210117632"
         }
       ]
     },
@@ -8280,6 +8295,223 @@
           "text": "“Inspired” by Claude Conjectures, I gazed at some connectomes with Carbon and Astra and made some interesting observations. … In total, maybe ~200 observations were initially surfaced, and all except 9 were rejected because they failed hold-outs, failed my taste bar, or because they were already published.",
           "engagement": "80 likes, 7 reposts",
           "views": "6,736 views"
+        }
+      ]
+    },
+    {
+      "id": "flywire-codex-explorer-demo",
+      "track": "science",
+      "title": "Codex connectome explorer, alpha-release demo",
+      "commentary": "FlyWire's own walkthrough of Codex, its Connectome Data Explorer, at alpha release: browsing reconstructions, annotations and neuron networks from flywire.ai. It is a tour of the query interface, not a simulation, and it makes no claim about what the wiring computes.",
+      "first_seen": "2026-12-30",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=YQoXg_UA-ZY",
+          "video_id": "YQoXg_UA-ZY",
+          "title": "Codex (Connectome Data Explorer) Demo",
+          "author": "FlyWire Princeton",
+          "author_url": "https://www.youtube.com/@flywireprinceton4189",
+          "published": "4 years ago",
+          "views": "703 views",
+          "duration": "4:10"
+        }
+      ]
+    },
+    {
+      "id": "kaigai-ypapa-fly-brain-home-pc",
+      "track": "science",
+      "title": "Running the whole fly-brain model on a home PC, and a prediction that missed",
+      "commentary": "A Japanese-language channel runs the published Shiu et al. FlyWire model at home and stimulates sweet, bitter and looming-detecting neurons in turn. Sweet input reaches the proboscis motor neuron and bitter blocks it, while randomly chosen visual neurons unexpectedly drive the jump neuron through an indirect route whose use in real flies the narrator says is unknown. The video states its own limits: the sweet response is what the model was tuned on, the link to the NeuroMechFly body was hand-made, and walking is not driven by the brain model.",
+      "first_seen": "2026-12-30",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=C59yX_JYIK0",
+          "video_id": "C59yX_JYIK0",
+          "title": "【まさに近未来】ハエの脳を丸ごとパソコンに入れて実験したぞ！！",
+          "author": "海外Yパパラジオ　世界を読み解く",
+          "author_url": "https://www.youtube.com/@海外Yパパ",
+          "published": "2026-12-30",
+          "views": "73,870 views",
+          "duration": "17:10"
+        }
+      ]
+    },
+    {
+      "id": "thatgt-fly-gilla-challenges",
+      "track": "viral",
+      "title": "ThatGT vs. a 'fly brain' in Gilla",
+      "commentary": "A VR creator races and fights an in-game fly across six challenges in Gilla, winning most of them. The video says a real fly's brain was imported into the game, but neither the narration nor the description names a connectome, a model or a method, so nothing shown establishes that the character is driven by fly wiring rather than ordinary game code.",
+      "first_seen": "2026-12-30",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=lRGbp2djHZg",
+          "video_id": "lRGbp2djHZg",
+          "title": "I Put A Fly's Conscious Brain into Gilla...",
+          "author": "ThatGT",
+          "author_url": "https://www.youtube.com/@Thatgtagcreator",
+          "published": "2026-12-29",
+          "views": "120,896 views",
+          "duration": "10:40"
+        }
+      ]
+    },
+    {
+      "id": "coco-fly-brain-aliexpress-drone",
+      "track": "viral",
+      "title": "A FlyWire model wired to a €27 drone (Italian)",
+      "commentary": "The Italian creator COCO connects a 138,639-neuron FlyWire model, running on a laptop, to the camera and controls of a €27 AliExpress drone through the open-source Turbodrone project. By the creator's account an approaching hand or face activates the escape neuron and the drone backs away, after a first flight that ended in a wall and was followed by recalibration. The talk of the fly being alive or suffering is storytelling; no control or measurement is given.",
+      "first_seen": "2026-12-30",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=CuLJ71e85yU",
+          "video_id": "CuLJ71e85yU",
+          "title": "Ho trasferito il cervello di una mosca in un drone. Ecco cosa è successo",
+          "author": "COCO",
+          "author_url": "https://www.youtube.com/@coco.satoru",
+          "published": "2026-12-06",
+          "views": "6,819 views",
+          "duration": "9:12"
+        }
+      ]
+    },
+    {
+      "id": "nues-touhou-router-fly",
+      "track": "viral",
+      "title": "A fly circuit playing Touhou 4 on a TP-Link router",
+      "commentary": "Nues ported Touhou 4 to a TP-Link TL-WR802N router and runs a 2,548-neuron, 25,852-connection circuit extracted from a fly connectome on the same device to play it, quoting a median inference time of 7.45 ms. The description is explicit that the inputs (enemy and bullet positions) are hand-engineered and that a trained readout layer picks the moves, so the play cannot be credited to the wiring alone.",
+      "first_seen": "2026-12-30",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=PvJ1WL2Cgeo",
+          "video_id": "PvJ1WL2Cgeo",
+          "title": "我們得到了賽博果蠅在路由器裡玩東方幻想鄉在GTA7之前🗣🗣🗣",
+          "author": "Nues",
+          "author_url": "https://www.youtube.com/@Nues",
+          "published": "2026-12-19",
+          "views": "62 views",
+          "duration": "4:33"
+        }
+      ]
+    },
+    {
+      "id": "writher-facet-fly-removed-neurons",
+      "track": "science",
+      "title": "Facet-fly: the tracker improved when the fly neurons were removed",
+      "commentary": "WritHer tests whether a 45,669-neuron simulation of the fly visual system, built on FlyVis, can choose where an AI should look, against a control with the same training and tracker but no neurons. The control did better in both reported tests (46.0% vs 42.8% on moving-camera video, 71.7% vs 66.9% on a still webcam). The author limits the result to these simulated neurons, read and trained this way, and links code and a report.",
+      "first_seen": "2026-12-30",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Z5FZO32wRHs",
+          "video_id": "Z5FZO32wRHs",
+          "title": "We gave a computer a fly's brain. Then we removed the neurons.",
+          "author": "WritHer",
+          "author_url": "https://www.youtube.com/@WritHerAI",
+          "published": "2026-12-28",
+          "views": "1 view",
+          "duration": "1:25"
+        }
+      ]
+    },
+    {
+      "id": "ducktronics-duck-robot-fly-brain",
+      "track": "viral",
+      "title": "A duck robot said to react with a 'fly brain'",
+      "commentary": "A 10-second clip from the OMMF2026 maker event of a duck robot by ducktronics. The poster, who is not the builder, says it apparently uses the fly brain for its reactions, fed by simple features extracted from camera images; which connectome or model is involved is not stated.",
+      "first_seen": "2026-12-30",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/karaage0703/status/2129528163030253731",
+          "author": "@karaage0703",
+          "published": "6 Dec 2026",
+          "text": "ducktronicsのアヒルロボ。反応に前話題になった「ハエの脳」を使っているらしいです。カメラ画像から簡単な特徴量を取り出して反応するそう。かわいい！ #OMMF2026",
+          "engagement": "51 likes, 5 reposts"
+        }
+      ]
+    },
+    {
+      "id": "richlev-fruit-flies-video-games",
+      "track": "viral",
+      "title": "RICHLEV reacts to the fly-brain gaming trend",
+      "commentary": "A September reaction video from a 2.5M-subscriber channel that explains the Janelia and Google connectome release and then watches 'I put a fly's conscious brain into Minecraft'. It makes clear that developers are using the published wiring map rather than live flies; it is commentary on other people's builds, not a build of its own.",
+      "first_seen": "2026-12-30",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=RZizGRsh4QY",
+          "video_id": "RZizGRsh4QY",
+          "title": "People Forced Fruit Flies To PLAY VIDEO GAMES",
+          "author": "RICHLEV",
+          "author_url": "https://www.youtube.com/@LEVCHANNEL",
+          "published": "2026-09-14",
+          "views": "116,094 views",
+          "duration": "18:49"
+        }
+      ]
+    },
+    {
+      "id": "ai-fushigi-fly-map-body",
+      "track": "science",
+      "title": "What came from the brain and what people added (Japanese explainer)",
+      "commentary": "A Japanese explainer that colour-codes the embodied-fly demos into parts copied from a real brain and parts added by people. Its listed sources include the Dorkenwald and Shiu papers, the preprint coupling the map to a body, and the study that put a worm's nervous system in a fly body. The description corrects its own headline figure: the roughly 90% accuracy is 91% of 164 predictions, falling to 84% once experiments on nearly silent cells are excluded.",
+      "first_seen": "2026-12-30",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=38FyCawALKc",
+          "video_id": "38FyCawALKc",
+          "title": "ハエの脳の地図を、コンピューターの中の体につないだら、歩きだした。生き返った、わけではない",
+          "author": "AIふしぎ調査室",
+          "author_url": "https://www.youtube.com/@AIふしぎ調査室",
+          "published": "2026-12-25",
+          "views": "335 views",
+          "duration": "11:46"
+        }
+      ]
+    },
+    {
+      "id": "blueprint-doom-fly-learned",
+      "track": "science",
+      "title": "A fly brain plays DOOM: what has it learned?",
+      "commentary": "A short AI-narrated explainer using the DOOMFLY, Fly Hero and Connectocopter projects to argue that a wiring map can show instinct and bias but not what experience has taught an animal. It cites work on individual wiring differences and on learning weakening specific connections, and credits its footage; it presents no new experiment.",
+      "first_seen": "2026-12-30",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=drjV3psO2YU",
+          "video_id": "drjV3psO2YU",
+          "title": "A Fly Brain Plays DOOM. What Has It Learned?",
+          "author": "Blueprint of Intelligence",
+          "author_url": "https://www.youtube.com/@BlueprintOfIntelligence",
+          "published": "2026-12-29",
+          "views": "59 views",
+          "duration": "4:25"
+        }
+      ]
+    },
+    {
+      "id": "no-failsafe-fly-brain-online",
+      "track": "science",
+      "title": "They put a fly's brain online: a short film on copies and consent",
+      "commentary": "A sourced short film that sets the Minecraft, Doom, rhythm-game and Bitcoin fly demos beside the Visible Human Project, whose donor's body has been online since 1994, to ask what people do with a copy once anyone can have one. The description says nothing in it shows that the simulated fly feels anything and that scenes marked SIMULATION are fiction.",
+      "first_seen": "2026-12-30",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=n0oLNzqBgZQ",
+          "video_id": "n0oLNzqBgZQ",
+          "title": "They Put a Fly’s Brain Online. Look What We Did With It.",
+          "author": "No Failsafe Docs",
+          "author_url": "https://www.youtube.com/@NoFailsafeDocs",
+          "published": "2026-12-29",
+          "views": "388 views",
+          "duration": "8:51"
         }
       ]
     }
