@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T15:25:25+00:00",
+  "updated": "2026-12-31T15:23:40+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -8512,6 +8512,200 @@
           "published": "2026-12-29",
           "views": "388 views",
           "duration": "8:51"
+        }
+      ]
+    },
+    {
+      "id": "guardabrazo-every-neuron-malecns",
+      "track": "science",
+      "title": "Every Neuron: picking one cell out of a male fly's nervous system in the browser",
+      "commentary": "A browser explorer of the male fly nervous system built by Federico Guardabrazo, in which the dense tangle of fibres thins out until a single cell can be clicked and its name, signalling chemical and fibre length read off. The showcase write-up states it draws 22,691 cells, about one of each type plus its bilateral twin, out of the 166,000-plus neurons in the September 2026 male brain and nerve-cord map, as roughly 4.4 million camera-facing flat strips shaded to look round rather than as tubes, over HHMI Janelia's public data traced first by Google Research's AI and then corrected by people. It renders measured anatomy and nothing else: no activity, no simulation and no claim about what the wiring computes. The post indexed here is the WebGL/WebGPU showcase account's, which credits Guardabrazo and links the piece; no post by the builder was found.",
+      "first_seen": "2026-12-31",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/WebGL_WebGPU/status/2138638335463571835",
+          "author": "@WebGL_WebGPU",
+          "text": "A fly's nervous system, on a site made in a weekend. The fibers look round, but they're flat strips that keep turning to face you. Every Neuron by guardabrazo with threejs",
+          "published": "31 Dec 2026"
+        }
+      ]
+    },
+    {
+      "id": "byun-living-network-browser-robot",
+      "track": "science",
+      "title": "A browser robot steered by fly-connectome wiring that learns and forgets",
+      "commentary": "DJ Byun reports building a real-time browser robot whose perception, memory and steering come from a running network rather than an if-else tree or pre-trained frozen weights, by mapping neuron positions, wiring and regions from the public FlyWire and BANC connectomes into a GPU particle system and adding regional roles and plasticity rules taken from published papers. He says physiological constants were found with a closed loop pairing a deterministic verifier with AI diagnostics, and that the causal wiring of the core circuits was then cut down to a small robot brain with innate and learned memory, natural forgetting, octopamine slowing that decay and an arousal pacemaker. The claimed outcome is stated only as measurable gains in accuracy and search efficiency: the post gives no figures, no baseline and no shuffled-wiring control, which is the comparison the Interface Illusion post already in this index argues such demos need. He also states the parameters were tuned by manual trial and error and that the behaviour was shaped deliberately toward a persistent temperament.",
+      "first_seen": "2026-12-31",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544225555836100608/",
+          "urn": "urn:li:activity:7544225555836100608",
+          "title": "I built a real-time browser robot simulation driven by a Living Neural Network",
+          "author": "DJ Byun",
+          "author_url": "https://www.linkedin.com/in/dj-byun-a0168611/",
+          "author_title": "Technical Artist and Engineer at Apple",
+          "published": "31 Dec 2026",
+          "text": "I built a real-time browser robot simulation driven by a Living Neural Network, where perception, memory, and steering come solely from neural connections. It started with the fruit fly brain, using the public FlyWire and BANC connectomes, mapped into a dynamic GPU particle system with regional roles and plasticity rules from neuroscience papers."
+        }
+      ]
+    },
+    {
+      "id": "ice-days-bokeh-fly-prey",
+      "track": "viral",
+      "title": "Hunting flies that run on a MaleCNS model in a spider game (Russian)",
+      "commentary": "The developer of BOKEH: Woven Soul, a game about a tiny jumping spider, first gave its prey flies 300 visual neurons feeding two giant fibres, then what the video gives as all 166,000 neurons and 6 million connections of the MaleCNS map. The developer says feeding, grooming, turning and takeoff arise from the wiring without being scripted one by one, and that an early version without neuronal fatigue fell into runaway, seizure-like activity. The struggle after capture is ordinary game code, as the video itself says, and no shuffled-wiring comparison is shown.",
+      "first_seen": "2026-12-31",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=InJM-OH-Uew",
+          "video_id": "InJM-OH-Uew",
+          "title": "ОХОЧУСЬ НА МУХ С НАСТОЯЩИМ МОЗГОМ В СВОЕЙ ИГРЕ!",
+          "author": "ICE DAYS",
+          "author_url": "https://www.youtube.com/@ICE_DAYS",
+          "published": "2026-12-30",
+          "views": "4,270 views",
+          "duration": "8:40"
+        }
+      ]
+    },
+    {
+      "id": "keskiner-drosophila-mancalae",
+      "track": "viral",
+      "title": "Drosophila Mancalae: fly brains playing mancala",
+      "commentary": "Ömer Kaan Keskiner released a browser game in which flies built on Janelia's open connectome data play mancala against each other on a banana, a kiwi or a petri dish, with the active neurons shown as they choose a move. Keskiner says the flies were taught the game with the help of AI and are also being used to try new rules for three or more players. The post does not say how much of the play comes from the wiring and how much from the training, and reports no win rates or control.",
+      "first_seen": "2026-12-31",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544315853282942976/",
+          "urn": "urn:li:activity:7544315853282942976",
+          "author": "Ömer Kaan Keskiner",
+          "author_url": "https://www.linkedin.com/in/omer-kaan-keskiner/",
+          "author_title": "Researcher @ ITU & IZU NAR | M.Sc. Student in Nuclear Engineering",
+          "published": "31 Dec 2026",
+          "text": "A project I have been working on for a while, Drosophila Mancalae, is now live on my GitHub page. Using open data extracted from a real fruit fly's brain previously published by Janelia, I taught these fruit flies how to play Mancala with the help of artificial intelligence."
+        }
+      ]
+    },
+    {
+      "id": "nazir-silenced-descending-neurons",
+      "track": "science",
+      "title": "Silencing the neurons that carry orders out of a simulated fly brain",
+      "commentary": "Abdul Raheem Nazir progressively silenced the output neurons, about 1% of the total, in a 138,639-neuron FlyWire simulation connected to a NeuroMechFly body, as an analogy for motor neuron disease. By Nazir's figures, activity inside the brain stayed at 99% and seven stimuli could still be told apart, while the signal at the output fell to chance and the body walked 45 mm instead of 104 mm. That cutting the outputs stops the body is largely built into the setup, and the model reproduces a damage pattern, not the disease.",
+      "first_seen": "2026-12-31",
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544383128383934464/",
+          "urn": "urn:li:activity:7544383128383934464",
+          "author": "Abdul Raheem Nazir",
+          "author_url": "https://www.linkedin.com/in/abdul-raheem-nazir/",
+          "author_title": "MSc in Robotics student, University of Sheffield | Co-Founder & CEO @ ExperiqLabs",
+          "published": "31 Dec 2026",
+          "text": "I switched off 1% of a brain. The brain kept working. The body stopped. My last project of 2026: the damage pattern of motor neuron disease, simulated in a fruit fly's brain (all 138,639 neurons, from the FlyWire map)."
+        }
+      ]
+    },
+    {
+      "id": "magboo-internet-fly-brain-map",
+      "track": "science",
+      "title": "What the internet did with the fly brain map (Portuguese)",
+      "commentary": "A 26-minute Brazilian Portuguese survey of the fly-brain builds, covering Minecraft, DOOM, crypto trading, Pokémon and a quadruped robot, that separates what the network does from what the programmer supplies in each. It dwells on the Doom Fly Control tests, in which, as the video reports them, an untrained fly model survived about as long as a brainless scripted controller over 20 runs each, while shuffling the wiring did change the response in the sugar circuit. Papers and original projects are linked, and the game scenes are labelled as illustrations.",
+      "first_seen": "2026-12-31",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=iANvkxhi2x4",
+          "video_id": "iANvkxhi2x4",
+          "title": "O que a internet fez com o mapa do cérebro de uma mosca?",
+          "author": "Magboo",
+          "author_url": "https://www.youtube.com/@magbooBr",
+          "published": "2026-12-30",
+          "views": "21 views",
+          "duration": "26:41"
+        }
+      ]
+    },
+    {
+      "id": "shinya-ai-cyborg-fly-zundamon",
+      "track": "science",
+      "title": "The 'cyborg fly' preprint explained by Zundamon (Japanese)",
+      "commentary": "A Japanese character-dialogue explainer of Muñoz Arias's 2026 preprint, which put male and female fly wiring into simulated bodies. It reports that bent joints pushed back in 20 of 20 male and 19 of 20 female actuator settings, that some control wirings could not be told apart from the fly's, and that coordinated walking needed a human-made gait module. The desk robot in the second half is a thought experiment and is introduced as one.",
+      "first_seen": "2026-12-31",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=PA-W3LZu7yk",
+          "video_id": "PA-W3LZu7yk",
+          "title": "【ずんだもん解説】ハエの神経の配線を入れた作り物のハエが、脚を曲げると押し返した。中にハエはいる？",
+          "author": "深夜のAI思考実験",
+          "author_url": "https://www.youtube.com/@深夜のAI思考実験",
+          "published": "2026-12-19",
+          "views": "176 views",
+          "duration": "15:30"
+        }
+      ]
+    },
+    {
+      "id": "abvx-wiring-make-it-walk",
+      "track": "science",
+      "title": "Can a fly's brain wiring make it walk?",
+      "commentary": "A two-minute overview of Muñoz Arias's preprint 'The cyborg fly', asking how much of a simulated walk comes from the wiring, the body or the movement controller. It reports that a joint-resistance reflex survived nearly all actuator settings while six-legged walking did not emerge without an engineered stand-in. The clips are earlier NeuroMechFly demonstrations and original animation, labelled as not being results from the preprint.",
+      "first_seen": "2026-12-31",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=XGivYH6Yzh4",
+          "video_id": "XGivYH6Yzh4",
+          "title": "Can a Fly’s Brain Wiring Make It Walk?",
+          "author": "ABVx | AI & Creative Tech",
+          "author_url": "https://www.youtube.com/@ABV_Creative",
+          "published": "2026-12-02",
+          "views": "162 views",
+          "duration": "1:58"
+        }
+      ]
+    },
+    {
+      "id": "decoded-meaning-virtual-fly-grooming",
+      "track": "science",
+      "title": "Which part of the virtual fly's grooming came from its brain?",
+      "commentary": "An explainer that follows one gesture in Eon Systems' virtual fly, antennal grooming, from simulated dust to moving legs. It credits the engineers with the dust input and many of the output connections, the brain model with the grooming signal, and separately trained controllers with the leg movement, and sets this beside laboratory footage from Hampel et al. The 3D sequences are the channel's own illustrations rather than Eon's simulation, which the description states.",
+      "first_seen": "2026-12-31",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=__MSGQbbvfA",
+          "video_id": "__MSGQbbvfA",
+          "title": "A Virtual Fly Moved. Was Its Brain in Control?",
+          "author": "Decoded Meaning",
+          "author_url": "https://www.youtube.com/@DecodedMeaning",
+          "published": "2026-12-20",
+          "views": "3 views",
+          "duration": "7:55"
+        }
+      ]
+    },
+    {
+      "id": "zundamon-ikimono-fly-wiring-switch",
+      "track": "science",
+      "title": "Zundamon presses the switch on a fly's wiring diagram (Japanese)",
+      "commentary": "A six-minute Japanese character skit covering the female FlyWire map, the Shiu et al. sweet and bitter taste simulations, Eon Systems' embodied fly and the games built on the 2026 male map. It includes the Carboncopies Foundation's objection that no fly was uploaded, and says that people choose which neurons drive which game actions. Sources are linked, and the characters' lines are flagged as invented.",
+      "first_seen": "2026-12-31",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=DqsNEPyybgw",
+          "video_id": "DqsNEPyybgw",
+          "title": "ハエの脳の「配線図」をパソコンに入れて、スイッチを押してみたら…",
+          "author": "ずんだもんのいきもの電脳局",
+          "author_url": "https://www.youtube.com/@ずんだもんのいきもの電脳局",
+          "published": "2026-12-28",
+          "views": "7 views",
+          "duration": "5:48"
         }
       ]
     }

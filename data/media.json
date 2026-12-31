@@ -726,6 +726,51 @@
   ],
   "fetched": "2026-12-30"
  },
+ "linkedin:7544225555836100608": {
+  "status": "ok",
+  "poster": "https://media.licdn.com/dms/image/v2/D5605AQFAhygY7eY5Bg/videocover-high/B56aLJ5FN.HMBM-/0/1798683522414?e=2147483647&v=beta&t=DrKsHNXjaiPJvCijRQQ4yZASLesNUMXjdr3TYdgIk20",
+  "sources": [
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D5605AQFAhygY7eY5Bg/mp4-640p-30fp-crf28/B56aLJ5FN.HMB4-/0/1798683528781?e=2147483647&v=beta&t=FpthXVDHfd5TPMxYitbMlsgTbNGAwRuZatU3i_UCvH8",
+    "bitrate": 890467
+   },
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D5605AQFAhygY7eY5Bg/mp4-720p-30fp-crf28/B56aLJ5FN.HMB8-/0/1798683530503?e=2147483647&v=beta&t=RwAXE5f3IOOLrHx25PsVGUB5C_zZy18s3ukV_CHAL-I",
+    "bitrate": 1157275
+   }
+  ],
+  "fetched": "2026-12-31"
+ },
+ "linkedin:7544315853282942976": {
+  "status": "ok",
+  "poster": "https://media.licdn.com/dms/image/v2/D4D05AQGu9V2bDdx6Jw/videocover-high/B4DaLLLRFrJYBQ-/0/1798705059696?e=2147483647&v=beta&t=fMGbl154b4NBoufZWtNPq3n2IPn-GW2ndu9FqVdhpMc",
+  "sources": [
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQGu9V2bDdx6Jw/mp4-640p-30fp-crf28/B4DaLLLRFrJYB8-/0/1798705060776?e=2147483647&v=beta&t=7rstp86oUWSeQwoULonZBOxC_EtaGKwZ-Wp6399wNoY",
+    "bitrate": 1027283
+   },
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4D05AQGu9V2bDdx6Jw/mp4-720p-30fp-crf28/B4DaLLLRFrJYCA-/0/1798705060495?e=2147483647&v=beta&t=Fn0baTOwGYMZJPxT2d1iW8lrJrDIJKflll7Y1KmjCF0",
+    "bitrate": 1421164
+   }
+  ],
+  "fetched": "2026-12-31"
+ },
+ "linkedin:7544383128383934464": {
+  "status": "ok",
+  "poster": "https://media.licdn.com/dms/image/v2/D4E05AQGqG_nc7SGDhQ/videocover-high/B4EaLMIWrBIIBI-/0/1798721075158?e=2147483647&v=beta&t=h7IzcjpQV6jPeS0UeHHhLIc7WfYB3_eTtveotU6eF6g",
+  "sources": [
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQGqG_nc7SGDhQ/mp4-640p-30fp-crf28/B4EaLMIWrBIIB0-/0/1798721085898?e=2147483647&v=beta&t=6ZTSD_AJ3aBJzgwKctACje9JgKa9aj4Il7HyAYpVrr4",
+    "bitrate": 288458
+   },
+   {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQGqG_nc7SGDhQ/mp4-720p-30fp-crf28/B4EaLMIWrBIIB4-/0/1798721085899?e=2147483647&v=beta&t=Ew7f6rkiIQySMKvmZqIjXZ81_2KgY-5xx1pP5cRxCwY",
+    "bitrate": 400529
+   }
+  ],
+  "fetched": "2026-12-31"
+ },
  "x:1096481932211310593": {
   "status": "ok",
   "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1096481601486290945/pu/img/dAZnEcnuIcNCQqoc.jpg",
@@ -969,7 +1014,7 @@
  "x:2097296324039459208": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2097349578572112280": {
   "status": "ok",
@@ -998,7 +1043,7 @@
  "x:2097407882400538947": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2097527368919470162": {
   "status": "ok",
@@ -1051,7 +1096,7 @@
  "x:2097672923477881228": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2097711063135383642": {
   "status": "ok",
@@ -1104,7 +1149,7 @@
  "x:2097975267855884323": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2098012107652391357": {
   "status": "ok",
@@ -1253,7 +1298,7 @@
  "x:2098447930105753723": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2098465568269680794": {
   "status": "ok",
@@ -1282,7 +1327,7 @@
  "x:2098506303064674742": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2098508012168290696": {
   "status": "ok",
@@ -1383,7 +1428,7 @@
  "x:2098664783763411113": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2098717831097634865": {
   "status": "ok",
@@ -1412,7 +1457,7 @@
  "x:2098739865508626644": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2098820460502716835": {
   "status": "ok",
@@ -1565,7 +1610,7 @@
  "x:2099779677099553248": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2099820536947749162": {
   "status": "ok",
@@ -1618,7 +1663,7 @@
  "x:2099834478655135911": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2099959576212988254": {
   "status": "ok",
@@ -1719,7 +1764,7 @@
  "x:2100716203203580357": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2100922642286960663": {
   "status": "ok",
@@ -1748,7 +1793,7 @@
  "x:2101286587590144179": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2101496126620758117": {
   "status": "ok",
@@ -1873,7 +1918,7 @@
  "x:2102393534498177193": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2102476235830067672": {
   "status": "ok",
@@ -2266,7 +2311,7 @@
  "x:2105902817248788964": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2106064814502007124": {
   "status": "ok",
@@ -2367,7 +2412,7 @@
  "x:2111055478956650635": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2111589148146749616": {
   "status": "ok",
@@ -2880,7 +2925,7 @@
  "x:2127505335799910801": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2127571641064669453": {
   "status": "ok",
@@ -2933,7 +2978,7 @@
  "x:2128627842137104503": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2129443141124268172": {
   "status": "ok",
@@ -2962,7 +3007,7 @@
  "x:2129528163030253731": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2129550430531109368": {
   "status": "ok",
@@ -3039,7 +3084,7 @@
  "x:2129980580771053578": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2130117867517751605": {
   "status": "ok",
@@ -3092,12 +3137,12 @@
  "x:2130171580739436707": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2130246615600336951": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2130491367507849491": {
   "status": "ok",
@@ -3358,61 +3403,66 @@
  "x:2134640422819693048": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2135433693887975708": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2135765389451903437": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2135814642936995935": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2136069384716349681": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2136722384841527315": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2136832074438824172": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2137089955608535414": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2137154909002752239": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2137192478079889715": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2137703562981548325": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
  },
  "x:2137927394967404572": {
   "status": "error",
   "error": "HTTP Error 403: Forbidden",
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
+ },
+ "x:2138638335463571835": {
+  "status": "error",
+  "error": "HTTP Error 403: Forbidden",
+  "fetched": "2026-12-31"
  }
 }

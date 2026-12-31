@@ -1748,3 +1748,179 @@ thirteen days dead; and it still routes YouTube to the browser pane and LinkedIn
 permalinks to the activity-page extractor, both superseded. **The prompt is now the
 single largest recurring cost in this pipeline and RJ should either fix it or delete
 the task.**
+
+## 2026-12-30 — an empty YouTube description is not evidence of no sourcing
+
+**Method correction, and the most actionable thing in this note.** This run applied the
+12-27 operative test ("substantial AND credits its sources") by reading only YouTube's
+`shortDescription` field, via the same-origin `fetch('/watch?v=...')` trick from 12-28/12-29.
+Three videos were excluded today on the grounds that the field was empty, i.e. "credits
+nothing". Launchd then INCLUDED one of them in the same window: `drjV3psO2YU`
+(Blueprint of Intelligence, 53 views at sweep time, 1d) is now
+`blueprint-doom-fly-learned`, and its commentary states that it credits the DOOMFLY,
+Fly Hero and Connectocopter projects and cites work on individual wiring differences.
+So the sourcing is carried in the video itself — on-screen credits or narration — and
+the description field is silent about it.
+
+Consequences:
+
+1. **An empty `shortDescription` must stop being treated as "credits nothing".** It is
+   evidence of nothing at all. A future run that wants to apply the 12-27 test to a
+   no-description video has to look at the video, not the metadata.
+2. **One exclusion today is now doubtful and needs settling:** `_2A7ZoULoqM`
+   ("Nobel Discoveries", *166,700 Neurons to Vi…*, 184 views, 1mo, 604 s, no description,
+   channel absent from the index). 166,700 is MaleCNS-sized. It was excluded only because
+   the description was empty plus the numeric slop profile. It was NOT added here, because
+   "my test was weak" is not positive evidence that it credits anything, and adding it
+   unattended would be a guess. 60 seconds of RJ's time, or one future run opening the video.
+3. `Zxadr-OiKFM` (Synapse ONE Games, *The Fly – Housefly Simulator v1.2 trailer*, 45 s,
+   53 views, no description) STAYS excluded on grounds independent of the description:
+   it is a life-sim game trailer that asserts no connectome substrate at all.
+
+**Third inter-pipeline disagreement on the inclusion bar** (after tiny-matters on 12-23 and
+the GelasTinta 2-view call on 12-29), and the cleanest one yet, because the two pipelines
+judged the *same video in the same minute* and the disagreement traces to a mechanical
+difference in what each one read, not to a difference in taste. That is fixable; the
+underlying 12-15/12-23 question about what the bar actually is still is not, and is RJ's.
+
+**Content filter, a new shape.** Returning the result list for the `MaleCNS fly brain`
+query tripped `[BLOCKED: Cookie/query string data]` and discarded it. The cause is a video
+TITLE whose punctuation reads as query-string syntax (the page carried
+"I Uploaded A Fruit Fly Brain To Reply To My Emails"). Stripping `[?&=@.]` from titles
+before returning fixed it first time. Belongs in COLLECTING.md section 2 beside the
+12-29 t.co and base64 shapes. Note the earlier chip extractions on four other queries
+returned fine, so this is title-dependent, not query-dependent.
+
+**New cluster and why back-fill was allowed.** `flywire-codex-explorer-demo`
+(`YQoXg_UA-ZY`, FlyWire Princeton, *Codex (Connectome Data Explorer) Demo*, 703 views,
+4 years old, 4:10). This is a 4-year-old video and section 5 makes `first_seen` drive
+ordering, so it is exactly the back-fill question 12-28 left open for Shorts. It was added
+anyway because the precedent is directly on point rather than inferred: the index already
+carries two sibling videos from the same channel and era — `flywire-cave-workshop`
+(`B5EeqVlOqjk`, 3y) and `flywire-interactive-visualizations` (`nfNpraTEY5o`, 3y) — both
+back-filled with `first_seen` 2026-10-04, i.e. the date seen, not the publish date. Kept
+as its own cluster rather than folded into `flywire-interactive-visualizations` (whose
+commentary already mentions Codex) because section 4 keeps distinct videos separate.
+If RJ's view is that 4-year-old back-fill should not take a top-of-page slot, the fix is
+to `first_seen` policy generally, not to this cluster.
+
+**Shorts: unchanged.** Every YouTube query this run carried 29–31 `/shorts/` links;
+`items.json` still has 0 `/shorts/` URLs out of 504. Both 12-28 questions (does the index
+carry Shorts, and what `first_seen` does months-old back-fill get) are still RJ's.
+
+**Stored Cowork prompt: stale for the NINETEENTH consecutive run**, and its
+`$HOME/mnt/personal/...` path cost the first command again. Three of its six steps are
+wrong: `publish.sh pull|push` into a `$HOME/fly-work` clone (obsolete per COLLECTING.md
+section 6, and a live hazard per 12-27), the `min_faves` ranking (f=top not run at all
+today, fourteenth dead day), and the browser-pane-YouTube / activity-page-LinkedIn methods.
+
+## 2026-12-31 (cowork sandbox run)
+
+Merged 2 new clusters at 15:11:16Z, before the launchd window. 388 -> 390 clusters,
+504 -> 506 posts. Unit tests 14/14 OK, build.py 0 dup warnings.
+
+**NEW: guardabrazo-every-neuron-malecns** (science, x:2138638335463571835).
+Federico Guardabrazo's browser explorer of the male fly nervous system. Figures
+attributed to the webgpu.com showcase write-up: 22,691 cells drawn (one per type
+plus bilateral twin) out of the 166,000+ in the September 2026 male brain/nerve-cord
+map, ~4.4M camera-facing flat strips shaded to look round, HHMI Janelia public data,
+Google Research AI first pass then human proofreading. Renders measured anatomy
+only - no activity, no simulation.
+
+**JUDGEMENT CALL FOR RJ - third-party post as a cluster's PRIMARY item.** This is a
+first for the index. The artifact is a *website*, and canonical_url only understands
+youtube/x/linkedin, so the only indexable item is the WebGL/WebGPU showcase account's
+post. That account is NOT the excluded-aggregator profile: it credits Guardabrazo by
+name and links the piece, unlike DailyAIObserver / frontpostglobal / CheckThisOut /
+stocktrader / Kaos_Vs_Control, which re-share uncredited. Searched for a first-party
+post and found none: `from:guardabrazo` returns 0 posts, and a `"every neuron"
+(fly OR "fruit fly")` sweep found the showcase post as the only one about the piece.
+Precedent tension: 12-25 ziyouzhixu was EXCLUDED as a third-party explainer and
+launchd indexed slvDev's own post the next day - but there a first-party post existed.
+Commentary states plainly whose post is indexed and whose build it is. If RJ's rule is
+that the primary item must be the builder's own post, delete this cluster.
+
+**NEW: byun-living-network-browser-robot** (science, linkedin
+urn:li:activity:7544225555836100608). DJ Byun (Technical Artist and Engineer at Apple),
+posted 02:18Z today. Real-time browser robot whose perception, memory and steering run
+on a network rather than an if-else tree or frozen pre-trained weights; neuron
+positions, wiring and regions from public FlyWire and BANC mapped into a GPU particle
+system with plasticity rules from published papers; physiological constants found with
+a closed loop ("BrainLoop") pairing a deterministic verifier with AI diagnostics; core
+circuits then cut down to a small robot brain with innate/learned memory, forgetting,
+octopamine slowing decay and an arousal pacemaker. Commentary records that the only
+stated outcome is "measurable gains in accuracy and search efficiency" with NO figures,
+NO baseline and NO shuffled-wiring control - the exact comparison that
+interface-illusion-two-lines-of-code, indexed four days earlier and surfaced by the same
+LinkedIn query today, argues these demos need.
+
+**METHOD CORRECTION, section 3 - the urn occurrence-count heuristic is NOT reliable.**
+Runs on 12-14, 12-16, 12-17, 12-23 and 12-29 all picked the activity urn because it
+appeared MORE often than the ugcPost id in the signed-in post page's embedded JSON
+(22 vs 15, 30 vs 15, 26 vs 20...). Today that reversed: ugcPost:7544225457072906240
+appeared 40 times and activity:7544225555836100608 only 12. Picking "most occurrences"
+would have built a wrong feed/update link. Select by urn TYPE, never by count; use the
+snowflake decode as the guard (both ids here decode to 2026-12-31T02:18Z against a
+stated 12h age, so both belong to this post). Copy-link-to-post returned
+lnkd.in/p/gviWAxcV and resolving it by navigating in Chrome worked first time, per the
+12-27 correction.
+
+**BORDERLINE, EXCLUDED, flagged:** @sixstepfly x:2138633840113418453 (today 13:50Z,
+video) "Introducing sixstep: a neurological research platform founded by a team of
+three 2018 MCM winners... how can we incentivise new research into the study of the
+brain... let everyday people connect their own [truncated]". First-party and not
+crypto/slop/aggregator, but it is a platform launch announcement that establishes no
+connectome artifact, states no neuron count and demonstrates nothing - excluded on the
+TensorTantrum (12-26) basis. The "incentivise" framing plus a truncated body means it
+may be worth 60 seconds of RJ's time if sixstep ships something.
+
+**TWO UNINDEXED LEADS, not chased (out of the runbook queries, found incidentally).**
+A `"every neuron" (fly OR "fruit fly")` sweep surfaced @SterlingCooley
+(2026-11-28, video) and @Inm23 (2026-11-27, video), neither indexed and neither matching
+any of the three runbook X queries. Both are ~5 weeks old so they are back-fill, not
+same-window material, and section 5's first_seen rule makes back-fill dating RJ's open
+question (see 12-28 Shorts note). Left for a later run.
+
+**SHORTS: unchanged, nineteenth day.** The fly connectome query returned 31 /shorts/
+links; items.json still has 0 /shorts/ URLs out of 506. Both 12-28 questions (does the
+index carry Shorts, and what first_seen does months-old back-fill get) are still RJ's.
+
+Collection: X via Chrome OK (logged in), all three runbook queries + two ad-hoc. Query 1
+(9 posts) gave guardabrazo; the rest were the TapeOut/fruitfly_world on-chain NAND
+campaign (mefta_, Arisetushar, naimulislam) per the crypto rule, stocktrader and
+Ronald_vanLoon (fifth ZentrixHQ re-share) per the aggregator rule, STACCoverflow
+(C. elegans, off topic per the it_belkin precedent), 0xqinshi (general AI tooling), and
+_macki, a third-party explainer quoting the already-indexed Core Memory Eon interview.
+Query 2 ("fly connectome" OR MaleCNS) 13 posts, only 2 with video and both already
+indexed (klaudar, webxos); the other 11 video-less, mostly the BryceWeiner token push
+(Larpcheckbot x3, chadpatrick, HappyNappyCakes) plus the still-unverified hiconcep lead
+from 12-28. Query 3 (the 12-21 additive fix) 10 posts, gave sixstepfly and otherwise
+standing exclusions. f=top/min_faves NOT run - FIFTEENTH consecutive dead day.
+LinkedIn via Chrome OK, both runbook queries, 9 posts each. Query 1 had 2 videos (Saha
+already indexed, Byun kept); the 12-23 walk-up-from-video owner method resolved both at
+depth 5 first time. Query 2 had 2 videos (Byun again, and Dr. Prateek Meena's rabies
+neuropathology post - a false match). Video-less or off topic: Jihoon Jeong (already
+indexed, urn 7542857499712995329), imbros.ai newsletter, Hakimeh Mazaheri's
+Persian-language explainer of the Kaspersky vishing work (third-party AND video-less,
+so doubly out - the 12-15 Gadila/Kaspersky video-rule question is unchanged and still
+RJ's), plus false matches on fly/connect (ProofWork AI, LinkedIn scraping write-up,
+PIVOT aviation, Verilog internship). YouTube: the "Recently uploaded" chip works a
+NINTH consecutive run, verified applied via the two-selector guard on both queries;
+0 kept, every result already indexed or a standing exclusion (lE5QFM1Zydk now 3 views,
+5OzEPIOb3jk hook-not-subject). HONEST LIMIT: only 2 of the 8 runbook YouTube queries
+were run, so draw no recall conclusion.
+
+Did NOT run tools/fetch_media.py (x.com and linkedin.com are off this sandbox's egress
+allowlist; leaving media.json untouched lets launchd's own publish-local.sh resolve
+today's new X and LinkedIn posts into playable cards instead of caching failures). Ran
+NO git write commands in the mount - deletion is still blocked here, so a commit would
+leave undeletable .git/*.lock files and break launchd; read-only git only.
+
+**STORED COWORK PROMPT STALE FOR THE TWENTIETH CONSECUTIVE RUN.** Its first command
+still fails ($HOME/mnt/personal/... does not exist; the mount is
+$HOME/mnt/fly-connectome-videos). Three of its six steps remain wrong: steps 2 and 5
+(publish.sh pull|push into a $HOME/fly-work clone) are obsolete per COLLECTING.md
+section 6 and a live hazard - following them would push from a second clone and put
+origin ahead of the Mac's clone, which publish-local.sh then refuses; the min_faves
+ranking instruction is fifteen days dead; and its browser-pane YouTube / activity-page
+LinkedIn methods are both superseded. RJ should fix the prompt or delete the task.
