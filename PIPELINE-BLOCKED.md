@@ -1924,3 +1924,107 @@ section 6 and a live hazard - following them would push from a second clone and 
 origin ahead of the Mac's clone, which publish-local.sh then refuses; the min_faves
 ranking instruction is fifteen days dead; and its browser-pane YouTube / activity-page
 LinkedIn methods are both superseded. RJ should fix the prompt or delete the task.
+
+### 2026-12-31 addendum
+
+launchd fired 15:24:17Z, committed 4c3deef "Publish 2026-12-31: 398 entries", pushed,
+local==origin==4c3deef, working tree clean, no new .git/*.lock, 0 duplicate cluster ids
+and 0 duplicate urls. Both of this run's clusters are in that commit. 390 -> 398
+clusters / 506 -> 514 posts; launchd added 8 of its own (ice-days-bokeh-fly-prey,
+keskiner-drosophila-mancalae, nazir-silenced-descending-neurons,
+magboo-internet-fly-brain-map, shinya-ai-cyborg-fly-zundamon, abvx-wiring-make-it-walk,
+decoded-meaning-virtual-fly-grooming, zundamon-ikimono-fly-wiring-switch).
+
+**NEW FINDING - a LINKEDIN recall gap, the first evidence of one.** Two of launchd's 8
+are LinkedIn (keskiner-drosophila-mancalae, nazir-silenced-descending-neurons) and this
+run's LinkedIn sweep surfaced NEITHER, despite running both runbook queries and getting
+a healthy 9 posts each. Every prior inter-pipeline gap has been on YouTube; LinkedIn has
+been treated as this run's solid ground since 12-11, and the 12-19 and 12-25 notes
+explicitly rest on "launchd covers YouTube, this run covers X and LinkedIn". That
+division is now doubtful. Worth checking next run whether the cause is the
+`datePosted="past-week"` bound, the two fixed keyword strings (the 12-21 X fix was
+exactly this - a query-string gap, not a recall failure, fixed additively), or the feed
+under-rendering below the ~9 posts both queries return. Note the keywords: "mancalae"
+and "silenced descending neurons" would not match either runbook query's literal terms,
+which points at the query strings rather than at recall - the same diagnosis as 12-21.
+
+MEDIA, self-healing: fetch_media.py resolved the Byun LinkedIn post to status ok with a
+poster, so that is a playable card, but cached x:2138638335463571835 as "error". Per the
+script's own header "error" entries are retried next run while "novideo" is not, so
+tomorrow's launchd run should resolve the guardabrazo card automatically; media.json was
+correctly left unedited by hand. Same pattern as 12-26 and 12-29.
+
+## 2027-01-01 (cowork sandbox run)
+
+**Merged 1 new cluster at 15:08:35Z, before the launchd window.** 398->399 clusters,
+514->515 posts, os.replace atomic write, unit tests 14/14 OK, build.py 0 dup warnings,
+0 duplicate cluster ids / urls. Read-only git only; deletion still blocked in the mount,
+so launchd publishes.
+
+NEW: `tidyowl-claude-odour-sabotage-flythrough` (science, x:2138768412214235219, posted
+2026-12-31T22:45Z, verified on the post's own page per the unreliable-listing-dates rule).
+A Blender flythrough of ~19,000 of the 166,000+ MaleCNS v1.0 neurons (Janelia/Google, CC)
+that the author had Claude generate from code, illustrating a preprint he relays. Commentary
+attributes every figure to that study (11 of 13 Claude instances ruined a learned odour
+preference; at most 733 of ~110,000 connections changed; weights only turned up/down/off,
+never added; random-rewiring control 0 for 16; only 7 of 13 left other odours intact; all 3
+zero-shot runs failed) and records the limits he states himself: no live fly, simplified
+model, no peer review, Claude helped design the study, body is flybody (a female scan, so
+two flies), and the walking, turning, red light and floating dots are his additions, since
+the study measured cell firing only. One of the best-caveated posts this index has taken.
+
+**X crypto pressure has escalated into new-year launch posts.** Two NEW handles, both with
+video, both skipped per the crypto rule: `flymarketmaking` x:2138980169956126977 ("Self-
+Replicating Fly (SRF)", SRF reads as a ticker, handle is literally market-making, same
+family as the standing BryceWeiner push) and `obrainarc` x:2138842315498381354 ("we put a
+fruit fly's brain on Arc, 169,088 neurons in smart contracts... new contracts paying
+creators 80% of trading fees"). Note obrainarc cites a real MaleCNS-sized neuron count, so
+a future run matching on neuron counts alone would be fooled - the tell is the fee/contract
+language, not the number.
+
+**LEAD CLOSED, no future run should spend calls on it:** the 12-31 Ronald_vanLoon re-share
+"Scientists Bring a Digital Fly Brain Into the Real World With AR **by pt_pavlo**" is a
+sixth re-share of material ALREADY INDEXED - pt_pavlo appears 3x in items.json with an
+augmented-reality cluster. Correctly skipped per the aggregator rule; the credit line is
+what identified it.
+
+**LINKEDIN METHOD, do not regress:** selecting the post container by "first ancestor with
+innerText > 200 chars" reports `video:false` for EVERY post on a page that demonstrably has
+video - it returned 0/6 on query 1 where the 12-23 walk-up-from-video method found Saha's.
+This is the 12-22/12-23 warning reconfirmed from the opposite direction. Use walk-up-from-
+video (resolved at depth 5 again); the innerText heuristic is only safe for author/age triage.
+
+**YouTube chip works a TENTH consecutive run**, verified applied via the two-selector guard
+on both queries. HONEST LIMIT: only 2 of 8 runbook queries run, so draw no recall conclusion.
+0 kept. Same-origin `fetch('/watch?v=...')` resolved title, channel, subs, views and duration
+for 6 ids in ONE call.
+
+TWO JUDGEMENT CALLS LEFT FOR RJ:
+- (a) `0QZXgV0FAjs` "Quorumetrix Studio: 2026 Year in Review. Homage to open data" (2.81K subs,
+  198 views, 1:40) EXCLUDED as a multi-dataset studio showreel rather than a fly-connectome
+  video - the connectome is one segment, not the subject (12-27 test). Honest caveat: the
+  flywire:10 / drosophila:5 / mouse:64 counts behind that call are whole-page HTML matches,
+  including related videos and channel chrome, so they are weak evidence of content, not a
+  measurement. Quorumetrix is a legitimate dataviz studio and section 1 says to keep lab
+  channels even when older, so if RJ wants studio showreels with FlyWire segments, this is
+  the candidate.
+- (b) `DH5kLPuQDsw` "What 139,255 Fruit Fly Neurons Sound Like on a Rainy Night (Rainy Pier
+  Nocturne 0001)" (Synaptic Symphony, 3 subs, 1 view, 3:03, no description) EXCLUDED. It
+  cites the exact FlyWire neuron count and sits in this index's fly-music family
+  (strangersolemn-fly-brain-techno), but "0001" marks it as episode one of a generative
+  ambient series and nothing on the page establishes a connectome artifact beyond the number
+  in the title. Per 12-30 an empty description is evidence of nothing, so this rests on the
+  series-name slop profile, not on the missing description. Closest call of the run.
+
+SHORTS UNCHANGED, TWENTIETH DAY: 41 `/shorts/` links on the fly-connectome query, items.json
+still 0 of 515. Both 12-28 questions (does the index carry Shorts, and what `first_seen` does
+months-old back-fill get) remain RJ's and were not decided unattended.
+
+f=top/min_faves NOT run - SIXTEENTH consecutive dead day.
+
+**STORED COWORK PROMPT STALE FOR THE TWENTY-FIRST CONSECUTIVE RUN.** Its
+`$HOME/mnt/personal/...` path cost the first command again (mount is
+`$HOME/mnt/fly-connectome-videos`); steps 2 and 5 (`publish.sh pull|push` into a
+`$HOME/fly-work` clone) remain a live hazard per COLLECTING.md section 6 and were NOT run;
+the min_faves instruction is sixteen days dead; and its browser-pane-YouTube and
+activity-page-LinkedIn methods are both superseded. RJ should fix the prompt or delete the task.

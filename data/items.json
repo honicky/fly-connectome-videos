@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T15:23:40+00:00",
+  "updated": "2027-01-01T15:26:47+00:00",
   "clusters": [
     {
       "id": "bad-apple-fly-brain",
@@ -8706,6 +8706,408 @@
           "published": "2026-12-28",
           "views": "7 views",
           "duration": "5:48"
+        }
+      ]
+    },
+    {
+      "id": "tidyowl-claude-odour-sabotage-flythrough",
+      "track": "science",
+      "title": "Flying through 19,000 MaleCNS neurons to watch a model fly's good smell turned bad",
+      "commentary": "A Blender flythrough that Tidyowl had Claude generate from code, descending from outside the fly into about 19,000 of the 166,000-plus neurons in Janelia and Google's Creative Commons MaleCNS v1.0 map and down to a single connection between two cells. It illustrates a preprint he relays rather than a result of his own: he attributes to that study the findings that 11 of 13 Claude instances asked to ruin a learned odour preference managed it, changing at most 733 of roughly 110,000 connections in the region where a fly learns which smells are good, and only turning existing weights up, down or off rather than adding any, against a random-rewiring control that went 0 for 16 - while noting that just 7 of the 13 left the other test odours intact and all 3 given no practice runs failed. He states the limits himself: no live fly, a simplified model, no peer review, Claude helped design the study, the fly body is flybody (a female scan, so two flies), and the walking, turning, red light and floating dots are his additions rather than measured output, since the study measured cell firing only.",
+      "first_seen": "2027-01-01",
+      "items": [
+        {
+          "platform": "x",
+          "url": "https://x.com/tidyowl/status/2138768412214235219",
+          "author": "@tidyowl",
+          "text": "Give Claude a simulated fly brain and ask it to ruin a good smell. In a study posted this month, 11 of 13 copies of it pulled that off. I had Claude build the fly in Blender too, from code. The video below starts outside, drops through the head into the brain, and follows one smell down to a single connection between two cells. Then the fly changes its mind.",
+          "published": "31 Dec 2026"
+        }
+      ]
+    },
+    {
+      "id": "fiouze-minecraft-fly",
+      "track": "viral",
+      "title": "Fiouze puts a fly brain in Minecraft (French)",
+      "commentary": "A French Minecraft channel first builds a fly mob from four known circuits, then drops that version and uses the existing Fly Project simulation of about 167,000 neurons. The flies take off when a player approaches, but as the video explains they receive only the inputs the builder gives them: blocks and players, so a pig goes unnoticed. A guest notes that the model cannot learn or feel fear. The English and Portuguese uploads are dubs of the same video.",
+      "first_seen": "2027-01-01",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=n8zUDS2FGts",
+          "video_id": "n8zUDS2FGts",
+          "title": "J'ai appris à Jouer à Minecraft à une Mouche (oui vraiment)",
+          "author": "Fiouze",
+          "author_url": "https://www.youtube.com/@FuzePlays",
+          "published": "2026-09-10",
+          "views": "631,304 views",
+          "duration": "11:26"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=tYe-0xxn8tc",
+          "video_id": "tYe-0xxn8tc",
+          "title": "I Taught a Fly How to Play Minecraft (Seriously!)",
+          "author": "Fiouze in English",
+          "author_url": "https://www.youtube.com/@fuzeplays_en",
+          "published": "2026-09-10",
+          "views": "9,079 views",
+          "duration": "11:26"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=gHyWU8JTvXM",
+          "video_id": "gHyWU8JTvXM",
+          "title": "Ensinei uma mosca a jogar Minecraft (acredite se quiser)",
+          "author": "Fiouze em Português",
+          "author_url": "https://www.youtube.com/@fuzeplays_pt",
+          "published": "2026-09-11",
+          "views": "2,960 views",
+          "duration": "11:26"
+        }
+      ]
+    },
+    {
+      "id": "ostrobrod-terraria-fly",
+      "track": "viral",
+      "title": "A fly brain trained to survive in Terraria (Russian)",
+      "commentary": "George Ostrobrod gives a MaleCNS-based network eyes, smell, touch and pain inside the 2D game Terraria and trains it by adjusting the connections themselves, rather than a small readout layer on top. By Ostrobrod's account it learned to eat grass and survive the day, but did badly at night, where random attacks left it doing nothing. Ostrobrod calls the result a simplified mathematical model and not a fly, and says a much lighter model would learn such tasks better.",
+      "first_seen": "2027-01-01",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=0nniju8lLxk",
+          "video_id": "0nniju8lLxk",
+          "title": "Я засунул мозг мухи в Terraria. И попытался его обучить",
+          "author": "George Ostrobrod",
+          "author_url": "https://www.youtube.com/@gostrobrod",
+          "published": "2026-09-29",
+          "views": "52,078 views",
+          "duration": "15:38"
+        }
+      ]
+    },
+    {
+      "id": "zproger-docker-fly",
+      "track": "viral",
+      "title": "A fly connectome that repairs Docker containers (Russian)",
+      "commentary": "ZProger wires a fly connectome to a dashboard of simulated server faults and rewards it for choosing the right fix; in the demo it tries a restart, then a rollback, and afterwards picks the rollback first. The learning sits in a separate layer that ZProger added. The video also says plainly that a wiring map is neither a whole fly nor its personality.",
+      "first_seen": "2027-01-01",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=niWQ2kBAlUo",
+          "video_id": "niWQ2kBAlUo",
+          "title": "Весь интернет издевается над Open Source МОЗГОМ мухи (и я тоже)",
+          "author": "ZProger [ IT ]",
+          "author_url": "https://www.youtube.com/@zproger",
+          "published": "2026-09-21",
+          "views": "199,427 views",
+          "duration": "10:55"
+        }
+      ]
+    },
+    {
+      "id": "ciaranpixelz-fly-brain-controller",
+      "track": "viral",
+      "title": "Playing Minecraft by clicking on a fly brain map",
+      "commentary": "CiaránPixelz unbinds the keyboard and tries to beat Minecraft by clicking points on a fly brain map, each assigned to a game button such as jump or walk forward. The human makes every decision, so the map serves as a control panel and nothing here shows a fly brain playing. CiaránPixelz says some of the assignments are arbitrary.",
+      "first_seen": "2027-01-01",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=SqkVAqjXazk",
+          "video_id": "SqkVAqjXazk",
+          "title": "Can I Beat Minecraft with a FLY’s BRAIN?!",
+          "author": "CiaránPixelz",
+          "author_url": "https://www.youtube.com/@CiaranPixelz",
+          "published": "2026-09-11",
+          "views": "9,478 views",
+          "duration": "16:08"
+        }
+      ]
+    },
+    {
+      "id": "robot831-redstone-neurons",
+      "track": "viral",
+      "title": "Building fly neurons out of Minecraft redstone",
+      "commentary": "Answering a YouTuber who called an earlier build fake, Robot831 shows a redstone neuron of about 45 blocks, a small escape circuit, and larger structures whose wiring was placed with Claude. The full-brain build is not run in the game: Robot831 estimates 28 days of computing per simulated second, and shows a recorded run of about 315 cells plus a copy in an outside program. The title's 'real fly brain' therefore goes further than what is demonstrated.",
+      "first_seen": "2027-01-01",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Q4OpxmoGmDs",
+          "video_id": "Q4OpxmoGmDs",
+          "title": "I made a REAL FLY BRAIN using only redstone.",
+          "author": "Robot831",
+          "author_url": "https://www.youtube.com/@Robot831",
+          "published": "2026-10-12",
+          "views": "7,814 views",
+          "duration": "11:08"
+        }
+      ]
+    },
+    {
+      "id": "codingapple-driving-fly",
+      "track": "viral",
+      "title": "Teaching a fly connectome to pass a driving test (Korean)",
+      "commentary": "The Korean programming channel Coding Apple (코딩애플) builds a driving-test course and trains three drivers: one that only remaps the fly's inputs and outputs, one that rewrites a small share of its synapses, and an ordinary neural network for comparison. The fly versions learn to drive, but the plain network learns much faster, and the video says it would be a stretch to claim that the fly brain really learned anything. Includes a sponsored segment.",
+      "first_seen": "2027-01-01",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=d7hGpiHLSRI",
+          "video_id": "d7hGpiHLSRI",
+          "title": "초파리에게 운전 가르치기",
+          "author": "코딩애플",
+          "author_url": "https://www.youtube.com/@codingapple",
+          "published": "2026-09-30",
+          "views": "345,600 views",
+          "duration": "5:57"
+        }
+      ]
+    },
+    {
+      "id": "unrealscience-minecraft-fly-explained",
+      "track": "science",
+      "title": "What the Minecraft fly does and does not reproduce (Korean)",
+      "commentary": "The Korean science channel Unrealscience (안될과학) explains the MaleCNS map and the viral Minecraft fly built on it. It sets out that game events are fed in as a few inputs chosen by the developer and that the output triggers ready-made movements, and concludes that this is a computational model based on real wiring, not a fly's brain. It also covers the 2024 whole-brain model, including that some of its predictions were wrong.",
+      "first_seen": "2027-01-01",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=B1wx0-E5MmE",
+          "video_id": "B1wx0-E5MmE",
+          "title": "죽은 초파리의 뇌를 마인크래프트에 넣었더니 생긴 일",
+          "author": "안될과학 Unrealscience",
+          "author_url": "https://www.youtube.com/@Unrealscience",
+          "published": "2026-09-11",
+          "views": "791,057 views",
+          "duration": "13:03"
+        }
+      ]
+    },
+    {
+      "id": "omokgyo-mac-studio-fly",
+      "track": "viral",
+      "title": "Using a fly brain to benchmark an M5 Ultra Mac Studio (Korean)",
+      "commentary": "Omokgyo Electronics (오목교 전자상가) uses fly simulations to test a Mac Studio lent by Apple. With a simulated body, one fly runs at under a fifth of real time; with the brain alone, the channel's own app reaches about six flies in real time under light stimulation. It also evolves flies to play the Chrome dinosaur game and trains 600 selected neurons to steer a wyvern in Crimson Desert. The results measure the computer and the training, not fly behaviour.",
+      "first_seen": "2027-01-01",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=qMQGd3uRdxI",
+          "video_id": "qMQGd3uRdxI",
+          "title": "3천만원짜리 M5 울트라 맥 스튜디오에 초파리 두뇌 깔아봄ㅋ/ 오목교 전자상가",
+          "author": "오목교 전자상가",
+          "author_url": "https://www.youtube.com/@OMG_electronics",
+          "published": "2026-09-22",
+          "views": "197,801 views",
+          "duration": "22:02"
+        }
+      ]
+    },
+    {
+      "id": "yuukrp-minecraft-fly-courtship",
+      "track": "viral",
+      "title": "Testing a Minecraft fly's reactions, courtship included (Turkish)",
+      "commentary": "Turkish YouTuber Yuukrp plays with an existing Minecraft fly mod and watches its readouts as the fly is fed, rained on, approached and given a partner. The courtship signal rises when a second fly appears and falls when the player comes close, but the video reveals that the 'female' is a copy of the same male brain. Yuukrp likens this to male-male courtship in real flies, a comparison the mod was not designed to test.",
+      "first_seen": "2027-01-01",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=TemVCRRQmoY",
+          "video_id": "TemVCRRQmoY",
+          "title": "Gerçek Bir Sineğin Beynini Minecraft'a Yükledim",
+          "author": "Yuukrp",
+          "author_url": "https://www.youtube.com/@Yuukrp",
+          "published": "2026-09-21",
+          "views": "68,815 views",
+          "duration": "9:38"
+        }
+      ]
+    },
+    {
+      "id": "massa-laboratory-bullet-dodging-fly",
+      "track": "viral",
+      "title": "A fly circuit plays a bullet-dodging game (Japanese)",
+      "commentary": "まっさーラボラトリー! connects neurons feeding the steering cells DNa02, taken from the MaleCNS map, to left and right movement in a simple bullet-dodging game. The circuit clears easy mode on the second try and hard mode only on the 69th. The creator says the experiment used a heavily reduced model and cannot be said to reproduce a fly's movement.",
+      "first_seen": "2027-01-01",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=6zpi8W5IXG0",
+          "video_id": "6zpi8W5IXG0",
+          "title": "ハエの脳に弾幕避けゲームをプレイしてもらう【ゆっくり実況】",
+          "author": "まっさーラボラトリー!",
+          "author_url": "https://www.youtube.com/@%E3%81%BE%E3%81%A3%E3%81%95%E3%83%BC%E3%83%A9%E3%83%9C%E3%83%A9%E3%83%88%E3%83%AA%E3%83%BC",
+          "published": "2026-09-21",
+          "views": "88,115 views",
+          "duration": "8:32"
+        }
+      ]
+    },
+    {
+      "id": "beavers-hive-servo-escape-fly",
+      "track": "science",
+      "title": "A servo-driven fly that escapes using the connectome (Japanese)",
+      "commentary": "Beaver's Hive (ビーバーものづくり研究所) runs the FlyWire-based whole-brain model on a laptop, then uses about 1,700 of its neurons to drive a small machine that turns away and flaps when a hand approaches. Only the sensor input and servo output were written by hand, according to the video. With the connections randomly rewired, the escape neuron stayed silent in three runs out of three and the machine no longer fled, a control that few of these builds include.",
+      "first_seen": "2027-01-01",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=opR16ZQkPEE",
+          "video_id": "opR16ZQkPEE",
+          "title": "ハエの脳を、自分の手で動かしてみた｜話題の「全脳シミュレーション」の仕組みと、サーボで作る逃げるハエメカ",
+          "author": "ビーバーものづくり研究所 【ビーバーズ・ハイブ🦫】",
+          "author_url": "https://www.youtube.com/@beavershive",
+          "published": "2026-09-20",
+          "views": "31,115 views",
+          "duration": "7:25"
+        }
+      ]
+    },
+    {
+      "id": "mrbryson-sm64-fly",
+      "track": "viral",
+      "title": "A fly connectome told to hunt Mario",
+      "commentary": "mr.bryson puts flies driven by part of a hemibrain connectome, about 25,000 neurons after starting with 106, into Super Mario 64 and hopes they will chase Mario. They do not: by mr.bryson's account, hours of training and tuning never made them follow him or fight one another. It is a build that reports its own failure.",
+      "first_seen": "2027-01-01",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=RH97h1oQsvw",
+          "video_id": "RH97h1oQsvw",
+          "title": "I Coded A Fly Into Sm64 To Hunt Me Down (it didnt go well...)",
+          "author": "mr.bryson",
+          "author_url": "https://www.youtube.com/@creed904",
+          "published": "2026-10-04",
+          "views": "1,586 views",
+          "duration": "5:13"
+        }
+      ]
+    },
+    {
+      "id": "huguito-flybrain-game-ports",
+      "track": "viral",
+      "title": "One fly-brain bridge, many games: Huguito's ports",
+      "commentary": "After GTA Vice City, Huguito adapted the same open-source FlyBrain code by Yusuf Temel to Conker's Bad Fur Day, Killing Floor, Left 4 Dead 2, GTA San Andreas and even Google Street View. The San Andreas description says Huguito helps the fly during play, apart from shooting, moving and turning the camera, so these are not fully hands-off runs. No scores or comparisons with a shuffled network are given in the descriptions.",
+      "first_seen": "2027-01-01",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=FN2Mo1lpKHA",
+          "video_id": "FN2Mo1lpKHA",
+          "title": "Real Fruitfly playing Conker's Bad Fur Day - Flybrain MaleCNS v1.0",
+          "author": "Huguito ✔",
+          "author_url": "https://www.youtube.com/@Huguito",
+          "published": "2026-09-25",
+          "views": "2,343 views",
+          "duration": "5:43"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Lddz96TMLM4",
+          "video_id": "Lddz96TMLM4",
+          "title": "Real Fruitfly trying to play Killing Floor 1 - Flybrain MaleCNS v1.0",
+          "author": "Huguito ✔",
+          "author_url": "https://www.youtube.com/@Huguito",
+          "published": "2026-09-29",
+          "views": "1,191 views",
+          "duration": "12:20"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=SdzJ5ijORc0",
+          "video_id": "SdzJ5ijORc0",
+          "title": "Real Fruitfly playing Left 4 Dead 2 Survival Mode - Flybrain MaleCNS v1.0",
+          "author": "Huguito ✔",
+          "author_url": "https://www.youtube.com/@Huguito",
+          "published": "2026-09-23",
+          "views": "1,043 views",
+          "duration": "7:25"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=rZZtW4Ocs_8",
+          "video_id": "rZZtW4Ocs_8",
+          "title": "Real FruitFly flying in GTA San Andreas!! - Flybrain MaleCNS v1.0",
+          "author": "Huguito ✔",
+          "author_url": "https://www.youtube.com/@Huguito",
+          "published": "2026-09-22",
+          "views": "411 views",
+          "duration": "15:32"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Yr8wI5ftNdA",
+          "video_id": "Yr8wI5ftNdA",
+          "title": "Real Fruitfly browsing in Google Street View! - Flybrain MaleCNS v1.0",
+          "author": "Huguito ✔",
+          "author_url": "https://www.youtube.com/@Huguito",
+          "published": "2026-09-21",
+          "views": "224 views",
+          "duration": "22:49"
+        }
+      ]
+    },
+    {
+      "id": "bob228-space-station-14-fly",
+      "track": "viral",
+      "title": "A fly brain let loose in Space Station 14 (Russian)",
+      "commentary": "Ten minutes of Space Station 14 play labelled as a fly brain's, with a brain-activity panel in the corner that appears to be the DOOMFLY dashboard. There is no narration, and the description is only search tags, so the video does not say how network activity becomes key presses or how much a human steps in.",
+      "first_seen": "2027-01-01",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=l7fOTBCE1yU",
+          "video_id": "l7fOTBCE1yU",
+          "title": "[ss14] МОЗГ МУХИ ИГРАЕТ В ЫЫ14😲😲😲😲😲😲",
+          "author": "крутой_боб_228😈🙄",
+          "author_url": "https://www.youtube.com/@%D0%91%D0%BE%D0%B1-%D1%8E1%D0%B6",
+          "published": "2026-12-26",
+          "views": "1,019 views",
+          "duration": "9:50"
+        }
+      ]
+    },
+    {
+      "id": "5xbeatz-deep-house-fly",
+      "track": "viral",
+      "title": "A deep house beat from fly connectome activity",
+      "commentary": "Aliabbas Abasov of 5XBeatz says the 166,700-neuron MaleCNS data, a reward-and-punishment loop and a MIDI converter generated the kick, snare and melody of this track. The screen recording shows a Python script writing MIDI files that are then opened in FL Studio and played through a software synthesizer. The title's 'no human involved' can therefore apply at most to the note patterns, not to the mapping or the sound.",
+      "first_seen": "2027-01-01",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=-NCSOAuIfIc",
+          "video_id": "-NCSOAuIfIc",
+          "title": "This Fly Brain Made a Deep House Beat (No Human Involved)",
+          "author": "5XBeatz Tech Centre - (ALIABBAS ABASOV)",
+          "author_url": "https://www.youtube.com/@5xbeatztechcentre",
+          "published": "2027-01-01",
+          "views": "0 views",
+          "duration": "2:29"
+        }
+      ]
+    },
+    {
+      "id": "fernandovich-virtual-fly-explained",
+      "track": "science",
+      "title": "How a fly's brain was simulated, step by step (Spanish)",
+      "commentary": "A Spanish explainer that follows one signal, from sugar-sensing neurons to the motor neuron that extends the proboscis, using a leaking glass of water to explain the neuron model. It reports that 10 of the 11 neuron types the 2024 model picked out also worked in real flies, and notes that in Eon Systems' demo separately trained controllers, not the brain model, produce the leg movements. It also says the fly was not really playing Doom or Mario 64.",
+      "first_seen": "2027-01-01",
+      "items": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=h1dD-WmcofA",
+          "video_id": "h1dD-WmcofA",
+          "title": "CREARON un CEREBRO para una MOSCA VIRTUAL",
+          "author": "Fernandovich",
+          "author_url": "https://www.youtube.com/@ifernandovich",
+          "published": "2026-12-29",
+          "views": "182 views",
+          "duration": "10:49"
         }
       ]
     }
